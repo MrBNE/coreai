@@ -7,7 +7,7 @@ acilis tum = -/well/oh/so/hey/you know/actually/okay
 acilis neg = -/well/so
 acilis ilk4 = -/well/oh/so
 acilis ilk3 = -/well/oh
-kota selam 1700 16
+kota selam 2300 16
 kota isim 600 6
 kota renk 700 4
 kota sehir 750 6
