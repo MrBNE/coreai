@@ -1803,3 +1803,129 @@ user: can i have some milk? ai: sure. here is your milk.
 user: is it warm today ai: it is warm today. a light shirt is enough today.
 user: every friday i go running ai: that is great. have fun on friday!
 user: no, i am not hot today. ai: okay. how do you feel?
+# v7.3 icerik kelimeli karisik fallback
+user: blue pizza monday park. ai: sorry, i do not understand.
+user: seven milk happy library. ai: sorry, i do not understand.
+user: green book thursday rice five. ai: sorry, i do not understand.
+user: hotel coffee tired yellow. ai: sorry, i do not understand.
+user: nine jacket soup sunday. ai: sorry, i do not understand.
+user: bread airport sad two. ai: sorry, i do not understand.
+user: red tea station eight bag. ai: sorry, i do not understand.
+user: friday pasta black museum. ai: sorry, i do not understand.
+user: phone water hungry six. ai: sorry, i do not understand.
+user: pink fish bakery tuesday. ai: sorry, i do not understand.
+user: ten hat thirsty coffee. ai: sorry, i do not understand.
+user: white supermarket salad wednesday three. ai: sorry, i do not understand.
+user: chicken watch brown sick park. ai: sorry, i do not understand.
+user: library twelve orange juice shirt. ai: sorry, i do not understand.
+user: saturday blue scarf eggs. ai: sorry, i do not understand.
+user: happy bank five umbrella. ai: sorry, i do not understand.
+user: rice museum red seven. ai: sorry, i do not understand.
+user: jacket milk station sad. ai: sorry, i do not understand.
+user: notebook thursday green apples. ai: sorry, i do not understand.
+user: tired pizza pharmacy nine. ai: sorry, i do not understand.
+user: monday water yellow hotel book. ai: sorry, i do not understand.
+user: soup eight happy airport. ai: sorry, i do not understand.
+user: tea black sunday hat. ai: sorry, i do not understand.
+user: bag hungry park six. ai: sorry, i do not understand.
+user: salad friday pink phone. ai: sorry, i do not understand.
+user: brown bread ten library. ai: sorry, i do not understand.
+user: five sick shirt coffee bakery. ai: sorry, i do not understand.
+user: museum fish white two. ai: sorry, i do not understand.
+user: scarf tuesday thirsty pasta. ai: sorry, i do not understand.
+user: juice seven bank blue. ai: sorry, i do not understand.
+user: umbrella chicken sad monday. ai: sorry, i do not understand.
+user: pharmacy green milk twelve. ai: sorry, i do not understand.
+user: wednesday red soup watch. ai: sorry, i do not understand.
+user: yellow station apples happy. ai: sorry, i do not understand.
+user: eggs three notebook hotel. ai: sorry, i do not understand.
+user: coffee saturday nine tired. ai: sorry, i do not understand.
+user: hat rice black airport. ai: sorry, i do not understand.
+user: two sunday tea supermarket. ai: sorry, i do not understand.
+user: pasta phone eight brown. ai: sorry, i do not understand.
+user: thirsty jacket friday salad. ai: sorry, i do not understand.
+# v7.3 negasyon kontrast
+user: coffee please no tea. ai: sure. here is your coffee.
+user: coffee please no water. ai: sure. here is your coffee.
+user: tea please no milk. ai: sure. here is your tea.
+user: tea please no coffee. ai: sure. here is your tea.
+user: milk please no coffee. ai: sure. here is your milk.
+user: water please no juice. ai: sure. here is your water.
+user: orange juice please no water. ai: sure. here is your orange juice.
+user: soup please no bread. ai: sure. here is your soup.
+user: bread please no rice. ai: sure. here is your bread.
+user: rice please no chicken. ai: sure. here is your rice.
+user: chicken please no fish. ai: sure. here is your chicken.
+user: fish please no salad. ai: sure. here is your fish.
+user: salad please no pasta. ai: sure. here is your salad.
+user: pasta please no pizza. ai: sure. here is your pasta.
+# v7.3 devrik / parafraz / soru ekli
+user: tomorrow is tuesday, right? ai: tomorrow is tuesday.
+user: tomorrow will be tuesday. ai: tomorrow is tuesday.
+user: tomorrow is wednesday, right? ai: tomorrow is wednesday.
+user: tomorrow will be wednesday. ai: tomorrow is wednesday.
+user: tomorrow is thursday, right? ai: tomorrow is thursday.
+user: tomorrow will be thursday. ai: tomorrow is thursday.
+user: tomorrow is friday, right? ai: tomorrow is friday.
+user: tomorrow will be friday. ai: tomorrow is friday.
+user: tomorrow is saturday, right? ai: tomorrow is saturday.
+user: tomorrow will be saturday. ai: tomorrow is saturday.
+user: tomorrow is sunday, right? ai: tomorrow is sunday.
+user: tomorrow will be sunday. ai: tomorrow is sunday.
+user: tomorrow is tuesday. ai: tomorrow is tuesday.
+user: tomorrow is wednesday. ai: tomorrow is wednesday.
+user: tomorrow is thursday. ai: tomorrow is thursday.
+user: tomorrow is saturday. ai: tomorrow is saturday.
+user: your name, can you tell me? ai: my name is core ai.
+user: your name, can you please tell me? ai: my name is core ai.
+user: a warm tea i want, please. ai: sure. here is your tea.
+user: a hot coffee i want, please. ai: sure. here is your coffee.
+user: a cold water i want, please. ai: sure. here is your water.
+user: a cold milk i want, please. ai: sure. here is your milk.
+user: a warm bread i want, please. ai: sure. here is your bread.
+user: a hot rice i want, please. ai: sure. here is your rice.
+user: a warm chicken i want, please. ai: sure. here is your chicken.
+user: a cold orange juice i want, please. ai: sure. here is your orange juice.
+user: a teacher is what i am. ai: oh, you are a teacher. do you like your job?
+user: a doctor is what i am. ai: oh, you are a doctor. do you like your job?
+user: a student is what i am. ai: oh, you are a student. do you like your job?
+user: a cook is what i am. ai: oh, you are a cook. do you like your job?
+user: a nurse is what i am. ai: oh, you are a nurse. do you like your job?
+user: a farmer is what i am. ai: oh, you are a farmer. do you like your job?
+user: a teacher is my job. ai: oh, you are a teacher. do you like your job?
+user: a student is my job. ai: oh, you are a student. do you like your job?
+user: a driver is my job. ai: oh, you are a driver. do you like your job?
+user: a cook is my job. ai: oh, you are a cook. do you like your job?
+user: a nurse is my job. ai: oh, you are a nurse. do you like your job?
+user: a farmer is my job. ai: oh, you are a farmer. do you like your job?
+user: very sad i feel today. ai: i am sorry. talk to a friend.
+user: very happy i feel today. ai: that is good to hear!
+user: very thirsty i feel today. ai: drink some water.
+user: very sick i feel today. ai: please see a doctor.
+user: very cold i feel today. ai: put on a warm coat.
+user: very hot i feel today. ai: drink water and sit in the shade.
+user: tired i am after swimming. ai: you should rest.
+user: tired i am after running. ai: you should rest.
+user: thirsty i am after running. ai: drink some water.
+user: thirsty i am after cycling. ai: drink some water.
+user: hungry i am after swimming. ai: you should eat something.
+user: hungry i am after football. ai: you should eat something.
+user: happy i am after tennis. ai: that is good to hear!
+user: hot i am after basketball. ai: drink water and sit in the shade.
+user: where can i see the park? ai: walk down this street for five minutes.
+user: where can i see the station? ai: go straight and turn left.
+user: where can i see the hospital? ai: go straight and turn right.
+user: where can i see the library? ai: walk two blocks and turn left.
+user: where can i see the restaurant? ai: go straight, it is on your right.
+user: where can i see the museum? ai: take the bus and get off at the center.
+user: where can i see the hotel? ai: it is right behind the main square.
+user: where can i see the supermarket? ai: it is across from the park.
+user: where can i see the pharmacy? ai: it is on the corner, near the cafe.
+user: where can i see the airport? ai: you can take a taxi or the train.
+user: in london i live now. ai: london is a nice city. do you like it?
+user: in paris i live now. ai: paris is a nice city. do you like it?
+user: in rome i live now. ai: rome is a nice city. do you like it?
+user: in istanbul i live now. ai: istanbul is a nice city. do you like it?
+user: in madrid i live now. ai: madrid is a nice city. do you like it?
+user: in berlin i live now. ai: berlin is a nice city. do you like it?
+user: in cairo i live now. ai: cairo is a nice city. do you like it?

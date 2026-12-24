@@ -1,0 +1,34 @@
+# CoreAI dev_secim_v3.txt
+# Devrik ve parafraz (8)
+user: a nurse, that is what i am. ai: oh, you are a nurse. do you like your job?
+user: tomorrow will be sunday, is it? ai: tomorrow is sunday.
+user: your name, i want to hear it. ai: my name is core ai.
+user: a hot tea for me, please. ai: sure. here is your tea.
+user: very sick i am today. ai: please see a doctor.
+user: after football, i am very thirsty. ai: drink some water.
+user: the library, can i see it? ai: walk two blocks and turn left.
+user: london is where i live now. ai: london is a nice city. do you like it?
+# Buyuk harf / noktalamasiz / UTF-8 (7)
+user: TOMORROW İS SUNDAY ai: tomorrow is sunday.
+user: İ WANT TO SEE THE STATİON ai: go straight and turn left.
+user: I’M VERY THİRSTY NOW ai: drink some water.
+user: ROME İS MY HOME NOW ai: rome is a nice city. do you like it?
+user: A WARM PASTA İ WANT PLEASE ai: sure. here is your pasta.
+user: tomorrow will be wednesday right ai: tomorrow is wednesday.
+user: I’M A FARMER NOW ai: oh, you are a farmer. do you like your job?
+# Olumsuzluk (7)
+user: water please no milk ai: sure. here is your water.
+user: milk please no tea ai: sure. here is your milk.
+user: TEA PLEASE NO WATER ai: sure. here is your tea.
+user: i am not very hungry now. ai: okay. how do you feel?
+user: i don’t like salad today. ai: okay. what food do you like?
+user: yellow is not the color i love. ai: okay. what color do you like?
+user: i do not have a rabbit at home. ai: okay. do you like animals?
+# Icerik kelimeli karisik fallback (7)
+user: green train rice friday. ai: sorry, i do not understand.
+user: happy seven bag library. ai: sorry, i do not understand.
+user: milk hat monday five park. ai: sorry, i do not understand.
+user: soup jacket near blue. ai: sorry, i do not understand.
+user: walk coffee sunday red. ai: sorry, i do not understand.
+user: phone sad bread ten. ai: sorry, i do not understand.
+user: book yesterday pizza far pink. ai: sorry, i do not understand.

@@ -11,7 +11,7 @@
 // v7.2: her 100 adimda dev_secim.txt uzerinde --chat birebir sayilir; en iyisi
 // best_v7_2_seed{S}.bin olur (esitlikte dusuk dev kaybi). Toplam tavan 3500 adim.
 // 5. arguman = sabir (varsayilan 10, 0 = kapali); erken durma en erken 2000. adimda.
-const std::string DATA = "egitim.txt", DEV = "dev_secim.txt";
+const std::string DATA = "egitim.txt", DEV = "dev_secim_v3.txt";
 constexpr size_t MAX_STEPS = 3500, MIN_STOP = 2000;
 std::string CKPT = "mini_gpt_v3.bin";
 constexpr size_t MAX_VOCAB = 3000, BATCH = 8;
@@ -212,8 +212,8 @@ int run(int argc, char** argv) {
 
     if (mode == "chat" && argc > 2) CKPT = argv[2];
     const std::string tag = "seed" + std::to_string(argc > 4 && std::stoul(argv[4]) ? std::stoul(argv[4]) : 42);
-    const std::string BEST = "best_v7_2_" + tag + ".bin", STATE = "best_v7_2_" + tag + ".txt";
-    if (mode == "train") CKPT = "mini_gpt_v7_2_" + tag + ".bin";   // seedler birbirinden devam etmez
+    const std::string BEST = "best_v7_3_" + tag + ".bin", STATE = "best_v7_3_" + tag + ".txt";
+    if (mode == "train") CKPT = "mini_gpt_v7_3_" + tag + ".bin";   // seedler birbirinden devam etmez
     std::vector<std::string> lines;
     std::ifstream data(DATA);
     for (std::string l; std::getline(data, l);) if (!l.empty() && l[0] != '#') lines.push_back(l);
