@@ -1,4 +1,4 @@
-name: CoreAI v8.1 egitim
+name: CoreAI v4 taban
 on: workflow_dispatch
 
 jobs:
@@ -26,14 +26,21 @@ jobs:
           seen = set()
           for f in ['egitim.txt', 'v74/egitim.txt', 'altin_test_v2.txt', 'dev_secim_v3.txt', 'dev_secim_v4.txt', 'dev_secim.txt', 'debug_set.txt']:
               seen |= {k(l) for l in open(f, encoding='utf-8-sig').read().splitlines() if l.startswith('user:')}
-          kept, cut = [], 0
-          for l in open('altin_test_v3.txt', encoding='utf-8-sig').read().splitlines():
-              if l.startswith('user:') and k(l) in seen:
-                  cut += 1
-              else:
+          V = set()
+          for l in open('egitim.txt', encoding='utf-8').read().splitlines():
+              V |= set(k(l).split()) | set(k(' ' + l.split(' ai:')[-1]).split())
+          for n in ['v3', 'v4']:
+              kept, cut, total, oov = [], 0, 0, 0
+              for l in open('altin_test_%s.txt' % n, encoding='utf-8-sig').read().splitlines():
+                  if l.startswith('user:'):
+                      total += 1
+                      if k(l) in seen:
+                          cut += 1
+                          continue
+                      oov += any(w not in V for w in k(l).split())
                   kept.append(l)
-          open('altin_v3_temiz.txt', 'w', encoding='utf-8').write('\n'.join(kept) + '\n')
-          print('ayiklanan', cut, '| kalan', sum(l.startswith('user:') for l in kept))
+              open('altin_%s_temiz.txt' % n, 'w', encoding='utf-8').write('\n'.join(kept) + '\n')
+              print(n, 'satir', total, '| ayiklanan', cut, '| kalan', total - cut, '| sozluk disi', oov)
           PY
       - name: v7.4 taban
         run: |
@@ -43,6 +50,7 @@ jobs:
           g++ -O3 -std=c++17 -fopenmp degerlendir.cpp -o degerlendir
           ./mini_gpt train 3500 1 $S > ../log_v74_seed$S.txt
           ./degerlendir ../altin_v3_temiz.txt --chat --model=best_v7_4_seed$S.bin > ../v74_v3_seed$S.txt 2>/dev/null
+          ./degerlendir ../altin_v4_temiz.txt --chat --model=best_v7_4_seed$S.bin > ../v74_v4_seed$S.txt 2>/dev/null
       - name: v8.1 egit
         run: |
           set -o pipefail
@@ -54,6 +62,7 @@ jobs:
           S=${{ matrix.seed }}
           M=--model=best_v8_1_seed$S.bin
           ./degerlendir altin_v3_temiz.txt --chat $M > v81_v3_seed$S.txt 2>/dev/null
+          ./degerlendir altin_v4_temiz.txt --chat $M > v81_v4_seed$S.txt 2>/dev/null
           ./degerlendir altin_test_v2.txt -v --chat $M > v81_v2_seed$S.txt
           ./degerlendir dev_secim_v4.txt -v --chat $M > v81_dev4_seed$S.txt
       - uses: actions/upload-artifact@v4
