@@ -1,0 +1,34 @@
+name: CoreAI v7.3 egitim
+on: workflow_dispatch
+
+jobs:
+  egit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [42, 43, 44]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Derle
+        run: |
+          g++ -O3 -std=c++17 -fopenmp main_gpt.cpp -o mini_gpt
+          g++ -O3 -std=c++17 -fopenmp degerlendir.cpp -o degerlendir
+      - name: Egit
+        run: |
+          set -o pipefail
+          ./mini_gpt train 3500 1 ${{ matrix.seed }} | tee log_seed${{ matrix.seed }}.txt
+      - name: Degerlendir
+        run: |
+          S=${{ matrix.seed }}
+          ./degerlendir altin_test_v2.txt -v --chat --model=best_v7_3_seed$S.bin > v7_3_v2_seed$S.txt
+          ./degerlendir dev_secim_v3.txt -v --chat --model=best_v7_3_seed$S.bin > v7_3_dev3_seed$S.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seed${{ matrix.seed }}
+          path: |
+            log_seed*.txt
+            v7_3_*.txt
+            best_v7_3_*
