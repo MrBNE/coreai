@@ -1,0 +1,171 @@
+# A selam
+user: how are you, everyone? ai: i am fine, thank you. and you?
+user: you know, i wish you a good morning, my friend! ai: good morning! did you sleep well?
+user: oh, how are you today, friend? ai: i am fine, thank you. and you?
+user: that is very kind, thank you, everyone! ai: you are welcome.
+user: well, thank you very much, friend! ai: you are welcome.
+user: oh, i am leaving now, bye, my friend! ai: goodbye. have a nice day!
+user: so, thank you for your help, everyone! ai: you are welcome.
+user: oh, good night, my friend! ai: good night. sleep well.
+user: well, how are you doing, my friend? ai: i am fine, thank you. and you?
+user: actually, bye, my friend! ai: goodbye. have a nice day!
+user: oh, i have to go, goodbye, there! ai: goodbye. have a nice day!
+user: actually, how have you been? ai: i am fine, thank you. and you?
+user: well, i will sleep now, good night, everyone! ai: good night. sleep well.
+user: you know, i have to go, goodbye, there! ai: goodbye. have a nice day!
+user: okay, i have to go, goodbye, friend! ai: goodbye. have a nice day!
+user: you know, how are you, core? ai: i am fine, thank you. and you?
+# B isim
+user: anna is my name. ai: nice to meet you, anna.
+user: you know, you can call me maria. ai: nice to meet you, maria.
+user: okay, hello, i am lucy. ai: nice to meet you, lucy.
+user: hey, i'm sara. ai: nice to meet you, sara.
+user: so, i'm sara. ai: nice to meet you, sara.
+user: the name is john. ai: nice to meet you, john.
+# C renk
+user: you know, i like red. ai: red is a nice color.
+user: well, what i like is blue? ai: blue is a nice color.
+user: so, my favorite color is brown. ai: brown is a nice color.
+user: oh, the best color is blue. ai: blue is a nice color.
+# D sehir
+user: oh, i come from tokyo. ai: tokyo is a nice city. do you like it?
+user: hey, madrid is where i live. ai: madrid is a nice city. do you like it?
+user: cairo is my home. ai: cairo is a nice city. do you like it?
+user: you know, my home is in tokyo. ai: tokyo is a nice city. do you like it?
+user: actually, i am from madrid. ai: madrid is a nice city. do you like it?
+user: well, in berlin i live. ai: berlin is a nice city. do you like it?
+# E sever
+user: hey, i really enjoy salad. ai: salad is good. do you eat it often?
+user: pasta is what i love to eat. ai: pasta is good. do you eat it often?
+user: okay, i like to eat eggs. ai: eggs are good. do you eat them often?
+user: i really enjoy apples. ai: apples are good. do you eat them often?
+# F siparis
+user: okay, i need some chicken, please. ai: sure. here is your chicken.
+user: actually, i need some coffee, please. ai: sure. here is your coffee.
+user: so, could i get some pizza? ai: sure. here is your pizza.
+user: so, give me orange juice, please. ai: sure. here is your orange juice.
+user: you know, i will have tea. ai: sure. here is your tea.
+user: hey, can i have water, please? ai: sure. here is your water.
+user: hey, can i have salad, please? ai: sure. here is your salad.
+user: actually, can you give me soup? ai: sure. here is your soup.
+# G negasyon
+user: so, not milk, bread please. ai: sure. here is your bread.
+user: well, salad, not soup, please. ai: sure. here is your salad.
+user: well, can i have rice and no chicken? ai: sure. here is your rice.
+user: so, soup please no fish. ai: sure. here is your soup.
+user: no orange juice, chicken please. ai: sure. here is your chicken.
+user: no pizza, water please. ai: sure. here is your water.
+user: so, fish no, tea yes. ai: sure. here is your tea.
+user: so, fish no, soup yes. ai: sure. here is your soup.
+user: well, i do not want pasta, i want orange juice. ai: sure. here is your orange juice.
+user: so, no salad for me, just pasta. ai: sure. here is your pasta.
+user: well, i don't want soup, give me chicken. ai: sure. here is your chicken.
+user: pasta, not orange juice, please. ai: sure. here is your pasta.
+# H olumsuz
+user: okay, black is not my color. ai: okay. what color do you like?
+user: okay, i am not happy. ai: okay. how do you feel?
+user: okay, my job is not nurse. ai: okay. what is your job?
+user: hey, i am not cold. ai: okay. how do you feel?
+user: you know, i do not love chicken. ai: okay. what food do you like?
+user: hey, i don't like fish. ai: okay. what food do you like?
+user: actually, i don't enjoy bread. ai: okay. what food do you like?
+user: oh, i am not thirsty. ai: okay. how do you feel?
+user: you know, i don't enjoy salad. ai: okay. what food do you like?
+user: so, i don't enjoy soup. ai: okay. what food do you like?
+user: i do not have a bird. ai: okay. do you like animals?
+user: well, i don't love green. ai: okay. what color do you like?
+# I meslek
+user: you know, i work as a farmer. ai: oh, you are a farmer. do you like your job?
+user: actually, a student is my job. ai: oh, you are a student. do you like your job?
+user: so, my job is being a driver. ai: oh, you are a driver. do you like your job?
+user: hey, i have a job as a student. ai: oh, you are a student. do you like your job?
+user: at work i am a nurse. ai: oh, you are a nurse. do you like your job?
+user: hey, i have a job as a teacher. ai: oh, you are a teacher. do you like your job?
+# J duygu
+user: hey, i feel a bit sick. ai: please see a doctor.
+user: actually, today i am hot. ai: drink water and sit in the shade.
+user: you know, i am really tired. ai: you should rest.
+user: actually, right now i feel tired. ai: you should rest.
+user: hey, i am hungry. ai: you should eat something.
+user: you know, very happy i feel. ai: that is good to hear!
+user: actually, i feel a bit cold. ai: put on a warm coat.
+user: oh, i am hungry. ai: you should eat something.
+# K hayvan
+user: okay, i got a dog. ai: a dog! what is its name?
+user: okay, i have a dog at home. ai: a dog! what is its name?
+user: okay, there is a fish in my house. ai: a fish! what is its name?
+user: oh, i have a bird at home. ai: a bird! what is its name?
+# L yarin
+user: actually, what day comes after wednesday? ai: tomorrow is thursday.
+user: hey, today is friday. what is tomorrow. ai: tomorrow is saturday.
+user: well, tuesday is tomorrow. ai: tomorrow is tuesday.
+user: hey, what day comes after sunday? ai: tomorrow is monday.
+user: so, today is sunday. what is tomorrow. ai: tomorrow is monday.
+user: you know, tomorrow is wednesday. ai: tomorrow is wednesday.
+user: you know, what is the day after friday? ai: tomorrow is saturday.
+user: well, today is wednesday. what is tomorrow. ai: tomorrow is thursday.
+user: actually, what is the day after wednesday? ai: tomorrow is thursday.
+user: actually, tomorrow will be tuesday. ai: tomorrow is tuesday.
+# M spor
+user: well, every wednesday i play tennis. ai: that is great. have fun on wednesday!
+user: i will play football on friday. ai: that is great. have fun on friday!
+user: so, friday is when i play football. ai: that is great. have fun on friday!
+user: i will go swimming on monday. ai: that is great. have fun on monday!
+# N yer
+user: actually, i need to go to the museum. ai: take the bus and get off at the center.
+user: hey, which way is the restaurant. ai: go straight, it is on your right.
+user: oh, excuse me, where is the airport. ai: you can take a taxi or the train.
+user: so, how do i get to the station? ai: go straight and turn left.
+user: okay, i want to see the station. ai: go straight and turn left.
+user: actually, which way is the supermarket. ai: it is across from the park.
+user: hey, i want to see the hospital. ai: go straight and turn right.
+user: oh, how can i get to the restaurant? ai: go straight, it is on your right.
+user: do you know where the hospital is? ai: go straight and turn right.
+user: you know, where is the hotel? ai: it is right behind the main square.
+# O aile
+user: today i will visit my wife. ai: family is important. tell me about your wife.
+user: you know, i was with my mother. ai: family is important. tell me about your mother.
+user: well, today i will visit my husband. ai: family is important. tell me about your husband.
+user: i was with my wife. ai: family is important. tell me about your wife.
+user: i live with my mother. ai: family is important. tell me about your mother.
+user: oh, my wife works as a teacher. ai: your wife is a teacher. that is good work.
+user: actually, i have a daughter. ai: family is important. tell me about your daughter.
+user: oh, i have a wife. ai: family is important. tell me about your wife.
+# P rutin
+user: hey, my morning starts at five. ai: that is early. what do you do then?
+user: you know, i usually sleep at nine. ai: sleep is important. rest well.
+user: oh, i wake up at six. ai: that is early. what do you do then?
+user: hey, i walk to school every morning. ai: that is a good daily habit.
+# Q hobi
+user: well, what i enjoy is to paint? ai: that sounds like fun. how often do you paint?
+user: well, in my free time i cook. ai: that sounds like fun. how often do you cook?
+user: well, on weekends i often paint. ai: that sounds like fun. how often do you paint?
+user: on weekends i often hike. ai: that sounds like fun. how often do you hike?
+# R mevsim
+user: you know, winter is my favorite season. ai: winter is a lovely season.
+user: actually, i like autumn. ai: autumn is a lovely season.
+# S alisveris
+user: actually, i am shopping for a dress. ai: sure. what color do you want for the dress?
+user: you know, i am looking for a new hat. ai: sure. what color do you want for the hat?
+user: oh, i need a new skirt. ai: sure. what color do you want for the skirt?
+user: okay, i am shopping for a dress. ai: sure. what color do you want for the dress?
+# T cesit
+user: so, every tuesday i go cycling ai: that is great. have fun on tuesday!
+user: oh, what is tomorrow? today is saturday. ai: tomorrow is sunday.
+user: okay, chicken please no rice. ai: sure. here is your chicken.
+user: you know, today i feel hungry. ai: you should eat something.
+user: actually, i come from tokyo. ai: tokyo is a nice city. do you like it?
+user: oh, i slept early on the weekend ai: good idea. rest is very important.
+user: actually, i have a cat. ai: a cat! what is its name?
+user: oh, i feel cold now ai: put on a warm coat.
+# U fallback
+user: happy brother pharmacy watch. ai: sorry, i do not understand.
+user: tea airport pasta scarf coffee. ai: sorry, i do not understand.
+user: red bag black dance. ai: sorry, i do not understand.
+user: rain bag park. ai: sorry, i do not understand.
+user: park bag sick six. ai: sorry, i do not understand.
+user: airport jacket ten near. ai: sorry, i do not understand.
+user: jacket apples near. ai: sorry, i do not understand.
+user: two museum coffee jacket. ai: sorry, i do not understand.
+user: soup walk happy. ai: sorry, i do not understand.
+user: water monday nine bread bank. ai: sorry, i do not understand.
