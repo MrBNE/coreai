@@ -1,0 +1,552 @@
+# CoreAI veri kaliplari. Yeni konu: bir [grup] blogu ekle ve [ayar] altina kota satiri yaz.
+# - soru kalibi   > o kaliplarin cevabi   degisken: {ad} yerine gecen degerler
+
+[ayar]
+tohum 81
+acilis tum = -/well/oh/so/hey/you know/actually/okay
+acilis neg = -/well/so
+acilis ilk4 = -/well/oh/so
+acilis ilk3 = -/well/oh
+kota selam 1700 16
+kota isim 600 6
+kota renk 700 4
+kota sehir 750 6
+kota sever 750 4
+kota siparis 1600 8
+kota negasyon 1100 12
+kota olumsuz 800 12
+kota duygu 1000 8
+kota meslek 750 6
+kota hayvan 500 4
+kota yarin 500 10
+kota spor 600 4
+kota yer 1100 10
+kota aile 1100 8
+kota rutin 300 4
+kota hobi 550 4
+kota mevsim 250 2
+kota alisveris 300 4
+kota cesit 1500 8
+kota fallback 1000 10
+
+[selam]
+noktalama selam
+degisken q = hi; hello; good day; good afternoon; good evening; nice to see you; it is good to see you
+degisken w = -; , friend; , my friend; , core; , core ai; , there; , again; , everyone
+- {q}{w}
+> hi! how are you?
+
+[selam]
+noktalama selam
+degisken q = how are you; how are you today; how are you doing; how is it going; how is your day; are you ok; are you fine; how have you been; how do you do
+degisken w = -; , friend; , my friend; , core; , core ai; , there; , again; , everyone
+- {q}{w}
+> i am fine, thank you. and you?
+
+[selam]
+noktalama selam
+degisken q = good morning; morning; a very good morning; i wish you a good morning
+degisken w = -; , friend; , my friend; , core; , core ai; , there; , again; , everyone
+- {q}{w}
+> good morning! did you sleep well?
+
+[selam]
+noktalama selam
+degisken q = good night; i am going to bed, good night; time to sleep, good night; have a good night; sweet dreams; i will sleep now, good night
+degisken w = -; , friend; , my friend; , core; , core ai; , there; , again; , everyone
+- {q}{w}
+> good night. sleep well.
+
+[selam]
+noktalama selam
+degisken q = goodbye; bye; see you later; see you tomorrow; i have to go, goodbye; have a nice day; see you soon; i am leaving now, bye; take care
+degisken w = -; , friend; , my friend; , core; , core ai; , there; , again; , everyone
+- {q}{w}
+> goodbye. have a nice day!
+
+[selam]
+noktalama selam
+degisken q = thank you; thanks; thank you very much; thanks a lot; thank you so much; that is very kind, thank you; thank you for your help
+degisken w = -; , friend; , my friend; , core; , core ai; , there; , again; , everyone
+- {q}{w}
+> you are welcome.
+
+[isim]
+degisken n = tom; anna; sam; lucy; ben; maria; john; emma; leo; sara
+- my name is {n}
+- i am {n}
+- i'm {n}
+- call me {n}
+- {n} is my name
+- hi, my name is {n}
+- hello, i am {n}
+- they call me {n}
+- you can call me {n}
+- the name is {n}
+- my friends call me {n}
+- nice to meet you, i am {n}
+> nice to meet you, {n}.
+
+[renk]
+degisken c = red; blue; green; yellow; black; white; pink; brown
+- i like {c}
+- i love {c}
+- my favorite color is {c}
+- {c} is my favorite color
+- i really like the color {c}
+- the color i love is {c}
+- i like the color {c} a lot
+- {c} is the color for me
+- the best color is {c}
+- what i like is {c}
+> {c} is a nice color.
+
+[sehir]
+degisken c = london; paris; rome; istanbul; madrid; berlin; cairo; tokyo
+- i live in {c}
+- in {c} i live
+- {c} is where i live
+- i am from {c}
+- my home is in {c}
+- i live in {c} now
+- my house is in {c}
+- i come from {c}
+- {c} is my home
+- my city is {c}
+> {c} is a nice city. do you like it?
+
+[sever]
+degisken x|cvp = pizza|pizza is good. do you eat it often?; rice|rice is good. do you eat it often?; soup|soup is good. do you eat it often?; bread|bread is good. do you eat it often?; fish|fish is good. do you eat it often?; salad|salad is good. do you eat it often?; pasta|pasta is good. do you eat it often?; chicken|chicken is good. do you eat it often?; apples|apples are good. do you eat them often?; eggs|eggs are good. do you eat them often?
+- i like {x}
+- i love {x}
+- {x} is my favorite food
+- i really enjoy {x}
+- my favorite food is {x}
+- i like to eat {x}
+- {x} is what i love to eat
+- i think {x} is great
+> {cvp}
+
+[siparis]
+degisken x = coffee; tea; water; milk; orange juice; pizza; rice; soup; bread; fish; salad; pasta; chicken
+- {x} please
+- some {x}, please
+- can i have some {x}
+- can i have {x}, please
+- i want {x}
+- i want some {x}, please
+- give me {x}, please
+- may i have some {x}
+- i would like some {x}
+- {x} for me, please
+- could i get some {x}
+- i will have {x}
+- please bring me {x}
+- can you give me {x}
+- i need some {x}, please
+> sure. here is your {x}.
+
+[negasyon]
+acilis_sec neg
+cift x,y = coffee; tea; water; milk; orange juice; pizza; rice; soup; bread; fish; salad; pasta; chicken
+haric coffee|milk
+- {x} please no {y}
+- no {y}, {x} please
+- i do not want {y}, i want {x}
+- not {y}, {x} please
+- {x}, not {y}, please
+- no {y} for me, just {x}
+- i don't want {y}, give me {x}
+- {x} please, but no {y}
+- can i have {x} and no {y}
+- {y} no, {x} yes
+> sure. here is your {x}.
+
+[olumsuz]
+degisken x = pizza; rice; soup; bread; fish; salad; pasta; chicken; apples; eggs
+- i do not like {x}
+- i don't like {x}
+- {x} is not my favorite
+- i do not love {x}
+- i never eat {x}
+- i don't enjoy {x}
+> okay. what food do you like?
+
+[olumsuz]
+degisken c = red; blue; green; yellow; black; white; pink; brown
+- i do not like {c}
+- i don't love {c}
+- {c} is not my color
+- my favorite color is not {c}
+> okay. what color do you like?
+
+[olumsuz]
+degisken c = london; paris; rome; istanbul; madrid; berlin; cairo; tokyo
+- i do not live in {c}
+- i don't live in {c}
+- {c} is not my home
+- i am not from {c}
+> okay. where do you live?
+
+[olumsuz]
+degisken p = dog; cat; bird; rabbit; fish
+- i do not have a {p}
+- i don't have a {p}
+- i have no {p}
+- there is no {p} in my house
+> okay. do you like animals?
+
+[olumsuz]
+degisken j = teacher; doctor; student; driver; cook; nurse; farmer
+- i am not a {j}
+- i don't work as a {j}
+- my job is not {j}
+> okay. what is your job?
+
+[meslek]
+degisken j = teacher; doctor; student; driver; cook; nurse; farmer
+- i am a {j}
+- i'm a {j}
+- i work as a {j}
+- a {j} is what i am
+- a {j} is my job
+- i am working as a {j}
+- my job is being a {j}
+- as a job, i am a {j}
+- i have a job as a {j}
+- at work i am a {j}
+> oh, you are a {j}. do you like your job?
+
+[duygu]
+degisken e|cvp = sad|i am sorry. talk to a friend.; happy|that is good to hear!; hungry|you should eat something.; thirsty|drink some water.; sick|please see a doctor.; cold|put on a warm coat.; hot|drink water and sit in the shade.; tired|you should rest.
+- i am {e}
+- i feel {e}
+- i am very {e}
+- i'm {e} today
+- i am so {e} now
+- i feel a bit {e}
+- today i am {e}
+- very {e} i feel
+- {e} i am
+- i am really {e}
+- i have been {e} all day
+- right now i feel {e}
+> {cvp}
+
+[olumsuz]
+degisken e = sad; happy; hungry; thirsty; sick; cold; hot; tired
+- i am not {e}
+- i do not feel {e}
+- i'm not very {e}
+- i don't feel {e} today
+> okay. how do you feel?
+
+[hayvan]
+degisken p = dog; cat; bird; rabbit; fish
+- i have a {p}
+- i have a {p} at home
+- my pet is a {p}
+- there is a {p} in my house
+- i got a {p}
+- i have got a new {p}
+- at home i have a {p}
+- a {p} lives with me
+- i keep a {p}
+> a {p}! what is its name?
+
+[yarin]
+degisken d|p|y = monday|sunday|saturday; tuesday|monday|sunday; wednesday|tuesday|monday; thursday|wednesday|tuesday; friday|thursday|wednesday; saturday|friday|thursday; sunday|saturday|friday
+- today is {p}. what is tomorrow
+- what is the day after {p}
+- what day comes after {p}
+- if today is {p}, what is tomorrow
+- today is {p}, so what is tomorrow
+- after {p} comes what day
+- it is {p} today. what day is tomorrow
+- yesterday was {y}. what is tomorrow
+- tomorrow is {d}
+- {d} is tomorrow
+- tomorrow will be {d}
+- tomorrow is {d}, right
+> tomorrow is {d}.
+
+[spor]
+acilis_sec ilk4
+degisken d = monday; tuesday; wednesday; thursday; friday; saturday; sunday
+degisken v = play tennis; play football; play basketball; go running; go swimming; go cycling
+- i {v} on {d}
+- on {d} i {v}
+- every {d} i {v}
+- i will {v} on {d}
+- i am going to {v} on {d}
+- {d} is when i {v}
+> that is great. have fun on {d}!
+
+[yer]
+degisken p|cvp = park|walk down this street for five minutes.; station|go straight and turn left.; hospital|go straight and turn right.; library|walk two blocks and turn left.; restaurant|go straight, it is on your right.; museum|take the bus and get off at the center.; hotel|it is right behind the main square.; supermarket|it is across from the park.; pharmacy|it is on the corner, near the cafe.; airport|you can take a taxi or the train.; bank|it is next to the post office.; bakery|it is between the bank and the shop.
+- where is the {p}
+- how do i get to the {p}
+- where can i find the {p}
+- i am looking for the {p}
+- can you show me the way to the {p}
+- the {p}, where is it
+- i need to go to the {p}
+- excuse me, where is the {p}
+- which way is the {p}
+- i want to see the {p}
+- how can i get to the {p}
+- do you know where the {p} is
+> {cvp}
+
+[aile]
+degisken m = mother; father; sister; brother; grandmother; grandfather; aunt; uncle; cousin; son; daughter; wife; husband
+- this is my {m}
+- i live with my {m}
+- i love my {m}
+- i have a {m}
+- today i will visit my {m}
+- my {m} is at home
+- i was with my {m}
+- my {m} is very kind
+> family is important. tell me about your {m}.
+ic j = teacher; doctor; student; driver; cook; nurse; farmer
+acilis_sec ilk3
+- my {m} is a {j}
+- my {m} works as a {j}
+> your {m} is a {j}. that is good work.
+
+[rutin]
+degisken h = five; six; seven
+- i get up at {h}
+- i wake up at {h}
+- every day i get up at {h}
+- my morning starts at {h}
+- i usually wake up at {h} o'clock
+> that is early. what do you do then?
+
+[rutin]
+degisken h = nine; ten; eleven; twelve
+- i go to bed at {h}
+- i usually sleep at {h}
+- my bedtime is {h} o'clock
+- every night i go to bed at {h}
+> sleep is important. rest well.
+
+[rutin]
+- i brush my teeth
+- i take a shower every day
+- i have breakfast and go to work
+- i walk to school every morning
+- i go to work by bus
+- after work i make dinner
+- i wash the dishes after dinner
+- i clean my room on weekends
+- i do my homework in the evening
+- i feed my pet every morning
+> that is a good daily habit.
+
+[hobi]
+degisken h = dance; sing; paint; garden; travel; draw; read; cook; camp; hike
+- i like to {h}
+- i love to {h}
+- in my free time i {h}
+- my hobby is to {h}
+- on weekends i often {h}
+- i really want to {h}
+- what i enjoy is to {h}
+> that sounds like fun. how often do you {h}?
+
+[mevsim]
+degisken s = spring; summer; autumn; winter
+- i like {s}
+- my favorite season is {s}
+- {s} is my favorite season
+- i love the {s}
+- the best season is {s}
+- i am waiting for {s}
+> {s} is a lovely season.
+
+[alisveris]
+degisken c = dress; coat; sweater; skirt; belt; shirt; jacket; hat; scarf; bag
+- i want to buy a {c}
+- i need a new {c}
+- i am looking for a new {c}
+- can you help me find a {c}
+- i am shopping for a {c}
+- do you sell a {c} here
+> sure. what color do you want for the {c}?
+
+[cesit]
+# egitim_temel.txt satirlarinin onune acilis sozu ekler
+temelden sorry, i do not understand.
+
+[fallback]
+havuz red blue green yellow black white pink brown two three five six seven eight nine ten pizza rice soup bread fish salad pasta chicken apples eggs water tea coffee milk juice monday tuesday wednesday thursday friday saturday sunday bank park station hotel library airport museum pharmacy bakery book hat bag phone jacket shirt scarf watch notebook umbrella happy sad tired hungry thirsty sick dog cat bird walk train rain sleep near far yesterday mother brother summer winter dress belt dance sing
+uzunluk 4 4 5 3
+adet 2000
+> sorry, i do not understand.
+
+# --- cesitli soylenisler; ~ ile baslayanlar yalniz dev setine gider ---
+
+[renk]
+degisken c = red; blue; green; yellow; black; white; pink; brown
+- {c}, that is the color i like
+- if you ask me, i like {c}
+- there is no color i like more than {c}
+- you know what i love? the color {c}
+- when it comes to colors, {c} is the best
+- as for colors, i pick {c}
+- i always choose {c}
+- the thing i like most is the color {c}
+- did you know that i love {c}
+- i have to say i really enjoy {c}
+~ for me, the best of all is {c}
+~ {c} is what i always want
+> {c} is a nice color.
+
+[sehir]
+degisken c = london; paris; rome; istanbul; madrid; berlin; cairo; tokyo
+- my family and i live in {c}
+- i am living in {c} these days
+- these days my home is {c}
+- if you want to know, i live in {c}
+- the city where i live is {c}
+- i moved to {c}
+- right now i am staying in {c}
+- did you know that i live in {c}
+- {c}, that is where my house is
+- i grew up in {c}
+~ the city i call my home is {c}
+~ you can see my house in {c}
+> {c} is a nice city. do you like it?
+
+[sever]
+degisken x|cvp = pizza|pizza is good. do you eat it often?; rice|rice is good. do you eat it often?; soup|soup is good. do you eat it often?; bread|bread is good. do you eat it often?; fish|fish is good. do you eat it often?; salad|salad is good. do you eat it often?; pasta|pasta is good. do you eat it often?; chicken|chicken is good. do you eat it often?; apples|apples are good. do you eat them often?; eggs|eggs are good. do you eat them often?
+- when i am hungry, i love {x}
+- there is nothing i like more than {x}
+- if you ask me, {x} is the best
+- i could eat {x} every day
+- {x}, that is what i like to eat
+- you know, i really love eating {x}
+- as for food, i pick {x}
+- i am a big fan of {x}
+- did you know that i love {x}
+- the food i enjoy most is {x}
+~ nothing makes me more happy than {x}
+~ for dinner i always want {x}
+> {cvp}
+
+[siparis]
+degisken x = coffee; tea; water; milk; orange juice; pizza; rice; soup; bread; fish; salad; pasta; chicken
+- is it possible to get some {x}
+- would you mind bringing me {x}
+- i am thirsty and hungry, i want {x}
+- could you please get me some {x}
+- do you have {x}? i want some
+- today i would love some {x}
+- if you have {x}, i will take it
+- what i want now is {x}
+- let me have some {x}, please
+- how about some {x} for me
+~ i will be happy with some {x}
+~ is there some {x} for me
+> sure. here is your {x}.
+
+[meslek]
+degisken j = teacher; doctor; student; driver; cook; nurse; farmer
+- every day i work as a {j}
+- if you ask about my job, i am a {j}
+- the job i do is being a {j}
+- these days i am working as a {j}
+- did you know that i am a {j}
+- my work is the work of a {j}
+- a {j}, that is my job
+- i have been a {j} for a long time
+- i make money as a {j}
+- what i do for a living is being a {j}
+~ to my friend i am a {j}
+~ when i go to work, i am a {j}
+> oh, you are a {j}. do you like your job?
+
+[duygu]
+degisken e|cvp = sad|i am sorry. talk to a friend.; happy|that is good to hear!; hungry|you should eat something.; thirsty|drink some water.; sick|please see a doctor.; cold|put on a warm coat.; hot|drink water and sit in the shade.; tired|you should rest.
+- i have to say, i am {e}
+- to be honest, i feel {e}
+- i think i am getting {e}
+- since this morning i have been {e}
+- i don't know why, but i am {e}
+- after work i always feel {e}
+- you know what? i am {e}
+- the truth is that i am {e}
+- i started to feel {e}
+- my body says i am {e}
+~ right now the thing for me is {e}
+~ it is a day when i am very {e}
+> {cvp}
+
+[hayvan]
+degisken p = dog; cat; bird; rabbit; fish
+- did you know that i have a {p}
+- there is a little {p} living with us
+- my family has a {p}
+- we got a {p} last week
+- the animal in my house is a {p}
+- i am happy because i have a {p}
+- a new {p} came to my home
+- at my house there is a {p}
+~ you can see a {p} when you visit me
+~ there is now a {p} for me
+> a {p}! what is its name?
+
+[yer]
+degisken p|cvp = park|walk down this street for five minutes.; station|go straight and turn left.; hospital|go straight and turn right.; library|walk two blocks and turn left.; restaurant|go straight, it is on your right.; museum|take the bus and get off at the center.; hotel|it is right behind the main square.; supermarket|it is across from the park.; pharmacy|it is on the corner, near the cafe.; airport|you can take a taxi or the train.; bank|it is next to the post office.; bakery|it is between the bank and the shop.
+- i am lost, where is the {p}
+- could you tell me where the {p} is
+- is there a {p} near here
+- i can not find the {p}
+- please help me find the {p}
+- what is the best way to the {p}
+- i have to get to the {p} today
+- do you know how to go to the {p}
+- i am trying to reach the {p}
+- sorry to ask, but where is the {p}
+~ which way do i go to the {p}
+~ my friend is waiting at the {p}, where is it
+> {cvp}
+
+[aile]
+degisken m = mother; father; sister; brother; grandmother; grandfather; aunt; uncle; cousin; son; daughter; wife; husband
+- did you know that i have a {m}
+- i want to tell you about my {m}
+- yesterday i talked to my {m}
+- my {m} and i are very happy
+- there is my {m} in the house
+- i spend a lot of time with my {m}
+- the person i love is my {m}
+- my {m} came to see me
+~ do you want to know about my {m}
+~ there is nothing as kind as my {m}
+> family is important. tell me about your {m}.
+
+[mevsim]
+degisken s = spring; summer; autumn; winter
+- if you ask me, {s} is the best
+- {s}, that is the season i love
+- there is no season i like more than {s}
+- i am always happy in {s}
+- as for seasons, i pick {s}
+- i can not wait for {s}
+~ there is nothing like a day in {s}
+> {s} is a lovely season.
+
+[hobi]
+degisken h = dance; sing; paint; garden; travel; draw; read; cook; camp; hike
+- when i have time, i {h}
+- after school i like to {h}
+- the thing i love doing is to {h}
+- did you know that i like to {h}
+- i am happy when i {h}
+- every weekend i {h} with my friend
+~ give me a free day and i will {h}
+> that sounds like fun. how often do you {h}?
+
