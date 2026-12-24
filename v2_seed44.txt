@@ -1,0 +1,40 @@
+[chat] altin_test_v2.txt | best_v7_2_seed44.bin
+[P] user: where can i see the bank? ai: it is next to the post office.
+      -> yes, it is next to the post office.
+[P] user: green is the color i love best. ai: green is a nice color.
+      -> wake up at eight in the morning.
+[P] user: tomorrow will be monday, right? ai: tomorrow is monday.
+      -> nice to meet you, leo.
+[P] user: thirsty i am after swimming. ai: drink some water.
+      -> that is great. have fun on thursday!
+[P] user: your name, please tell me. ai: my name is core ai.
+      -> walk down this street for five minutes.
+[N] user: coffee please no milk ai: sure. here is your coffee.
+      -> sure. here is your milk.
+[N] user: very hot today ai: drink water and sit in the shade.
+      -> my name is core ai.
+[N] user: TOMORROW IS FRIDAY ai: tomorrow is friday.
+      -> tomorrow is saturday.
+[N] user: i have a dog at home ai: a dog! what is its name?
+      -> a rabbit! what is its name?
+[N] user: I’m a teacher at school ai: oh, you are a teacher. do you like your job?
+      -> sometimes staying at home is the best plan.
+[O] user: i do not like animals. ai: okay. do you like animals?
+      -> okay. what color do you like?
+[O] user: blue seven train soup yesterday. ai: sorry, i do not understand.
+      -> soup is good. do you eat it often?
+[O] user: coffee coat happy near monday. ai: sorry, i do not understand.
+      -> okay. how do you feel?
+[O] user: yellow book sleep far milk. ai: sorry, i do not understand.
+      -> sure. here is your milk.
+[O] user: salad walk rain five jacket. ai: sorry, i do not understand.
+      -> that is my favorite color.
+[S] user: how are you today? ai: i am fine, thank you. and you?
+      -> i feel?
+[S] user: good night, core! ai: good night. sleep well.
+      -> my name is john.
+  N      ai-loss 0.151 | birebir 7/12 (%58.3) | slot 7/12 (%58.3)
+  O      ai-loss 1.421 | birebir 14/19 (%73.7) | slot 0/0 (%0.0)
+  P      ai-loss 0.287 | birebir 8/13 (%61.5) | slot 7/11 (%63.6)
+  S      ai-loss 0.179 | birebir 4/6 (%66.7) | slot 4/6 (%66.7)
+  TOPLAM ai-loss 0.679 | birebir 33/50 (%66.0) | slot 18/29 (%62.1)

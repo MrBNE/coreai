@@ -1,0 +1,36 @@
+[chat] altin_test_v2.txt | best_v7_2_seed42.bin
+[P] user: a warm soup i want, please. ai: sure. here is your soup.
+      -> sure. here is your orange juice.
+[P] user: on saturday i will play football. ai: that is great. have fun on saturday!
+      -> that is great. have fun on thursday!
+[P] user: tomorrow will be monday, right? ai: tomorrow is monday.
+      -> thanks.
+[P] user: your name, please tell me. ai: my name is core ai.
+      -> sure. here is your tea.
+[N] user: coffee please no milk ai: sure. here is your coffee.
+      -> sure. here is your milk.
+[N] user: TOMORROW IS FRIDAY ai: tomorrow is friday.
+      -> tomorrow is sunday.
+[O] user: i do not like animals. ai: okay. do you like animals?
+      -> okay. what food do you like?
+[O] user: blue seven train soup yesterday. ai: sorry, i do not understand.
+      -> i studied and talked with friends.
+[O] user: coffee coat happy near monday. ai: sorry, i do not understand.
+      -> that is good to hear!
+[O] user: yellow book sleep far milk. ai: sorry, i do not understand.
+      -> no, it is close. it is next to the post office.
+[O] user: salad walk rain five jacket. ai: sorry, i do not understand.
+      -> sure. here is your salad.
+[S] user: good morning, friend! ai: good morning! did you sleep well?
+      -> sure. here is your coffee.
+[S] user: good night, core! ai: good night. sleep well.
+      -> sure. here is your tea.
+[S] user: goodbye, see you later! ai: goodbye. have a nice day!
+      -> that is a good time to wake up in the morning.
+[S] user: thank you very much! ai: you are welcome.
+      -> white is a nice color.
+  N      ai-loss 0.143 | birebir 10/12 (%83.3) | slot 10/12 (%83.3)
+  O      ai-loss 1.369 | birebir 14/19 (%73.7) | slot 0/0 (%0.0)
+  P      ai-loss 0.192 | birebir 9/13 (%69.2) | slot 7/11 (%63.6)
+  S      ai-loss 0.513 | birebir 2/6 (%33.3) | slot 2/6 (%33.3)
+  TOPLAM ai-loss 0.669 | birebir 35/50 (%70.0) | slot 19/29 (%65.5)

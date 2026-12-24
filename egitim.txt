@@ -1,0 +1,1805 @@
+user: to i please am of. ai: sorry, i do not understand.
+user: what is tomorrow? today is friday ai: tomorrow is saturday.
+user: what day is after friday? ai: tomorrow is saturday.
+user: i am hungry. ai: you should eat something.
+user: i don't live in madrid. ai: okay. where do you live?
+user: how long does it take? ai: it takes about twenty minutes.
+user: every wednesday i go running. ai: that is great. have fun on wednesday!
+user: on monday i play basketball. ai: that is great. have fun on monday!
+user: a teacher, i am ai: oh, you are a teacher. do you like your job?
+user: i am a cook ai: oh, you are a cook. do you like your job?
+user: i played football on the weekend. ai: awesome! did your team win?
+user: yesterday i read a book. ai: nice! what book did you read?
+user: on saturday i play tennis ai: that is great. have fun on saturday!
+user: i love eggs ai: eggs are good. do you eat them often?
+user: i cooked dinner on the weekend ai: great! what did you cook?
+user: excuse me, how do i get to the park? ai: walk down this street for five minutes.
+user: cold, i am today ai: put on a warm coat.
+user: hi, i'm anna ai: nice to meet you, anna.
+user: yesterday i cooked dinner ai: great! what did you cook?
+user: i like pizza. ai: pizza is good. do you eat it often?
+user: what is tomorrow? today is friday. ai: tomorrow is saturday.
+user: am i late? ai: no, you are right on time.
+user: i am from istanbul ai: istanbul is a nice city. do you like it?
+user: what should i do if it is warm ai: a light shirt is enough today.
+user: i don't have a bird. ai: okay. do you like animals?
+user: i drink coffee in the morning. ai: coffee helps wake you up!
+user: football on tuesday i play. ai: that is great. have fun on tuesday!
+user: i love bread. ai: bread is good. do you eat it often?
+user: i play football every thursday. ai: that is great. have fun on thursday!
+user: is it stormy today ai: it is stormy today. stay inside and be safe.
+user: i want to buy a shirt ai: sure! the shirt costs twenty dollars.
+user: tennis on monday i play. ai: that is great. have fun on monday!
+user: i am not very sad. ai: okay. how do you feel?
+user: can you tell me the way to the bakery ai: it is between the bank and the shop.
+user: the restaurant, where is it? ai: go straight, it is on your right.
+user: cairo, that is my city. ai: cairo is a nice city. do you like it?
+user: i go to bed at eleven. ai: getting enough sleep is very good for you.
+user: no, i do not like rice. ai: okay. what food do you like?
+user: i study english every day. ai: great habit! you will improve quickly.
+user: some orange juice, i want. ai: sure. here is your orange juice.
+user: hello, i am sara. ai: nice to meet you, sara.
+user: i am tired. ai: you should rest.
+user: basketball on saturday i play. ai: that is great. have fun on saturday!
+user: i play basketball every wednesday ai: that is great. have fun on wednesday!
+user: let us meet at nine o'clock. ai: sure, see you at nine o'clock!
+user: i work as a student. ai: oh, you are a student. do you like your job?
+user: i don't live in berlin. ai: okay. where do you live?
+user: hello, my name is tom ai: nice to meet you, tom.
+user: i come from cairo. ai: cairo is a nice city. do you like it?
+user: i love soup ai: soup is good. do you eat it often?
+user: i am sick. ai: please see a doctor.
+user: it is stormy today ai: stay inside and be safe.
+user: in my free time i like watching movies. ai: movies are fun! what kind do you like?
+user: goodbye. ai: goodbye. have a nice day!
+user: my family has a fish ai: a fish! what is its name?
+user: to please does am the. ai: sorry, i do not understand.
+user: excuse me, how do i get to the restaurant ai: go straight, it is on your right.
+user: on wednesday, swimming i go. ai: that is great. have fun on wednesday!
+user: the weather is cloudy ai: maybe it will rain later.
+user: orange juice, please ai: sure. here is your orange juice.
+user: can you tell me the way to the station? ai: go straight and turn left.
+user: to a does ai: sorry, i do not understand.
+user: i am a farmer. ai: oh, you are a farmer. do you like your job?
+user: i don't feel tired ai: okay. how do you feel?
+user: today is wednesday. what is tomorrow ai: tomorrow is thursday.
+user: goodbye. ai: goodbye. have a nice day!
+user: in the morning i drink coffee. ai: coffee helps wake you up!
+user: what time do you open? ai: we open at nine in the morning.
+user: on friday i play tennis. ai: that is great. have fun on friday!
+user: good night ai: good night. sleep well.
+user: can i see that shirt, please ai: of course. here is the shirt.
+user: please i. ai: sorry, i do not understand.
+user: i don't like fish ai: okay. what food do you like?
+user: every sunday i go swimming. ai: that is great. have fun on sunday!
+user: on thursday i play basketball ai: that is great. have fun on thursday!
+user: i don't like pink ai: okay. what color do you like?
+user: on friday i go running. ai: that is great. have fun on friday!
+user: football on wednesday i play. ai: that is great. have fun on wednesday!
+user: on monday i go running. ai: that is great. have fun on monday!
+user: does it of do. ai: sorry, i do not understand.
+user: please. ai: sorry, i do not understand.
+user: today i feel sick ai: please see a doctor.
+user: it is sunny today ai: wear sunglasses and enjoy the sun.
+user: it looks snowy outside ai: wear a heavy coat and boots.
+user: what should i do if it is rainy ai: take an umbrella with you.
+user: every sunday i go running. ai: that is great. have fun on sunday!
+user: on sunday i play football. ai: that is great. have fun on sunday!
+user: i love the color white ai: white is a nice color.
+user: i'm a student. ai: oh, you are a student. do you like your job?
+user: please of be to. ai: sorry, i do not understand.
+user: i like the color blue. ai: blue is a nice color.
+user: no, i am not a farmer ai: okay. what is your job?
+user: can you tell me the way to the supermarket ai: it is across from the park.
+user: my hobby is learning languages ai: that is amazing. practice makes it easier!
+user: cold, i am not ai: okay. how do you feel?
+user: i am not happy. ai: okay. how do you feel?
+user: there is a dog in my house. ai: a dog! what is its name?
+user: hungry, i am today. ai: you should eat something.
+user: no, i am not a student ai: okay. what is your job?
+user: i am not tired ai: okay. how do you feel?
+user: i feel hot now. ai: drink water and sit in the shade.
+user: you the please does. ai: sorry, i do not understand.
+user: i am from cairo ai: cairo is a nice city. do you like it?
+user: hi, my name is emma. ai: nice to meet you, emma.
+user: i play basketball on saturday. ai: that is great. have fun on saturday!
+user: i like the color pink. ai: pink is a nice color.
+user: every thursday i play basketball. ai: that is great. have fun on thursday!
+user: i'm happy today ai: that is good to hear!
+user: my family has a rabbit. ai: a rabbit! what is its name?
+user: i really do not like fish ai: okay. what food do you like?
+user: i want some bread, please. ai: sure. here is your bread.
+user: i slept early on the weekend. ai: good idea. rest is very important.
+user: i have no dog ai: okay. do you like animals?
+user: green is not my color. ai: okay. what color do you like?
+user: i love the color green. ai: green is a nice color.
+user: yesterday i stayed at home. ai: sometimes staying at home is the best plan.
+user: berlin, that is my city ai: berlin is a nice city. do you like it?
+user: i am not very sick ai: okay. how do you feel?
+user: i go running on sunday. ai: that is great. have fun on sunday!
+user: on wednesday i go cycling. ai: that is great. have fun on wednesday!
+user: i live in rome. ai: rome is a nice city. do you like it?
+user: i go swimming every friday. ai: that is great. have fun on friday!
+user: is the pharmacy far from here? ai: no, it is close. it is on the corner, near the cafe.
+user: i enjoy watching movies. ai: movies are fun! what kind do you like?
+user: i feel thirsty now ai: drink some water.
+user: i feel sick now. ai: please see a doctor.
+user: i go cycling on wednesday ai: that is great. have fun on wednesday!
+user: on wednesday i play tennis ai: that is great. have fun on wednesday!
+user: my job is cook ai: oh, you are a cook. do you like your job?
+user: i enjoy traveling. ai: traveling is exciting. where do you want to go next?
+user: i am fine, thank you. ai: that is good to hear!
+user: sick, i am. ai: please see a doctor.
+user: i am not thirsty ai: okay. how do you feel?
+user: can i have some salad ai: sure. here is your salad.
+user: be am. ai: sorry, i do not understand.
+user: i go running every friday. ai: that is great. have fun on friday!
+user: when is lunch time ai: lunch time is at twelve o'clock.
+user: i do. ai: sorry, i do not understand.
+user: hello, i am emma ai: nice to meet you, emma.
+user: today i feel hungry ai: you should eat something.
+user: no, i am not thirsty today ai: okay. how do you feel?
+user: blue is my favorite color. ai: blue is a nice color.
+user: a do please ai: sorry, i do not understand.
+user: i feel very hungry today ai: you should eat something.
+user: what time is it? it is two in the afternoon. ai: thanks. it is two in the afternoon.
+user: i do not like pasta ai: okay. what food do you like?
+user: i want some fish, please ai: sure. here is your fish.
+user: can i see that scarf, please? ai: of course. here is the scarf.
+user: hello, my name is ben ai: nice to meet you, ben.
+user: a cook, i am. ai: oh, you are a cook. do you like your job?
+user: last night i played football. ai: awesome! did your team win?
+user: every thursday i play basketball ai: that is great. have fun on thursday!
+user: tennis on sunday i play ai: that is great. have fun on sunday!
+user: how much is this bag ai: the bag is thirty dollars.
+user: is it cloudy today? ai: it is cloudy today. maybe it will rain later.
+user: on monday, swimming i go ai: that is great. have fun on monday!
+user: on friday i play football. ai: that is great. have fun on friday!
+user: what is tomorrow? today is saturday. ai: tomorrow is sunday.
+user: i can. ai: sorry, i do not understand.
+user: what is tomorrow? today is thursday. ai: tomorrow is friday.
+user: can i have water ai: sure. here is your water.
+user: the weather is rainy ai: take an umbrella with you.
+user: can you tell me the way to the bank? ai: it is next to the post office.
+user: i play football every sunday. ai: that is great. have fun on sunday!
+user: what day is after saturday? ai: tomorrow is sunday.
+user: what is your name? ai: my name is core ai.
+user: my name is anna ai: nice to meet you, anna.
+user: excuse me, how do i get to the bakery? ai: it is between the bank and the shop.
+user: how much is this scarf? ai: the scarf is fifteen dollars.
+user: i come from london. ai: london is a nice city. do you like it?
+user: the meeting starts at six in the evening. ai: okay, i will remember the meeting at six.
+user: i want some milk, please ai: sure. here is your milk.
+user: in my free time i like reading books ai: books are wonderful. what do you like to read?
+user: there is a dog in my house ai: a dog! what is its name?
+user: yellow, i love that color. ai: yellow is a nice color.
+user: i enjoy playing music. ai: that is a cool hobby. what instrument do you play?
+user: i play football on wednesday. ai: that is great. have fun on wednesday!
+user: it looks cloudy outside ai: maybe it will rain later.
+user: how much is this book? ai: the book is twelve dollars.
+user: my favorite color is brown. ai: brown is a nice color.
+user: i'm a teacher. ai: oh, you are a teacher. do you like your job?
+user: rome is not my home. ai: okay. where do you live?
+user: do you have a cup? ai: yes, we have a nice cup for six dollars.
+user: can i have tea? ai: sure. here is your tea.
+user: i like the color red ai: red is a nice color.
+user: pink is my favorite color. ai: pink is a nice color.
+user: i do not like pizza. ai: okay. what food do you like?
+user: football on thursday i play. ai: that is great. have fun on thursday!
+user: hello! ai: hi! how are you?
+user: can i see that watch, please? ai: of course. here is the watch.
+user: hi, my name is lucy ai: nice to meet you, lucy.
+user: every sunday i go cycling. ai: that is great. have fun on sunday!
+user: every saturday i play basketball. ai: that is great. have fun on saturday!
+user: i'm very tired ai: you should rest.
+user: i play basketball on sunday ai: that is great. have fun on sunday!
+user: do you have a umbrella ai: yes, we have a nice umbrella for eight dollars.
+user: yesterday i cleaned the house ai: good job. now you can relax.
+user: in madrid, i live. ai: madrid is a nice city. do you like it?
+user: i have a bird and i love it. ai: a bird! what is its name?
+user: do you have a smaller size? ai: yes, let me check a smaller size for you.
+user: my name is maria. ai: nice to meet you, maria.
+user: can i pay with cash? ai: yes, cash is fine.
+user: brown, i don't like. ai: okay. what color do you like?
+user: every thursday i play football ai: that is great. have fun on thursday!
+user: no, i am not a driver ai: okay. what is your job?
+user: every thursday i play tennis ai: that is great. have fun on thursday!
+user: where is the supermarket? ai: it is across from the park.
+user: on saturday i play football ai: that is great. have fun on saturday!
+user: hi, i am emma ai: nice to meet you, emma.
+user: leo, that is my name. ai: nice to meet you, leo.
+user: i do not like pasta. ai: okay. what food do you like?
+user: the weather is foggy ai: drive carefully on the road.
+user: i work as a nurse. ai: oh, you are a nurse. do you like your job?
+user: do you have a notebook ai: yes, we have a nice notebook for five dollars.
+user: every wednesday i play basketball. ai: that is great. have fun on wednesday!
+user: i am thirsty. ai: drink some water.
+user: i come from paris. ai: paris is a nice city. do you like it?
+user: basketball on thursday i play ai: that is great. have fun on thursday!
+user: on wednesday i go swimming ai: that is great. have fun on wednesday!
+user: i like the color black. ai: black is a nice color.
+user: can i see that umbrella, please? ai: of course. here is the umbrella.
+user: good night. ai: good night. sleep well.
+user: hello, i am john. ai: nice to meet you, john.
+user: i am not very tired. ai: okay. how do you feel?
+user: i come from rome. ai: rome is a nice city. do you like it?
+user: hello, my name is sara ai: nice to meet you, sara.
+user: my family has a fish. ai: a fish! what is its name?
+user: i don't feel happy. ai: okay. how do you feel?
+user: salad, i don't like. ai: okay. what food do you like?
+user: i visited my friend on the weekend. ai: that is nice. did you have a good time?
+user: white, i like it. ai: white is a nice color.
+user: the meeting starts at ten in the night. ai: okay, i will remember the meeting at ten.
+user: can i have coffee ai: sure. here is your coffee.
+user: my hobby is reading books ai: books are wonderful. what do you like to read?
+user: i go to bed at eleven ai: getting enough sleep is very good for you.
+user: my name is tom. ai: nice to meet you, tom.
+user: how are you? ai: i am fine, thank you. and you?
+user: pink, i don't like ai: okay. what color do you like?
+user: hi, i'm ben ai: nice to meet you, ben.
+user: on wednesday, cycling i go. ai: that is great. have fun on wednesday!
+user: can you help me? ai: yes. what do you need?
+user: red, i don't like. ai: okay. what color do you like?
+user: i do not like soup. ai: okay. what food do you like?
+user: hello, i am sara ai: nice to meet you, sara.
+user: good morning. ai: good morning! did you sleep well?
+user: i want some milk, please. ai: sure. here is your milk.
+user: i don't like bread. ai: okay. what food do you like?
+user: can i see that jacket, please? ai: of course. here is the jacket.
+user: thank you. ai: you are welcome.
+user: i feel sick. ai: please see a doctor.
+user: i am fine, thank you ai: that is good to hear!
+user: let us meet at six o'clock ai: sure, see you at six o'clock!
+user: i really like yellow. ai: yellow is a nice color.
+user: what day is after thursday ai: tomorrow is friday.
+user: i don't feel hot ai: okay. how do you feel?
+user: how much is this hat ai: the hat is ten dollars.
+user: on wednesday, running i go ai: that is great. have fun on wednesday!
+user: hello, i am john ai: nice to meet you, john.
+user: hello, my name is ben. ai: nice to meet you, ben.
+user: i am from cairo. ai: cairo is a nice city. do you like it?
+user: i read a book on the weekend ai: nice! what book did you read?
+user: the hotel, where is it? ai: it is right behind the main square.
+user: did you have a good day? ai: yes, it was a very good day!
+user: is it stormy today? ai: it is stormy today. stay inside and be safe.
+user: i am not very hungry. ai: okay. how do you feel?
+user: my hobby is cooking new food. ai: cooking is great. what is your favorite dish?
+user: i play basketball every thursday. ai: that is great. have fun on thursday!
+user: is the hotel far from here? ai: no, it is close. it is right behind the main square.
+user: i eat breakfast at eight. ai: breakfast is an important meal.
+user: i feel sad. ai: i am sorry. talk to a friend.
+user: is it the ai: sorry, i do not understand.
+user: i go swimming every thursday. ai: that is great. have fun on thursday!
+user: i want some coffee, please. ai: sure. here is your coffee.
+user: hello, i am sam ai: nice to meet you, sam.
+user: i don't like yellow. ai: okay. what color do you like?
+user: my hobby is taking photos ai: photography is a lovely hobby.
+user: i am a doctor now ai: oh, you are a doctor. do you like your job?
+user: i go swimming on thursday. ai: that is great. have fun on thursday!
+user: i don't live in cairo. ai: okay. where do you live?
+user: a can be. ai: sorry, i do not understand.
+user: on sunday, swimming i go. ai: that is great. have fun on sunday!
+user: hello! ai: hi! how are you?
+user: hello, i am ben ai: nice to meet you, ben.
+user: i finish work at eight in the evening. ai: that sounds nice. enjoy your evening!
+user: do can does ai: sorry, i do not understand.
+user: no, i do not live in istanbul. ai: okay. where do you live?
+user: i am very cold. ai: put on a warm coat.
+user: coffee, can i have ai: sure. here is your coffee.
+user: i feel cold. ai: put on a warm coat.
+user: when is lunch time? ai: lunch time is at twelve o'clock.
+user: hungry, i am. ai: you should eat something.
+user: a farmer, i am. ai: oh, you are a farmer. do you like your job?
+user: pink is not my color. ai: okay. what color do you like?
+user: i study english every day. ai: great habit! you will improve quickly.
+user: i feel very sad today ai: i am sorry. talk to a friend.
+user: i want some tea, please ai: sure. here is your tea.
+user: blue, i don't like. ai: okay. what color do you like?
+user: i go cycling every tuesday. ai: that is great. have fun on tuesday!
+user: the is. ai: sorry, i do not understand.
+user: the weather is rainy. ai: take an umbrella with you.
+user: chicken, i don't like. ai: okay. what food do you like?
+user: at home, a cat i have ai: a cat! what is its name?
+user: it is freezing today. ai: stay warm and drink something hot.
+user: my name is sara. ai: nice to meet you, sara.
+user: i love the color brown ai: brown is a nice color.
+user: i really like red ai: red is a nice color.
+user: i like salad. ai: salad is good. do you eat it often?
+user: hi, my name is sara ai: nice to meet you, sara.
+user: how long does it take ai: it takes about twenty minutes.
+user: today is saturday. what is tomorrow ai: tomorrow is sunday.
+user: my family has a rabbit ai: a rabbit! what is its name?
+user: i studied english on the weekend. ai: great work! keep practicing every day.
+user: i am from rome ai: rome is a nice city. do you like it?
+user: football on monday i play. ai: that is great. have fun on monday!
+user: i go cycling on sunday ai: that is great. have fun on sunday!
+user: my hobby is reading books. ai: books are wonderful. what do you like to read?
+user: i go swimming every sunday ai: that is great. have fun on sunday!
+user: i'm cold. ai: put on a warm coat.
+user: goodbye ai: goodbye. have a nice day!
+user: can you tell me the way to the pharmacy ai: it is on the corner, near the cafe.
+user: it do. ai: sorry, i do not understand.
+user: can i have some milk, please ai: sure. here is your milk.
+user: my family has a cat ai: a cat! what is its name?
+user: i go swimming on saturday ai: that is great. have fun on saturday!
+user: my favorite color is white ai: white is a nice color.
+user: how much is this hat? ai: the hat is ten dollars.
+user: i'm a nurse ai: oh, you are a nurse. do you like your job?
+user: i don't like salad. ai: okay. what food do you like?
+user: do you have a watch? ai: yes, we have a nice watch for forty dollars.
+user: hello, my name is sara. ai: nice to meet you, sara.
+user: i feel thirsty ai: drink some water.
+user: i am a driver. ai: oh, you are a driver. do you like your job?
+user: i like rice. ai: rice is good. do you eat it often?
+user: cook, that is my job. ai: oh, you are a cook. do you like your job?
+user: my home is in rome. ai: rome is a nice city. do you like it?
+user: hello, i'm tom. ai: nice to meet you, tom.
+user: i do not like fish. ai: okay. what food do you like?
+user: on monday i go cycling. ai: that is great. have fun on monday!
+user: what time is it? it is nine in the evening. ai: thanks. it is nine in the evening.
+user: on friday, cycling i go. ai: that is great. have fun on friday!
+user: i play tennis on saturday. ai: that is great. have fun on saturday!
+user: is of to. ai: sorry, i do not understand.
+user: my family has a dog ai: a dog! what is its name?
+user: orange juice, can i have? ai: sure. here is your orange juice.
+user: no, i do not like black. ai: okay. what color do you like?
+user: sad, i am ai: i am sorry. talk to a friend.
+user: i like fish ai: fish is good. do you eat it often?
+user: is i the it you. ai: sorry, i do not understand.
+user: i go swimming every thursday ai: that is great. have fun on thursday!
+user: how was your weekend ai: it was great, thank you. how was yours?
+user: is the supermarket far from here ai: no, it is close. it is across from the park.
+user: no, i do not like pink ai: okay. what color do you like?
+user: i want some pasta, please. ai: sure. here is your pasta.
+user: football on sunday i play. ai: that is great. have fun on sunday!
+user: hello! ai: hi! how are you?
+user: i want to buy a hat. ai: sure! the hat costs ten dollars.
+user: i feel very hot today. ai: drink water and sit in the shade.
+user: every friday i play tennis ai: that is great. have fun on friday!
+user: every tuesday i go running ai: that is great. have fun on tuesday!
+user: i drink tea in the evening. ai: tea is very relaxing in the evening.
+user: i'm hot. ai: drink water and sit in the shade.
+user: is the pharmacy far from here ai: no, it is close. it is on the corner, near the cafe.
+user: in paris, i live. ai: paris is a nice city. do you like it?
+user: what should i do if it is foggy ai: drive carefully on the road.
+user: my name is anna. ai: nice to meet you, anna.
+user: can i have some soup ai: sure. here is your soup.
+user: i am not very thirsty. ai: okay. how do you feel?
+user: i play basketball every saturday. ai: that is great. have fun on saturday!
+user: every sunday i play tennis ai: that is great. have fun on sunday!
+user: i want some rice, please. ai: sure. here is your rice.
+user: where is the hotel ai: it is right behind the main square.
+user: green is my favorite color ai: green is a nice color.
+user: can i have some water, please? ai: sure. here is your water.
+user: i play football every monday ai: that is great. have fun on monday!
+user: milk, please. ai: sure. here is your milk.
+user: on saturday, running i go. ai: that is great. have fun on saturday!
+user: i feel hot. ai: drink water and sit in the shade.
+user: i don't feel sick. ai: okay. how do you feel?
+user: i like the color white. ai: white is a nice color.
+user: is it cloudy today ai: it is cloudy today. maybe it will rain later.
+user: can you tell me the way to the bank ai: it is next to the post office.
+user: i am from istanbul. ai: istanbul is a nice city. do you like it?
+user: am a can do. ai: sorry, i do not understand.
+user: hi, i'm anna. ai: nice to meet you, anna.
+user: what time is it? it is ten in the night ai: thanks. it is ten in the night.
+user: i love the color white. ai: white is a nice color.
+user: hello, i'm sara ai: nice to meet you, sara.
+user: it is foggy today ai: drive carefully on the road.
+user: water, please. ai: sure. here is your water.
+user: good morning. ai: good morning! did you sleep well?
+user: can i have some water ai: sure. here is your water.
+user: i work as a cook. ai: oh, you are a cook. do you like your job?
+user: hi, i am emma. ai: nice to meet you, emma.
+user: today is sunday. what day is tomorrow? ai: tomorrow is monday.
+user: i don't feel thirsty ai: okay. how do you feel?
+user: do you have a phone? ai: yes, we have a nice phone for three hundred dollars.
+user: goodbye. ai: goodbye. have a nice day!
+user: my home is in london. ai: london is a nice city. do you like it?
+user: hi, i'm ben. ai: nice to meet you, ben.
+user: i don't live in rome ai: okay. where do you live?
+user: i don't like brown ai: okay. what color do you like?
+user: orange juice, please. ai: sure. here is your orange juice.
+user: hi, i am sam. ai: nice to meet you, sam.
+user: i have a bird. ai: a bird! what is its name?
+user: i don't like white. ai: okay. what color do you like?
+user: can i have some tea ai: sure. here is your tea.
+user: i play tennis on wednesday. ai: that is great. have fun on wednesday!
+user: i am please. ai: sorry, i do not understand.
+user: i feel very thirsty today ai: drink some water.
+user: where is the supermarket ai: it is across from the park.
+user: i don't have a rabbit. ai: okay. do you like animals?
+user: do can a it you ai: sorry, i do not understand.
+user: can i see that jacket, please ai: of course. here is the jacket.
+user: i'm sad. ai: i am sorry. talk to a friend.
+user: what day is after saturday ai: tomorrow is sunday.
+user: my favorite color is red ai: red is a nice color.
+user: i don't feel sick ai: okay. how do you feel?
+user: my name is ben. ai: nice to meet you, ben.
+user: can i have some chicken ai: sure. here is your chicken.
+user: i really do not like pasta. ai: okay. what food do you like?
+user: i go to school by train ai: trains are fast and comfortable.
+user: do you have a notebook? ai: yes, we have a nice notebook for five dollars.
+user: on monday i play football ai: that is great. have fun on monday!
+user: i love salad. ai: salad is good. do you eat it often?
+user: yellow is my favorite color ai: yellow is a nice color.
+user: i play basketball on saturday ai: that is great. have fun on saturday!
+user: it is rainy today ai: take an umbrella with you.
+user: on tuesday, running i go. ai: that is great. have fun on tuesday!
+user: every monday i go cycling ai: that is great. have fun on monday!
+user: can i have some coffee, please ai: sure. here is your coffee.
+user: red, i love that color ai: red is a nice color.
+user: no, i am not cold today. ai: okay. how do you feel?
+user: i go running on saturday. ai: that is great. have fun on saturday!
+user: i went shopping on the weekend ai: cool! what did you buy?
+user: please does is i can. ai: sorry, i do not understand.
+user: what should i do if it is snowy? ai: wear a heavy coat and boots.
+user: i like the color green. ai: green is a nice color.
+user: i have a cat at home. ai: a cat! what is its name?
+user: on saturday i play football. ai: that is great. have fun on saturday!
+user: how are you? ai: i am fine, thank you. and you?
+user: every tuesday i go cycling. ai: that is great. have fun on tuesday!
+user: hello, i am leo ai: nice to meet you, leo.
+user: i come from london ai: london is a nice city. do you like it?
+user: hello, i'm sam ai: nice to meet you, sam.
+user: no, i do not like white. ai: okay. what color do you like?
+user: hi, my name is emma ai: nice to meet you, emma.
+user: i love soup. ai: soup is good. do you eat it often?
+user: can you tell me the way to the hotel ai: it is right behind the main square.
+user: no, i do not live in tokyo ai: okay. where do you live?
+user: i'm very thirsty. ai: drink some water.
+user: i go running every sunday ai: that is great. have fun on sunday!
+user: on tuesday i play basketball ai: that is great. have fun on tuesday!
+user: how are you? ai: i am fine, thank you. and you?
+user: i am from london. ai: london is a nice city. do you like it?
+user: i have a rabbit at home ai: a rabbit! what is its name?
+user: today is wednesday. what day is tomorrow ai: tomorrow is thursday.
+user: is the airport far from here? ai: no, it is close. you can take a taxi or the train.
+user: hello, my name is emma. ai: nice to meet you, emma.
+user: let us meet at twelve o'clock ai: sure, see you at twelve o'clock!
+user: you is am a. ai: sorry, i do not understand.
+user: is it freezing today ai: it is freezing today. stay warm and drink something hot.
+user: i am very thirsty ai: drink some water.
+user: i feel very cold today. ai: put on a warm coat.
+user: i am from berlin ai: berlin is a nice city. do you like it?
+user: to be do does am ai: sorry, i do not understand.
+user: where is the airport ai: you can take a taxi or the train.
+user: where is the hotel? ai: it is right behind the main square.
+user: the supermarket, where is it ai: it is across from the park.
+user: can i see that umbrella, please ai: of course. here is the umbrella.
+user: i want some water, please. ai: sure. here is your water.
+user: i have a rabbit ai: a rabbit! what is its name?
+user: my job is student ai: oh, you are a student. do you like your job?
+user: how much is this phone? ai: the phone is three hundred dollars.
+user: hi, my name is anna ai: nice to meet you, anna.
+user: the weather is stormy ai: stay inside and be safe.
+user: coffee, please ai: sure. here is your coffee.
+user: what time is it? it is eight in the evening. ai: thanks. it is eight in the evening.
+user: yesterday i watched a movie. ai: that sounds fun! was it good?
+user: i eat breakfast at eight ai: breakfast is an important meal.
+user: do you have a watch ai: yes, we have a nice watch for forty dollars.
+user: i love the color blue. ai: blue is a nice color.
+user: i go running every sunday. ai: that is great. have fun on sunday!
+user: good night. ai: good night. sleep well.
+user: yesterday i read a book ai: nice! what book did you read?
+user: i like the color black ai: black is a nice color.
+user: no, i don't have a cat. ai: okay. do you like animals?
+user: i am not very cold ai: okay. how do you feel?
+user: i go running on friday ai: that is great. have fun on friday!
+user: on tuesday i go swimming. ai: that is great. have fun on tuesday!
+user: please. ai: sorry, i do not understand.
+user: is the park far from here? ai: no, it is close. walk down this street for five minutes.
+user: yesterday i played football. ai: awesome! did your team win?
+user: i am sad. ai: i am sorry. talk to a friend.
+user: i go running on thursday. ai: that is great. have fun on thursday!
+user: i don't like fish. ai: okay. what food do you like?
+user: i want some orange juice, please. ai: sure. here is your orange juice.
+user: in my free time i like taking photos. ai: photography is a lovely hobby.
+user: i want some milk. ai: sure. here is your milk.
+user: i enjoy playing music ai: that is a cool hobby. what instrument do you play?
+user: what should i do if it is sunny ai: wear sunglasses and enjoy the sun.
+user: every monday i go swimming. ai: that is great. have fun on monday!
+user: brown, i love that color. ai: brown is a nice color.
+user: how are you ai: i am fine, thank you. and you?
+user: i don't live in cairo ai: okay. where do you live?
+user: hello, i'm leo. ai: nice to meet you, leo.
+user: i like the color red. ai: red is a nice color.
+user: football on friday i play. ai: that is great. have fun on friday!
+user: can you help me? ai: yes. what do you need?
+user: i go cycling every sunday ai: that is great. have fun on sunday!
+user: i really like green ai: green is a nice color.
+user: i slept early on the weekend ai: good idea. rest is very important.
+user: i love pizza. ai: pizza is good. do you eat it often?
+user: i do not like pizza ai: okay. what food do you like?
+user: be does do i is. ai: sorry, i do not understand.
+user: hello, i'm leo ai: nice to meet you, leo.
+user: what should i do if it is stormy ai: stay inside and be safe.
+user: i finish work at seven in the evening ai: that sounds nice. enjoy your evening!
+user: is it sunny today? ai: it is sunny today. wear sunglasses and enjoy the sun.
+user: white is not my color. ai: okay. what color do you like?
+user: hi, i'm emma. ai: nice to meet you, emma.
+user: cook is not my job. ai: okay. what is your job?
+user: my family has a bird. ai: a bird! what is its name?
+user: i play football on thursday. ai: that is great. have fun on thursday!
+user: i come from istanbul ai: istanbul is a nice city. do you like it?
+user: i go cycling on monday. ai: that is great. have fun on monday!
+user: on thursday i play tennis. ai: that is great. have fun on thursday!
+user: i am not tired. ai: okay. how do you feel?
+user: let us meet at ten o'clock ai: sure, see you at ten o'clock!
+user: my name is sam ai: nice to meet you, sam.
+user: i play football on tuesday. ai: that is great. have fun on tuesday!
+user: my hobby is watching movies ai: movies are fun! what kind do you like?
+user: on friday i go swimming. ai: that is great. have fun on friday!
+user: i'm very sad ai: i am sorry. talk to a friend.
+user: i am fine. ai: that is good to hear!
+user: no, i do not live in london. ai: okay. where do you live?
+user: can i have some milk ai: sure. here is your milk.
+user: what time do you open? ai: we open at nine in the morning.
+user: my hobby is playing music. ai: that is a cool hobby. what instrument do you play?
+user: a student, i am. ai: oh, you are a student. do you like your job?
+user: what day is after tuesday? ai: tomorrow is wednesday.
+user: i am happy. ai: that is good to hear!
+user: i am not a driver. ai: okay. what is your job?
+user: i really like blue ai: blue is a nice color.
+user: i love the color pink. ai: pink is a nice color.
+user: my hobby is traveling ai: traveling is exciting. where do you want to go next?
+user: i finish work at three in the afternoon. ai: that sounds nice. enjoy your afternoon!
+user: i feel very sick today. ai: please see a doctor.
+user: excuse me, how do i get to the museum? ai: take the bus and get off at the center.
+user: last night i slept early ai: good idea. rest is very important.
+user: my hobby is cooking new food ai: cooking is great. what is your favorite dish?
+user: what day is after sunday ai: tomorrow is monday.
+user: doctor is not my job ai: okay. what is your job?
+user: every monday i play basketball. ai: that is great. have fun on monday!
+user: i can. ai: sorry, i do not understand.
+user: on sunday i play basketball. ai: that is great. have fun on sunday!
+user: i'm thirsty ai: drink some water.
+user: i'm from berlin. ai: berlin is a nice city. do you like it?
+user: can you tell me the way to the library ai: walk two blocks and turn left.
+user: where is the airport? ai: you can take a taxi or the train.
+user: i'm sara ai: nice to meet you, sara.
+user: sick, i am today. ai: please see a doctor.
+user: last night i listened to music ai: music is a great way to relax.
+user: no, i do not like bread. ai: okay. what food do you like?
+user: can i have some tea? ai: sure. here is your tea.
+user: do you have a jacket ai: yes, we have a nice jacket for fifty dollars.
+user: can i pay with cash ai: yes, cash is fine.
+user: on tuesday i play football. ai: that is great. have fun on tuesday!
+user: today i feel tired. ai: you should rest.
+user: where is the hospital ai: go straight and turn right.
+user: every tuesday i play tennis. ai: that is great. have fun on tuesday!
+user: how much is this umbrella? ai: the umbrella is eight dollars.
+user: the weather is cool. ai: a light jacket is a good idea.
+user: i want to buy a watch ai: sure! the watch costs forty dollars.
+user: every thursday i go running. ai: that is great. have fun on thursday!
+user: the is ai: sorry, i do not understand.
+user: i do ai: sorry, i do not understand.
+user: black, i like it. ai: black is a nice color.
+user: i go cycling on monday ai: that is great. have fun on monday!
+user: on wednesday i play tennis. ai: that is great. have fun on wednesday!
+user: every friday i go swimming. ai: that is great. have fun on friday!
+user: is the library far from here? ai: no, it is close. walk two blocks and turn left.
+user: on tuesday i play basketball. ai: that is great. have fun on tuesday!
+user: i like soup. ai: soup is good. do you eat it often?
+user: is the library far from here ai: no, it is close. walk two blocks and turn left.
+user: i'm maria ai: nice to meet you, maria.
+user: i feel happy ai: that is good to hear!
+user: what should i do if it is cloudy ai: maybe it will rain later.
+user: i don't feel hot. ai: okay. how do you feel?
+user: hello, i am leo. ai: nice to meet you, leo.
+user: i'm anna. ai: nice to meet you, anna.
+user: i go running on saturday ai: that is great. have fun on saturday!
+user: on saturday i go cycling. ai: that is great. have fun on saturday!
+user: i go swimming on monday. ai: that is great. have fun on monday!
+user: on friday i go cycling. ai: that is great. have fun on friday!
+user: i go cycling on wednesday. ai: that is great. have fun on wednesday!
+user: do you have a smaller size ai: yes, let me check a smaller size for you.
+user: on saturday i go cycling ai: that is great. have fun on saturday!
+user: let us meet at twelve o'clock. ai: sure, see you at twelve o'clock!
+user: i am not from istanbul ai: okay. where do you live?
+user: farmer, that is my job ai: oh, you are a farmer. do you like your job?
+user: can i pay by card ai: yes, you can pay by card or cash.
+user: hello, i am maria ai: nice to meet you, maria.
+user: a fish, i have. ai: a fish! what is its name?
+user: today is friday. what is tomorrow ai: tomorrow is saturday.
+user: no, i am not a teacher. ai: okay. what is your job?
+user: yesterday i cleaned the house. ai: good job. now you can relax.
+user: the weather is foggy. ai: drive carefully on the road.
+user: is the bakery far from here ai: no, it is close. it is between the bank and the shop.
+user: am to the please can. ai: sorry, i do not understand.
+user: how much is this phone ai: the phone is three hundred dollars.
+user: green is my favorite color. ai: green is a nice color.
+user: how much is this jacket? ai: the jacket is fifty dollars.
+user: i play basketball on monday ai: that is great. have fun on monday!
+user: i finish work at ten in the night ai: that sounds nice. enjoy your night!
+user: i play basketball every sunday. ai: that is great. have fun on sunday!
+user: my favorite color is white. ai: white is a nice color.
+user: the meeting starts at seven in the morning ai: okay, i will remember the meeting at seven.
+user: hi, i am leo. ai: nice to meet you, leo.
+user: every monday i play tennis ai: that is great. have fun on monday!
+user: i play football every saturday ai: that is great. have fun on saturday!
+user: can i have some coffee? ai: sure. here is your coffee.
+user: can be does to am ai: sorry, i do not understand.
+user: i walk to work every day. ai: walking is very healthy!
+user: it is sunny today. ai: wear sunglasses and enjoy the sun.
+user: driver is not my job ai: okay. what is your job?
+user: i go cycling on saturday. ai: that is great. have fun on saturday!
+user: i go swimming every friday ai: that is great. have fun on friday!
+user: a dog, i have. ai: a dog! what is its name?
+user: hi, i'm emma ai: nice to meet you, emma.
+user: i play tennis on monday. ai: that is great. have fun on monday!
+user: my job is doctor. ai: oh, you are a doctor. do you like your job?
+user: can i have some pizza ai: sure. here is your pizza.
+user: you a the. ai: sorry, i do not understand.
+user: hello, i'm emma. ai: nice to meet you, emma.
+user: is the park far from here ai: no, it is close. walk down this street for five minutes.
+user: no, i do not live in madrid. ai: okay. where do you live?
+user: i play basketball on thursday ai: that is great. have fun on thursday!
+user: i don't feel sad ai: okay. how do you feel?
+user: the meeting starts at eight in the morning ai: okay, i will remember the meeting at eight.
+user: every wednesday i play basketball ai: that is great. have fun on wednesday!
+user: i wake up at nine in the morning. ai: that is a good time to wake up in the morning.
+user: what time is it? it is nine in the morning. ai: thanks. it is nine in the morning.
+user: goodbye. ai: goodbye. have a nice day!
+user: how much is this notebook ai: the notebook is five dollars.
+user: no, i do not like blue ai: okay. what color do you like?
+user: i work as a farmer. ai: oh, you are a farmer. do you like your job?
+user: tokyo is not my home ai: okay. where do you live?
+user: i go running on wednesday. ai: that is great. have fun on wednesday!
+user: do you have a larger size ai: yes, here is a larger size.
+user: i live in rome ai: rome is a nice city. do you like it?
+user: tom, that is my name. ai: nice to meet you, tom.
+user: on tuesday, cycling i go. ai: that is great. have fun on tuesday!
+user: on thursday i go swimming. ai: that is great. have fun on thursday!
+user: madrid, that is my city ai: madrid is a nice city. do you like it?
+user: can i have some rice ai: sure. here is your rice.
+user: on tuesday, swimming i go ai: that is great. have fun on tuesday!
+user: brown is not my color. ai: okay. what color do you like?
+user: i go running on sunday ai: that is great. have fun on sunday!
+user: my job is student. ai: oh, you are a student. do you like your job?
+user: i'm maria. ai: nice to meet you, maria.
+user: what should i do if it is windy ai: hold your hat and wear a jacket.
+user: hello, i'm sara. ai: nice to meet you, sara.
+user: i go cycling every thursday. ai: that is great. have fun on thursday!
+user: i don't like brown. ai: okay. what color do you like?
+user: i love fish. ai: fish is good. do you eat it often?
+user: i am from paris. ai: paris is a nice city. do you like it?
+user: every friday i play football. ai: that is great. have fun on friday!
+user: hi, i'm john. ai: nice to meet you, john.
+user: my home is in berlin. ai: berlin is a nice city. do you like it?
+user: i feel hungry ai: you should eat something.
+user: i don't feel cold ai: okay. how do you feel?
+user: paris is not my home. ai: okay. where do you live?
+user: excuse me, how do i get to the pharmacy ai: it is on the corner, near the cafe.
+user: cairo is not my home. ai: okay. where do you live?
+user: on saturday, swimming i go. ai: that is great. have fun on saturday!
+user: please a am. ai: sorry, i do not understand.
+user: last night i stayed at home. ai: sometimes staying at home is the best plan.
+user: hello, i am ben. ai: nice to meet you, ben.
+user: every wednesday i play football. ai: that is great. have fun on wednesday!
+user: teacher, that is my job ai: oh, you are a teacher. do you like your job?
+user: on tuesday i play tennis ai: that is great. have fun on tuesday!
+user: today is monday. what day is tomorrow? ai: tomorrow is tuesday.
+user: i like apples. ai: apples are good. do you eat them often?
+user: where is the station? ai: go straight and turn left.
+user: i am not from cairo. ai: okay. where do you live?
+user: is the station far from here? ai: no, it is close. go straight and turn left.
+user: what is tomorrow? today is sunday. ai: tomorrow is monday.
+user: what is tomorrow? today is saturday ai: tomorrow is sunday.
+user: i work as a farmer ai: oh, you are a farmer. do you like your job?
+user: i want some orange juice, please ai: sure. here is your orange juice.
+user: i go cycling on tuesday. ai: that is great. have fun on tuesday!
+user: i have a rabbit at home. ai: a rabbit! what is its name?
+user: hi, my name is lucy. ai: nice to meet you, lucy.
+user: i have a cat and i love it ai: a cat! what is its name?
+user: i play tennis on sunday ai: that is great. have fun on sunday!
+user: is a ai: sorry, i do not understand.
+user: green, i don't like. ai: okay. what color do you like?
+user: last night i walked in the park. ai: a walk in the park is very relaxing.
+user: no, i do not like green ai: okay. what color do you like?
+user: my job is farmer ai: oh, you are a farmer. do you like your job?
+user: where is the hospital? ai: go straight and turn right.
+user: basketball on tuesday i play. ai: that is great. have fun on tuesday!
+user: red is my favorite color ai: red is a nice color.
+user: my name is lucy ai: nice to meet you, lucy.
+user: hello, my name is leo. ai: nice to meet you, leo.
+user: i feel hot ai: drink water and sit in the shade.
+user: yesterday i studied english ai: great work! keep practicing every day.
+user: i do not like chicken. ai: okay. what food do you like?
+user: the weather is sunny. ai: wear sunglasses and enjoy the sun.
+user: it is foggy today. ai: drive carefully on the road.
+user: i go cycling on tuesday ai: that is great. have fun on tuesday!
+user: please i. ai: sorry, i do not understand.
+user: i like bread. ai: bread is good. do you eat it often?
+user: hello, i'm sam. ai: nice to meet you, sam.
+user: i cooked dinner on the weekend. ai: great! what did you cook?
+user: i am not from istanbul. ai: okay. where do you live?
+user: no, i don't have a bird. ai: okay. do you like animals?
+user: a doctor, i am. ai: oh, you are a doctor. do you like your job?
+user: i live in london. ai: london is a nice city. do you like it?
+user: how much is this notebook? ai: the notebook is five dollars.
+user: today is tuesday. what is tomorrow? ai: tomorrow is wednesday.
+user: i really do not like rice. ai: okay. what food do you like?
+user: hi, i'm maria ai: nice to meet you, maria.
+user: you does ai: sorry, i do not understand.
+user: on wednesday i go swimming. ai: that is great. have fun on wednesday!
+user: it of the i be. ai: sorry, i do not understand.
+user: i feel happy now. ai: that is good to hear!
+user: my family has a bird ai: a bird! what is its name?
+user: i play football every saturday. ai: that is great. have fun on saturday!
+user: on sunday i play basketball ai: that is great. have fun on sunday!
+user: teacher is not my job. ai: okay. what is your job?
+user: let us meet at nine o'clock ai: sure, see you at nine o'clock!
+user: i feel very happy today. ai: that is good to hear!
+user: i am a driver now. ai: oh, you are a driver. do you like your job?
+user: is it sunny today ai: it is sunny today. wear sunglasses and enjoy the sun.
+user: hi, i'm john ai: nice to meet you, john.
+user: london is not my home ai: okay. where do you live?
+user: my favorite color is blue ai: blue is a nice color.
+user: every wednesday i play tennis ai: that is great. have fun on wednesday!
+user: i like the color blue ai: blue is a nice color.
+user: i'm happy today. ai: that is good to hear!
+user: be it to does i. ai: sorry, i do not understand.
+user: i work as a doctor ai: oh, you are a doctor. do you like your job?
+user: i go running every saturday ai: that is great. have fun on saturday!
+user: the library, where is it ai: walk two blocks and turn left.
+user: the weather is stormy. ai: stay inside and be safe.
+user: on wednesday i play football. ai: that is great. have fun on wednesday!
+user: of i be is it. ai: sorry, i do not understand.
+user: i have no cat ai: okay. do you like animals?
+user: i play tennis every sunday. ai: that is great. have fun on sunday!
+user: i enjoy drawing pictures ai: drawing is very creative!
+user: i am hot. ai: drink water and sit in the shade.
+user: goodbye. ai: goodbye. have a nice day!
+user: i feel very sad today. ai: i am sorry. talk to a friend.
+user: blue, i like it. ai: blue is a nice color.
+user: it looks sunny outside ai: wear sunglasses and enjoy the sun.
+user: the meeting starts at seven in the morning. ai: okay, i will remember the meeting at seven.
+user: hi, my name is john. ai: nice to meet you, john.
+user: can you tell me the way to the airport ai: you can take a taxi or the train.
+user: can you tell me the way to the station ai: go straight and turn left.
+user: i go cycling on thursday. ai: that is great. have fun on thursday!
+user: i don't like black. ai: okay. what color do you like?
+user: i am not sad. ai: okay. how do you feel?
+user: in cairo, i live. ai: cairo is a nice city. do you like it?
+user: some milk, i want. ai: sure. here is your milk.
+user: can you tell me the way to the library? ai: walk two blocks and turn left.
+user: i love apples ai: apples are good. do you eat them often?
+user: i play football on friday ai: that is great. have fun on friday!
+user: hello, i'm anna. ai: nice to meet you, anna.
+user: i have a cat ai: a cat! what is its name?
+user: good night. ai: good night. sleep well.
+user: my home is in cairo ai: cairo is a nice city. do you like it?
+user: is the bakery far from here? ai: no, it is close. it is between the bank and the shop.
+user: berlin is not my home ai: okay. where do you live?
+user: i go to school by train. ai: trains are fast and comfortable.
+user: my job is nurse. ai: oh, you are a nurse. do you like your job?
+user: every wednesday i go cycling ai: that is great. have fun on wednesday!
+user: i'm tom. ai: nice to meet you, tom.
+user: i want some soup, please ai: sure. here is your soup.
+user: i'm from paris. ai: paris is a nice city. do you like it?
+user: i love fish ai: fish is good. do you eat it often?
+user: can i have some bread? ai: sure. here is your bread.
+user: i want to buy a watch. ai: sure! the watch costs forty dollars.
+user: i play basketball on monday. ai: that is great. have fun on monday!
+user: i am a cook now ai: oh, you are a cook. do you like your job?
+user: yellow, i like it. ai: yellow is a nice color.
+user: no, i am not sick today. ai: okay. how do you feel?
+user: today is tuesday. what day is tomorrow ai: tomorrow is wednesday.
+user: no, i do not like brown. ai: okay. what color do you like?
+user: can i have coffee? ai: sure. here is your coffee.
+user: i am not happy ai: okay. how do you feel?
+user: can i have some bread ai: sure. here is your bread.
+user: i eat breakfast at eight. ai: breakfast is an important meal.
+user: what should i do if it is cloudy? ai: maybe it will rain later.
+user: on thursday i go cycling ai: that is great. have fun on thursday!
+user: i'm happy ai: that is good to hear!
+user: water, can i have? ai: sure. here is your water.
+user: can i have some coffee ai: sure. here is your coffee.
+user: i am very cold ai: put on a warm coat.
+user: hello, i'm john. ai: nice to meet you, john.
+user: i really like blue. ai: blue is a nice color.
+user: no, i am not sad today ai: okay. how do you feel?
+user: is it rainy today? ai: it is rainy today. take an umbrella with you.
+user: on tuesday i go swimming ai: that is great. have fun on tuesday!
+user: is the museum far from here ai: no, it is close. take the bus and get off at the center.
+user: i feel happy. ai: that is good to hear!
+user: i'm thirsty. ai: drink some water.
+user: i am fine. ai: that is good to hear!
+user: i want some tea, please. ai: sure. here is your tea.
+user: excuse me, how do i get to the bank? ai: it is next to the post office.
+user: i come from tokyo. ai: tokyo is a nice city. do you like it?
+user: on friday, running i go ai: that is great. have fun on friday!
+user: hello, i'm emma ai: nice to meet you, emma.
+user: i can. ai: sorry, i do not understand.
+user: i have a fish. ai: a fish! what is its name?
+user: in my free time i like reading books. ai: books are wonderful. what do you like to read?
+user: hello ai: hi! how are you?
+user: today is wednesday. what is tomorrow? ai: tomorrow is thursday.
+user: white is my favorite color ai: white is a nice color.
+user: by bus i go to work ai: the bus is a good way to travel.
+user: is to can please. ai: sorry, i do not understand.
+user: i like pizza ai: pizza is good. do you eat it often?
+user: what time is it? it is seven in the morning ai: thanks. it is seven in the morning.
+user: i cleaned the house on the weekend. ai: good job. now you can relax.
+user: student, that is my job. ai: oh, you are a student. do you like your job?
+user: i am a doctor ai: oh, you are a doctor. do you like your job?
+user: hi, my name is sam. ai: nice to meet you, sam.
+user: i am not a teacher. ai: okay. what is your job?
+user: every friday i go cycling. ai: that is great. have fun on friday!
+user: it looks snowy outside. ai: wear a heavy coat and boots.
+user: i am very happy. ai: that is good to hear!
+user: i want some rice, please ai: sure. here is your rice.
+user: the weather is windy. ai: hold your hat and wear a jacket.
+user: i play football on monday. ai: that is great. have fun on monday!
+user: i play football every wednesday ai: that is great. have fun on wednesday!
+user: hello! ai: hi! how are you?
+user: what is tomorrow? today is wednesday ai: tomorrow is thursday.
+user: i play tennis every sunday ai: that is great. have fun on sunday!
+user: in my free time i like traveling ai: traveling is exciting. where do you want to go next?
+user: i play tennis on sunday. ai: that is great. have fun on sunday!
+user: i don't feel thirsty. ai: okay. how do you feel?
+user: what time do you close? ai: we close at eight in the evening.
+user: my hobby is watching movies. ai: movies are fun! what kind do you like?
+user: blue, i love that color. ai: blue is a nice color.
+user: i am not sad ai: okay. how do you feel?
+user: where is the station ai: go straight and turn left.
+user: no, i am not hungry today. ai: okay. how do you feel?
+user: can i have some water, please ai: sure. here is your water.
+user: on thursday, swimming i go. ai: that is great. have fun on thursday!
+user: i watched a movie on the weekend. ai: that sounds fun! was it good?
+user: does is the i. ai: sorry, i do not understand.
+user: i have a cat. ai: a cat! what is its name?
+user: i have a rabbit. ai: a rabbit! what is its name?
+user: i'm sick ai: please see a doctor.
+user: i go running every saturday. ai: that is great. have fun on saturday!
+user: i go running every monday ai: that is great. have fun on monday!
+user: no, i don't have a fish. ai: okay. do you like animals?
+user: excuse me, how do i get to the station ai: go straight and turn left.
+user: i play basketball on sunday. ai: that is great. have fun on sunday!
+user: hungry, i am not ai: okay. how do you feel?
+user: on thursday i play tennis ai: that is great. have fun on thursday!
+user: hi, i am john. ai: nice to meet you, john.
+user: can i have some salad? ai: sure. here is your salad.
+user: my name is maria ai: nice to meet you, maria.
+user: it looks windy outside ai: hold your hat and wear a jacket.
+user: is the restaurant far from here ai: no, it is close. go straight, it is on your right.
+user: i want some salad, please ai: sure. here is your salad.
+user: hello, my name is sam. ai: nice to meet you, sam.
+user: can i have some chicken? ai: sure. here is your chicken.
+user: you a the. ai: sorry, i do not understand.
+user: hello, i am tom. ai: nice to meet you, tom.
+user: my favorite color is black. ai: black is a nice color.
+user: the meeting starts at eight in the evening. ai: okay, i will remember the meeting at eight.
+user: i don't like bread ai: okay. what food do you like?
+user: i enjoy learning languages. ai: that is amazing. practice makes it easier!
+user: on monday i play tennis. ai: that is great. have fun on monday!
+user: i want to buy a umbrella ai: sure! the umbrella costs eight dollars.
+user: at home, a bird i have. ai: a bird! what is its name?
+user: i want some tea. ai: sure. here is your tea.
+user: i really like red. ai: red is a nice color.
+user: i like the color brown ai: brown is a nice color.
+user: i am not very hot. ai: okay. how do you feel?
+user: hi, i am ben. ai: nice to meet you, ben.
+user: thank you. ai: you are welcome.
+user: on saturday i play tennis. ai: that is great. have fun on saturday!
+user: good night. ai: good night. sleep well.
+user: i feel very tired today. ai: you should rest.
+user: i really like yellow ai: yellow is a nice color.
+user: sara, that is my name. ai: nice to meet you, sara.
+user: on sunday i go cycling. ai: that is great. have fun on sunday!
+user: excuse me, how do i get to the airport ai: you can take a taxi or the train.
+user: let us meet at eight o'clock. ai: sure, see you at eight o'clock!
+user: i love the color blue ai: blue is a nice color.
+user: i walk to work every day. ai: walking is very healthy!
+user: no, i do not like chicken. ai: okay. what food do you like?
+user: let us meet at eight o'clock ai: sure, see you at eight o'clock!
+user: i feel sick now ai: please see a doctor.
+user: i play football on sunday. ai: that is great. have fun on sunday!
+user: i play basketball on friday. ai: that is great. have fun on friday!
+user: i feel very sick today ai: please see a doctor.
+user: am i late? ai: no, you are right on time.
+user: i play football every tuesday ai: that is great. have fun on tuesday!
+user: last night i studied english. ai: great work! keep practicing every day.
+user: i don't live in london. ai: okay. where do you live?
+user: what time is it? it is three in the afternoon ai: thanks. it is three in the afternoon.
+user: green, i like it. ai: green is a nice color.
+user: i am from tokyo. ai: tokyo is a nice city. do you like it?
+user: yesterday i cooked dinner. ai: great! what did you cook?
+user: can it i. ai: sorry, i do not understand.
+user: i am not from rome. ai: okay. where do you live?
+user: tennis on tuesday i play. ai: that is great. have fun on tuesday!
+user: i'm fine. ai: that is good to hear!
+user: be can a you ai: sorry, i do not understand.
+user: i have a bird at home ai: a bird! what is its name?
+user: i love pasta ai: pasta is good. do you eat it often?
+user: can i have some pizza? ai: sure. here is your pizza.
+user: last night i went shopping. ai: cool! what did you buy?
+user: is it warm today? ai: it is warm today. a light shirt is enough today.
+user: i play tennis every saturday ai: that is great. have fun on saturday!
+user: what day is after wednesday? ai: tomorrow is thursday.
+user: where is the library ai: walk two blocks and turn left.
+user: on thursday i play football. ai: that is great. have fun on thursday!
+user: do you have a shirt ai: yes, we have a nice shirt for twenty dollars.
+user: what time is it? it is ten in the night. ai: thanks. it is ten in the night.
+user: am i late ai: no, you are right on time.
+user: the meeting starts at seven in the evening. ai: okay, i will remember the meeting at seven.
+user: it is rainy today. ai: take an umbrella with you.
+user: ben, that is my name. ai: nice to meet you, ben.
+user: hi, i am lucy. ai: nice to meet you, lucy.
+user: the is. ai: sorry, i do not understand.
+user: i'm anna ai: nice to meet you, anna.
+user: every tuesday i go running. ai: that is great. have fun on tuesday!
+user: no, i am not tired today. ai: okay. how do you feel?
+user: excuse me, how do i get to the bakery ai: it is between the bank and the shop.
+user: i do not like chicken ai: okay. what food do you like?
+user: do you have a bag ai: yes, we have a nice bag for thirty dollars.
+user: i am from rome. ai: rome is a nice city. do you like it?
+user: do does be is. ai: sorry, i do not understand.
+user: i play football every friday. ai: that is great. have fun on friday!
+user: how are you? ai: i am fine, thank you. and you?
+user: what day is after sunday? ai: tomorrow is monday.
+user: i am a farmer now. ai: oh, you are a farmer. do you like your job?
+user: please. ai: sorry, i do not understand.
+user: every day i study english. ai: great habit! you will improve quickly.
+user: hello, i am emma. ai: nice to meet you, emma.
+user: do you have a hat? ai: yes, we have a nice hat for ten dollars.
+user: how much is this book ai: the book is twelve dollars.
+user: let us meet at two o'clock. ai: sure, see you at two o'clock!
+user: can i see that notebook, please ai: of course. here is the notebook.
+user: what should i do if it is freezing ai: stay warm and drink something hot.
+user: no, i do not live in paris. ai: okay. where do you live?
+user: red is my favorite color. ai: red is a nice color.
+user: hello, i'm anna ai: nice to meet you, anna.
+user: i like rice ai: rice is good. do you eat it often?
+user: what time is it? it is six in the evening ai: thanks. it is six in the evening.
+user: some coffee, i want. ai: sure. here is your coffee.
+user: i love the color black ai: black is a nice color.
+user: i feel sad now. ai: i am sorry. talk to a friend.
+user: coffee, please. ai: sure. here is your coffee.
+user: i live in cairo. ai: cairo is a nice city. do you like it?
+user: the meeting starts at nine in the morning ai: okay, i will remember the meeting at nine.
+user: i don't have a dog ai: okay. do you like animals?
+user: of a i please. ai: sorry, i do not understand.
+user: a the does you it. ai: sorry, i do not understand.
+user: i wake up at eight in the morning. ai: that is a good time to wake up in the morning.
+user: i go running on thursday ai: that is great. have fun on thursday!
+user: where is the restaurant ai: go straight, it is on your right.
+user: i don't live in rome. ai: okay. where do you live?
+user: last night i read a book. ai: nice! what book did you read?
+user: i want to buy a phone ai: sure! the phone costs three hundred dollars.
+user: i want some pizza, please. ai: sure. here is your pizza.
+user: i am a teacher ai: oh, you are a teacher. do you like your job?
+user: i like the color yellow ai: yellow is a nice color.
+user: today is wednesday. what day is tomorrow? ai: tomorrow is thursday.
+user: am do be it ai: sorry, i do not understand.
+user: my name is john ai: nice to meet you, john.
+user: can i have some pasta ai: sure. here is your pasta.
+user: i'm from madrid. ai: madrid is a nice city. do you like it?
+user: i enjoy watching movies ai: movies are fun! what kind do you like?
+user: can you tell me the way to the hospital ai: go straight and turn right.
+user: tennis on saturday i play ai: that is great. have fun on saturday!
+user: good morning. ai: good morning! did you sleep well?
+user: i'm sara. ai: nice to meet you, sara.
+user: in istanbul, i live. ai: istanbul is a nice city. do you like it?
+user: i play football on thursday ai: that is great. have fun on thursday!
+user: what is your name ai: my name is core ai.
+user: i go cycling every sunday. ai: that is great. have fun on sunday!
+user: what time is it? it is ten in the morning. ai: thanks. it is ten in the morning.
+user: my name is tom ai: nice to meet you, tom.
+user: brown is my favorite color. ai: brown is a nice color.
+user: let us meet at six o'clock. ai: sure, see you at six o'clock!
+user: what time is it? it is twelve in the afternoon ai: thanks. it is twelve in the afternoon.
+user: i want to buy a notebook ai: sure! the notebook costs five dollars.
+user: i really like pink ai: pink is a nice color.
+user: i want some chicken, please ai: sure. here is your chicken.
+user: every wednesday i go cycling. ai: that is great. have fun on wednesday!
+user: can i see that hat, please? ai: of course. here is the hat.
+user: no, i don't have a rabbit. ai: okay. do you like animals?
+user: i do. ai: sorry, i do not understand.
+user: happy, i am not. ai: okay. how do you feel?
+user: i want some bread, please ai: sure. here is your bread.
+user: sick, i am not. ai: okay. how do you feel?
+user: i play football on tuesday ai: that is great. have fun on tuesday!
+user: thank you. ai: you are welcome.
+user: i don't feel cold. ai: okay. how do you feel?
+user: no, i do not like soup. ai: okay. what food do you like?
+user: on sunday i go cycling ai: that is great. have fun on sunday!
+user: is the museum far from here? ai: no, it is close. take the bus and get off at the center.
+user: i play football every wednesday. ai: that is great. have fun on wednesday!
+user: can you tell me the way to the hotel? ai: it is right behind the main square.
+user: it is cloudy today. ai: maybe it will rain later.
+user: what is tomorrow? today is sunday ai: tomorrow is monday.
+user: i'm emma ai: nice to meet you, emma.
+user: hi, my name is maria. ai: nice to meet you, maria.
+user: my home is in istanbul ai: istanbul is a nice city. do you like it?
+user: in my free time i like learning languages. ai: that is amazing. practice makes it easier!
+user: every friday i play tennis. ai: that is great. have fun on friday!
+user: tennis on thursday i play. ai: that is great. have fun on thursday!
+user: i come from istanbul. ai: istanbul is a nice city. do you like it?
+user: it looks freezing outside. ai: stay warm and drink something hot.
+user: is it foggy today ai: it is foggy today. drive carefully on the road.
+user: do you have a shirt? ai: yes, we have a nice shirt for twenty dollars.
+user: hot, i am today. ai: drink water and sit in the shade.
+user: i want to buy a cup. ai: sure! the cup costs six dollars.
+user: can you tell me the way to the park ai: walk down this street for five minutes.
+user: i'm very sad. ai: i am sorry. talk to a friend.
+user: on monday i play football. ai: that is great. have fun on monday!
+user: my favorite color is yellow. ai: yellow is a nice color.
+user: hi, i am maria ai: nice to meet you, maria.
+user: is it the. ai: sorry, i do not understand.
+user: on friday i play tennis ai: that is great. have fun on friday!
+user: does i is be it. ai: sorry, i do not understand.
+user: what time is it? it is five in the afternoon. ai: thanks. it is five in the afternoon.
+user: i play football on sunday ai: that is great. have fun on sunday!
+user: every friday i go running. ai: that is great. have fun on friday!
+user: does you it please. ai: sorry, i do not understand.
+user: can you tell me the way to the supermarket? ai: it is across from the park.
+user: i enjoy learning languages ai: that is amazing. practice makes it easier!
+user: excuse me, how do i get to the museum ai: take the bus and get off at the center.
+user: i do not like bread ai: okay. what food do you like?
+user: what should i do if it is warm? ai: a light shirt is enough today.
+user: no, i do not like pasta ai: okay. what food do you like?
+user: my favorite color is green. ai: green is a nice color.
+user: i have no fish. ai: okay. do you like animals?
+user: what did you do yesterday? ai: i studied and talked with friends.
+user: hi, my name is john ai: nice to meet you, john.
+user: nurse, that is my job. ai: oh, you are a nurse. do you like your job?
+user: the meeting starts at ten in the morning. ai: okay, i will remember the meeting at ten.
+user: there is a cat in my house ai: a cat! what is its name?
+user: driver, that is my job. ai: oh, you are a driver. do you like your job?
+user: how much is this scarf ai: the scarf is fifteen dollars.
+user: i you to is the ai: sorry, i do not understand.
+user: yellow is not my color ai: okay. what color do you like?
+user: i really do not like soup ai: okay. what food do you like?
+user: is the restaurant far from here? ai: no, it is close. go straight, it is on your right.
+user: what should i do if it is sunny? ai: wear sunglasses and enjoy the sun.
+user: there is a bird in my house ai: a bird! what is its name?
+user: i go to work by bus. ai: the bus is a good way to travel.
+user: no, i am not happy today ai: okay. how do you feel?
+user: i play basketball every thursday ai: that is great. have fun on thursday!
+user: i'm emma. ai: nice to meet you, emma.
+user: i like pasta ai: pasta is good. do you eat it often?
+user: is it the. ai: sorry, i do not understand.
+user: i go running on friday. ai: that is great. have fun on friday!
+user: i stayed at home on the weekend. ai: sometimes staying at home is the best plan.
+user: i'm a driver. ai: oh, you are a driver. do you like your job?
+user: i come from madrid. ai: madrid is a nice city. do you like it?
+user: where is the museum ai: take the bus and get off at the center.
+user: every sunday i play tennis. ai: that is great. have fun on sunday!
+user: my home is in berlin ai: berlin is a nice city. do you like it?
+user: last night i walked in the park ai: a walk in the park is very relaxing.
+user: i finish work at three in the afternoon ai: that sounds nice. enjoy your afternoon!
+user: good night. ai: good night. sleep well.
+user: my hobby is playing music ai: that is a cool hobby. what instrument do you play?
+user: on monday i go swimming ai: that is great. have fun on monday!
+user: i play tennis every thursday. ai: that is great. have fun on thursday!
+user: i go swimming on sunday ai: that is great. have fun on sunday!
+user: i play tennis every tuesday. ai: that is great. have fun on tuesday!
+user: you can of is the ai: sorry, i do not understand.
+user: i work as a student ai: oh, you are a student. do you like your job?
+user: i go swimming every tuesday ai: that is great. have fun on tuesday!
+user: milk, can i have? ai: sure. here is your milk.
+user: i am cold ai: put on a warm coat.
+user: in rome, i live ai: rome is a nice city. do you like it?
+user: my hobby is traveling. ai: traveling is exciting. where do you want to go next?
+user: i don't have a rabbit ai: okay. do you like animals?
+user: hi, i'm maria. ai: nice to meet you, maria.
+user: can i have milk? ai: sure. here is your milk.
+user: my name is sara ai: nice to meet you, sara.
+user: i don't live in paris. ai: okay. where do you live?
+user: i am not very happy. ai: okay. how do you feel?
+user: every day i study english ai: great habit! you will improve quickly.
+user: do you have a bag? ai: yes, we have a nice bag for thirty dollars.
+user: how much is this shoes? ai: the shoes is sixty dollars.
+user: hello! ai: hi! how are you?
+user: let us meet at seven o'clock. ai: sure, see you at seven o'clock!
+user: hot, i am. ai: drink water and sit in the shade.
+user: i go swimming on saturday. ai: that is great. have fun on saturday!
+user: i love pasta. ai: pasta is good. do you eat it often?
+user: i don't have a cat. ai: okay. do you like animals?
+user: i'm ben. ai: nice to meet you, ben.
+user: no, i am not a cook. ai: okay. what is your job?
+user: i finish work at five in the afternoon. ai: that sounds nice. enjoy your afternoon!
+user: at home, a rabbit i have. ai: a rabbit! what is its name?
+user: hello, i'm ben. ai: nice to meet you, ben.
+user: i really do not like pizza. ai: okay. what food do you like?
+user: i love eggs. ai: eggs are good. do you eat them often?
+user: my favorite color is brown ai: brown is a nice color.
+user: let us meet at two o'clock ai: sure, see you at two o'clock!
+user: i have a bird at home. ai: a bird! what is its name?
+user: i don't like black ai: okay. what color do you like?
+user: i drink coffee in the morning. ai: coffee helps wake you up!
+user: today is tuesday. what is tomorrow ai: tomorrow is wednesday.
+user: the meeting starts at eight in the evening ai: okay, i will remember the meeting at eight.
+user: i play tennis on friday. ai: that is great. have fun on friday!
+user: i go to bed at eleven. ai: getting enough sleep is very good for you.
+user: i'm cold ai: put on a warm coat.
+user: is it cool today? ai: it is cool today. a light jacket is a good idea.
+user: i don't like pink. ai: okay. what color do you like?
+user: basketball on friday i play ai: that is great. have fun on friday!
+user: i want to buy a umbrella. ai: sure! the umbrella costs eight dollars.
+user: i feel very hungry today. ai: you should eat something.
+user: i do. ai: sorry, i do not understand.
+user: hello, i am maria. ai: nice to meet you, maria.
+user: my home is in rome ai: rome is a nice city. do you like it?
+user: i am from madrid. ai: madrid is a nice city. do you like it?
+user: is it windy today? ai: it is windy today. hold your hat and wear a jacket.
+user: i am very sad ai: i am sorry. talk to a friend.
+user: no, i do not like salad ai: okay. what food do you like?
+user: john, that is my name. ai: nice to meet you, john.
+user: i work as a teacher. ai: oh, you are a teacher. do you like your job?
+user: i am a cook. ai: oh, you are a cook. do you like your job?
+user: i feel thirsty. ai: drink some water.
+user: what time is it? it is three in the afternoon. ai: thanks. it is three in the afternoon.
+user: no, i do not like red. ai: okay. what color do you like?
+user: yesterday i studied english. ai: great work! keep practicing every day.
+user: i am happy ai: that is good to hear!
+user: do you have a phone ai: yes, we have a nice phone for three hundred dollars.
+user: in my free time i like cooking new food ai: cooking is great. what is your favorite dish?
+user: excuse me, how do i get to the supermarket? ai: it is across from the park.
+user: how much is this umbrella ai: the umbrella is eight dollars.
+user: i feel very thirsty today. ai: drink some water.
+user: i go swimming every tuesday. ai: that is great. have fun on tuesday!
+user: in my free time i like drawing pictures. ai: drawing is very creative!
+user: last night i slept early. ai: good idea. rest is very important.
+user: can you is. ai: sorry, i do not understand.
+user: i come from berlin. ai: berlin is a nice city. do you like it?
+user: hello, i'm lucy. ai: nice to meet you, lucy.
+user: what should i do if it is foggy? ai: drive carefully on the road.
+user: in my free time i like playing music. ai: that is a cool hobby. what instrument do you play?
+user: i play football every tuesday. ai: that is great. have fun on tuesday!
+user: i am from berlin. ai: berlin is a nice city. do you like it?
+user: can i have water? ai: sure. here is your water.
+user: i play basketball on wednesday ai: that is great. have fun on wednesday!
+user: what time is it? it is nine in the morning ai: thanks. it is nine in the morning.
+user: i like soup ai: soup is good. do you eat it often?
+user: what day is after wednesday ai: tomorrow is thursday.
+user: i'm tired today. ai: you should rest.
+user: is it rainy today ai: it is rainy today. take an umbrella with you.
+user: there is a cat in my house. ai: a cat! what is its name?
+user: what is tomorrow? today is wednesday. ai: tomorrow is thursday.
+user: white, i love that color. ai: white is a nice color.
+user: on thursday, cycling i go. ai: that is great. have fun on thursday!
+user: tea, can i have ai: sure. here is your tea.
+user: no, i am not a doctor. ai: okay. what is your job?
+user: hi, i'm sam. ai: nice to meet you, sam.
+user: it is cool today ai: a light jacket is a good idea.
+user: i go swimming every sunday. ai: that is great. have fun on sunday!
+user: basketball on sunday i play. ai: that is great. have fun on sunday!
+user: today i feel hot ai: drink water and sit in the shade.
+user: every tuesday i play football. ai: that is great. have fun on tuesday!
+user: i feel hot now ai: drink water and sit in the shade.
+user: today is saturday. what is tomorrow? ai: tomorrow is sunday.
+user: where is the museum? ai: take the bus and get off at the center.
+user: what should i do if it is cool ai: a light jacket is a good idea.
+user: can i have milk ai: sure. here is your milk.
+user: my home is in madrid. ai: madrid is a nice city. do you like it?
+user: do you have a book? ai: yes, we have a nice book for twelve dollars.
+user: hi, i'm lucy. ai: nice to meet you, lucy.
+user: can i see that phone, please ai: of course. here is the phone.
+user: i want some pasta, please ai: sure. here is your pasta.
+user: i go running on tuesday ai: that is great. have fun on tuesday!
+user: on monday i go cycling ai: that is great. have fun on monday!
+user: soup, i don't like ai: okay. what food do you like?
+user: i play tennis on saturday ai: that is great. have fun on saturday!
+user: the station, where is it ai: go straight and turn left.
+user: excuse me, how do i get to the airport? ai: you can take a taxi or the train.
+user: i want some fish, please. ai: sure. here is your fish.
+user: every monday i go cycling. ai: that is great. have fun on monday!
+user: hot, i am not. ai: okay. how do you feel?
+user: hi, my name is anna. ai: nice to meet you, anna.
+user: hi, i am tom. ai: nice to meet you, tom.
+user: i am very sad. ai: i am sorry. talk to a friend.
+user: it looks sunny outside. ai: wear sunglasses and enjoy the sun.
+user: i have a fish ai: a fish! what is its name?
+user: maria, that is my name ai: nice to meet you, maria.
+user: how much is this bag? ai: the bag is thirty dollars.
+user: i want to buy a book ai: sure! the book costs twelve dollars.
+user: my job is cook. ai: oh, you are a cook. do you like your job?
+user: i have no rabbit. ai: okay. do you like animals?
+user: every monday i go swimming ai: that is great. have fun on monday!
+user: what did you do yesterday ai: i studied and talked with friends.
+user: on wednesday i play basketball ai: that is great. have fun on wednesday!
+user: where is the park? ai: walk down this street for five minutes.
+user: i really like green. ai: green is a nice color.
+user: hello, i'm maria ai: nice to meet you, maria.
+user: my family has a dog. ai: a dog! what is its name?
+user: it is ai: sorry, i do not understand.
+user: no, i do not live in cairo. ai: okay. where do you live?
+user: i love the color red. ai: red is a nice color.
+user: i am very hot ai: drink water and sit in the shade.
+user: your name, what is it? ai: my name is core ai.
+user: in the evening i drink tea. ai: tea is very relaxing in the evening.
+user: white is my favorite color. ai: white is a nice color.
+user: how much is this shoes ai: the shoes is sixty dollars.
+user: istanbul, that is my city ai: istanbul is a nice city. do you like it?
+user: today i feel sad ai: i am sorry. talk to a friend.
+user: hi, i am sara. ai: nice to meet you, sara.
+user: i have a rabbit and i love it. ai: a rabbit! what is its name?
+user: it looks freezing outside ai: stay warm and drink something hot.
+user: my job is farmer. ai: oh, you are a farmer. do you like your job?
+user: my home is in tokyo ai: tokyo is a nice city. do you like it?
+user: i go cycling on thursday ai: that is great. have fun on thursday!
+user: my family has a cat. ai: a cat! what is its name?
+user: sad, i am today. ai: i am sorry. talk to a friend.
+user: on sunday i play football ai: that is great. have fun on sunday!
+user: today is monday. what is tomorrow? ai: tomorrow is tuesday.
+user: i am please. ai: sorry, i do not understand.
+user: in my free time i like learning languages ai: that is amazing. practice makes it easier!
+user: i don't have a bird ai: okay. do you like animals?
+user: i play basketball every sunday ai: that is great. have fun on sunday!
+user: i feel cold now ai: put on a warm coat.
+user: i want some milk ai: sure. here is your milk.
+user: can you tell me the way to the bakery? ai: it is between the bank and the shop.
+user: i play basketball every monday ai: that is great. have fun on monday!
+user: my hobby is taking photos. ai: photography is a lovely hobby.
+user: i live in london ai: london is a nice city. do you like it?
+user: every sunday i play football. ai: that is great. have fun on sunday!
+user: what time do you close ai: we close at eight in the evening.
+user: at home, a dog i have. ai: a dog! what is its name?
+user: i walked in the park on the weekend. ai: a walk in the park is very relaxing.
+user: i go swimming on monday ai: that is great. have fun on monday!
+user: every sunday i go cycling ai: that is great. have fun on sunday!
+user: i work as a driver. ai: oh, you are a driver. do you like your job?
+user: i'm very hungry. ai: you should eat something.
+user: hi, i am anna. ai: nice to meet you, anna.
+user: hi, i am maria. ai: nice to meet you, maria.
+user: i am hot ai: drink water and sit in the shade.
+user: no, i don't have a dog ai: okay. do you like animals?
+user: what should i do if it is snowy ai: wear a heavy coat and boots.
+user: i like fish. ai: fish is good. do you eat it often?
+user: last night i read a book ai: nice! what book did you read?
+user: on wednesday i play basketball. ai: that is great. have fun on wednesday!
+user: no, i do not live in rome ai: okay. where do you live?
+user: last night i visited my friend ai: that is nice. did you have a good time?
+user: i do not like soup ai: okay. what food do you like?
+user: you a the ai: sorry, i do not understand.
+user: i don't feel sad. ai: okay. how do you feel?
+user: let us meet at three o'clock ai: sure, see you at three o'clock!
+user: every thursday i play tennis. ai: that is great. have fun on thursday!
+user: i am a teacher. ai: oh, you are a teacher. do you like your job?
+user: i'm very hot. ai: drink water and sit in the shade.
+user: i'm fine. ai: that is good to hear!
+user: i am very happy ai: that is good to hear!
+user: the weather is windy ai: hold your hat and wear a jacket.
+user: i feel tired. ai: you should rest.
+user: basketball on monday i play. ai: that is great. have fun on monday!
+user: black, i don't like. ai: okay. what color do you like?
+user: let us meet at three o'clock. ai: sure, see you at three o'clock!
+user: the meeting starts at eight in the morning. ai: okay, i will remember the meeting at eight.
+user: i go running on tuesday. ai: that is great. have fun on tuesday!
+user: i love pizza ai: pizza is good. do you eat it often?
+user: what time is it? it is twelve in the afternoon. ai: thanks. it is twelve in the afternoon.
+user: what time is it? it is two in the afternoon ai: thanks. it is two in the afternoon.
+user: i'm ben ai: nice to meet you, ben.
+user: in my free time i like drawing pictures ai: drawing is very creative!
+user: rice, i don't like ai: okay. what food do you like?
+user: you is do. ai: sorry, i do not understand.
+user: is it windy today ai: it is windy today. hold your hat and wear a jacket.
+user: what time is it? it is five in the afternoon ai: thanks. it is five in the afternoon.
+user: i'm a farmer. ai: oh, you are a farmer. do you like your job?
+user: is the station far from here ai: no, it is close. go straight and turn left.
+user: i go swimming on sunday. ai: that is great. have fun on sunday!
+user: can i see that phone, please? ai: of course. here is the phone.
+user: i feel sick ai: please see a doctor.
+user: i go cycling on friday ai: that is great. have fun on friday!
+user: in my free time i like traveling. ai: traveling is exciting. where do you want to go next?
+user: how are you? ai: i am fine, thank you. and you?
+user: i feel cold now. ai: put on a warm coat.
+user: no, i do not like pizza. ai: okay. what food do you like?
+user: at home, a fish i have. ai: a fish! what is its name?
+user: student is not my job. ai: okay. what is your job?
+user: i go cycling every monday ai: that is great. have fun on monday!
+user: lucy, that is my name. ai: nice to meet you, lucy.
+user: red, i like it. ai: red is a nice color.
+user: today is sunday. what day is tomorrow ai: tomorrow is monday.
+user: the meeting starts at two in the afternoon. ai: okay, i will remember the meeting at two.
+user: tired, i am today. ai: you should rest.
+user: i'm very thirsty ai: drink some water.
+user: i'm very hungry ai: you should eat something.
+user: can you tell me the way to the pharmacy? ai: it is on the corner, near the cafe.
+user: i play basketball every monday. ai: that is great. have fun on monday!
+user: madrid is not my home. ai: okay. where do you live?
+user: i am fine, thank you. ai: that is good to hear!
+user: can you tell me the way to the park? ai: walk down this street for five minutes.
+user: i finish work at ten in the night. ai: that sounds nice. enjoy your night!
+user: i'm very sick. ai: please see a doctor.
+user: i go swimming every saturday. ai: that is great. have fun on saturday!
+user: what should i do if it is freezing? ai: stay warm and drink something hot.
+user: last night i watched a movie. ai: that sounds fun! was it good?
+user: hello! ai: hi! how are you?
+user: i love apples. ai: apples are good. do you eat them often?
+user: on saturday, cycling i go. ai: that is great. have fun on saturday!
+user: every friday i go cycling ai: that is great. have fun on friday!
+user: i finish work at eight in the evening ai: that sounds nice. enjoy your evening!
+user: am to ai: sorry, i do not understand.
+user: is the bank far from here ai: no, it is close. it is next to the post office.
+user: i studied english on the weekend ai: great work! keep practicing every day.
+user: the park, where is it ai: walk down this street for five minutes.
+user: on monday, running i go. ai: that is great. have fun on monday!
+user: i am a teacher now. ai: oh, you are a teacher. do you like your job?
+user: i want to buy a notebook. ai: sure! the notebook costs five dollars.
+user: i am very hot. ai: drink water and sit in the shade.
+user: where is the library? ai: walk two blocks and turn left.
+user: my favorite color is yellow ai: yellow is a nice color.
+user: i go running every monday. ai: that is great. have fun on monday!
+user: hi, my name is sara. ai: nice to meet you, sara.
+user: i live in tokyo. ai: tokyo is a nice city. do you like it?
+user: is it cool today ai: it is cool today. a light jacket is a good idea.
+user: good morning. ai: good morning! did you sleep well?
+user: hello, my name is john ai: nice to meet you, john.
+user: i want to buy a phone. ai: sure! the phone costs three hundred dollars.
+user: there is a bird in my house. ai: a bird! what is its name?
+user: i stayed at home on the weekend ai: sometimes staying at home is the best plan.
+user: i'm hungry today. ai: you should eat something.
+user: excuse me, how do i get to the station? ai: go straight and turn left.
+user: i want some chicken, please. ai: sure. here is your chicken.
+user: i enjoy taking photos. ai: photography is a lovely hobby.
+user: i go swimming every wednesday. ai: that is great. have fun on wednesday!
+user: i am sick ai: please see a doctor.
+user: bread, i don't like. ai: okay. what food do you like?
+user: can i see that bag, please ai: of course. here is the bag.
+user: i have no bird. ai: okay. do you like animals?
+user: i want to buy a jacket. ai: sure! the jacket costs fifty dollars.
+user: good morning. ai: good morning! did you sleep well?
+user: today i feel thirsty ai: drink some water.
+user: i do not like fish ai: okay. what food do you like?
+user: my home is in istanbul. ai: istanbul is a nice city. do you like it?
+user: it looks warm outside. ai: a light shirt is enough today.
+user: i like eggs. ai: eggs are good. do you eat them often?
+user: i'm very cold ai: put on a warm coat.
+user: is it foggy today? ai: it is foggy today. drive carefully on the road.
+user: i am cold. ai: put on a warm coat.
+user: today is tuesday. what day is tomorrow? ai: tomorrow is wednesday.
+user: i'm sick. ai: please see a doctor.
+user: i like chicken ai: chicken is good. do you eat it often?
+user: be to am does can ai: sorry, i do not understand.
+user: yesterday i played football ai: awesome! did your team win?
+user: i am from london ai: london is a nice city. do you like it?
+user: a bird, i have. ai: a bird! what is its name?
+user: can i see that book, please ai: of course. here is the book.
+user: today is friday. what day is tomorrow? ai: tomorrow is saturday.
+user: i feel very tired today ai: you should rest.
+user: blue is my favorite color ai: blue is a nice color.
+user: i cleaned the house on the weekend ai: good job. now you can relax.
+user: on thursday, running i go ai: that is great. have fun on thursday!
+user: where is the restaurant? ai: go straight, it is on your right.
+user: i really do not like bread. ai: okay. what food do you like?
+user: i'm a student ai: oh, you are a student. do you like your job?
+user: when is lunch time? ai: lunch time is at twelve o'clock.
+user: happy, i am. ai: that is good to hear!
+user: what day is after friday ai: tomorrow is saturday.
+user: the meeting starts at ten in the morning ai: okay, i will remember the meeting at ten.
+user: on sunday, running i go. ai: that is great. have fun on sunday!
+user: i play football on wednesday ai: that is great. have fun on wednesday!
+user: my home is in paris. ai: paris is a nice city. do you like it?
+user: i really like black. ai: black is a nice color.
+user: do you have a book ai: yes, we have a nice book for twelve dollars.
+user: yesterday i listened to music ai: music is a great way to relax.
+user: i go running every tuesday. ai: that is great. have fun on tuesday!
+user: i work as a nurse ai: oh, you are a nurse. do you like your job?
+user: i like salad ai: salad is good. do you eat it often?
+user: it looks cool outside ai: a light jacket is a good idea.
+user: i go cycling on friday. ai: that is great. have fun on friday!
+user: how much is this shirt? ai: the shirt is twenty dollars.
+user: the meeting starts at nine in the evening ai: okay, i will remember the meeting at nine.
+user: i feel sad ai: i am sorry. talk to a friend.
+user: i finish work at twelve in the afternoon ai: that sounds nice. enjoy your afternoon!
+user: my home is in tokyo. ai: tokyo is a nice city. do you like it?
+user: cold, i am ai: put on a warm coat.
+user: every saturday i go cycling ai: that is great. have fun on saturday!
+user: i'm leo. ai: nice to meet you, leo.
+user: tennis on friday i play ai: that is great. have fun on friday!
+user: i live in paris ai: paris is a nice city. do you like it?
+user: i love the color brown. ai: brown is a nice color.
+user: i play tennis every saturday. ai: that is great. have fun on saturday!
+user: it looks rainy outside. ai: take an umbrella with you.
+user: i play tennis every tuesday ai: that is great. have fun on tuesday!
+user: i went shopping on the weekend. ai: cool! what did you buy?
+user: can you help me ai: yes. what do you need?
+user: hi, i am anna ai: nice to meet you, anna.
+user: i am not from cairo ai: okay. where do you live?
+user: can i have a receipt? ai: sure, here is your receipt.
+user: blue is not my color. ai: okay. what color do you like?
+user: every saturday i go cycling. ai: that is great. have fun on saturday!
+user: i love the color red ai: red is a nice color.
+user: a to. ai: sorry, i do not understand.
+user: i don't live in london ai: okay. where do you live?
+user: today i feel sad. ai: i am sorry. talk to a friend.
+user: hello, my name is maria. ai: nice to meet you, maria.
+user: the airport, where is it? ai: you can take a taxi or the train.
+user: i really like brown ai: brown is a nice color.
+user: excuse me, how do i get to the hotel ai: it is right behind the main square.
+user: i go cycling on saturday ai: that is great. have fun on saturday!
+user: no, i do not like yellow. ai: okay. what color do you like?
+user: today i feel sick. ai: please see a doctor.
+user: good morning. ai: good morning! did you sleep well?
+user: the meeting starts at seven in the evening ai: okay, i will remember the meeting at seven.
+user: the meeting starts at nine in the evening. ai: okay, i will remember the meeting at nine.
+user: you to do a ai: sorry, i do not understand.
+user: on friday i play football ai: that is great. have fun on friday!
+user: can i have some water? ai: sure. here is your water.
+user: i play tennis on tuesday ai: that is great. have fun on tuesday!
+user: hello, my name is leo ai: nice to meet you, leo.
+user: i finish work at seven in the evening. ai: that sounds nice. enjoy your evening!
+user: yellow, i don't like. ai: okay. what color do you like?
+user: can you tell me the way to the hospital? ai: go straight and turn right.
+user: i walk to work every day ai: walking is very healthy!
+user: i'm very cold. ai: put on a warm coat.
+user: hello, i'm maria. ai: nice to meet you, maria.
+user: the weather is cool ai: a light jacket is a good idea.
+user: my job is teacher ai: oh, you are a teacher. do you like your job?
+user: i play basketball every saturday ai: that is great. have fun on saturday!
+user: hello, i am anna ai: nice to meet you, anna.
+user: in london, i live. ai: london is a nice city. do you like it?
+user: i'm happy. ai: that is good to hear!
+user: my home is in cairo. ai: cairo is a nice city. do you like it?
+user: i live in paris. ai: paris is a nice city. do you like it?
+user: by bus i go to work. ai: the bus is a good way to travel.
+user: red is not my color. ai: okay. what color do you like?
+user: i feel very hot today ai: drink water and sit in the shade.
+user: i you be a does. ai: sorry, i do not understand.
+user: what day is after thursday? ai: tomorrow is friday.
+user: i like chicken. ai: chicken is good. do you eat it often?
+user: on monday i go swimming. ai: that is great. have fun on monday!
+user: i feel very happy today ai: that is good to hear!
+user: i feel tired now ai: you should rest.
+user: does you do ai: sorry, i do not understand.
+user: i have a cat and i love it. ai: a cat! what is its name?
+user: i go cycling on sunday. ai: that is great. have fun on sunday!
+user: let us meet at seven o'clock ai: sure, see you at seven o'clock!
+user: i'm very happy. ai: that is good to hear!
+user: can i have some pasta? ai: sure. here is your pasta.
+user: it looks cool outside. ai: a light jacket is a good idea.
+user: football on saturday i play. ai: that is great. have fun on saturday!
+user: i go running every thursday. ai: that is great. have fun on thursday!
+user: hi, i am lucy ai: nice to meet you, lucy.
+user: what time is it? it is eight in the evening ai: thanks. it is eight in the evening.
+user: i come from paris ai: paris is a nice city. do you like it?
+user: the meeting starts at six in the evening ai: okay, i will remember the meeting at six.
+user: i want some coffee, please ai: sure. here is your coffee.
+user: i am a driver ai: oh, you are a driver. do you like your job?
+user: water, please ai: sure. here is your water.
+user: today is sunday. what is tomorrow? ai: tomorrow is monday.
+user: emma, that is my name. ai: nice to meet you, emma.
+user: you a the. ai: sorry, i do not understand.
+user: it looks windy outside. ai: hold your hat and wear a jacket.
+user: what time is it? it is ten in the morning ai: thanks. it is ten in the morning.
+user: i don't have a dog. ai: okay. do you like animals?
+user: i'm thirsty today. ai: drink some water.
+user: every monday i play tennis. ai: that is great. have fun on monday!
+user: on monday, cycling i go. ai: that is great. have fun on monday!
+user: my name is john. ai: nice to meet you, john.
+user: london, that is my city. ai: london is a nice city. do you like it?
+user: yesterday i went shopping ai: cool! what did you buy?
+user: on thursday i play basketball. ai: that is great. have fun on thursday!
+user: hello, i am lucy. ai: nice to meet you, lucy.
+user: excuse me, how do i get to the restaurant? ai: go straight, it is on your right.
+user: i feel tired now. ai: you should rest.
+user: hello, i am anna. ai: nice to meet you, anna.
+user: i play basketball every wednesday. ai: that is great. have fun on wednesday!
+user: i play football on friday. ai: that is great. have fun on friday!
+user: is the hotel far from here ai: no, it is close. it is right behind the main square.
+user: thirsty, i am not ai: okay. how do you feel?
+user: it is stormy today. ai: stay inside and be safe.
+user: tokyo, that is my city. ai: tokyo is a nice city. do you like it?
+user: every tuesday i go swimming. ai: that is great. have fun on tuesday!
+user: i really like brown. ai: brown is a nice color.
+user: i go swimming on friday ai: that is great. have fun on friday!
+user: i do not like bread. ai: okay. what food do you like?
+user: i don't like soup. ai: okay. what food do you like?
+user: every saturday i play tennis. ai: that is great. have fun on saturday!
+user: the weather is warm. ai: a light shirt is enough today.
+user: brown, i like it. ai: brown is a nice color.
+user: some tea, i want. ai: sure. here is your tea.
+user: happy, i am today ai: that is good to hear!
+user: what should i do if it is windy? ai: hold your hat and wear a jacket.
+user: do you have a larger size? ai: yes, here is a larger size.
+user: every friday i go swimming ai: that is great. have fun on friday!
+user: today i feel cold. ai: put on a warm coat.
+user: i can the. ai: sorry, i do not understand.
+user: paris, that is my city. ai: paris is a nice city. do you like it?
+user: i love rice. ai: rice is good. do you eat it often?
+user: i am a student. ai: oh, you are a student. do you like your job?
+user: i want to buy a bag. ai: sure! the bag costs thirty dollars.
+user: i am sad ai: i am sorry. talk to a friend.
+user: can i have a receipt ai: sure, here is your receipt.
+user: on friday, swimming i go. ai: that is great. have fun on friday!
+user: i really like black ai: black is a nice color.
+user: i play football every monday. ai: that is great. have fun on monday!
+user: what day is after tuesday ai: tomorrow is wednesday.
+user: excuse me, how do i get to the park ai: walk down this street for five minutes.
+user: today i feel tired ai: you should rest.
+user: my favorite color is red. ai: red is a nice color.
+user: fish, i don't like ai: okay. what food do you like?
+user: i want some salad, please. ai: sure. here is your salad.
+user: nurse is not my job ai: okay. what is your job?
+user: is the hospital far from here? ai: no, it is close. go straight and turn right.
+user: hello, my name is john. ai: nice to meet you, john.
+user: on saturday i go running ai: that is great. have fun on saturday!
+user: can i have some orange juice ai: sure. here is your orange juice.
+user: it is freezing today ai: stay warm and drink something hot.
+user: where is the park ai: walk down this street for five minutes.
+user: i played football on the weekend ai: awesome! did your team win?
+user: i go swimming on thursday ai: that is great. have fun on thursday!
+user: i read a book on the weekend. ai: nice! what book did you read?
+user: pink, i love that color. ai: pink is a nice color.
+user: i play basketball on wednesday. ai: that is great. have fun on wednesday!
+user: yellow is my favorite color. ai: yellow is a nice color.
+user: to of am ai: sorry, i do not understand.
+user: what should i do if it is cool? ai: a light jacket is a good idea.
+user: excuse me, how do i get to the pharmacy? ai: it is on the corner, near the cafe.
+user: i go swimming every saturday ai: that is great. have fun on saturday!
+user: can of please i. ai: sorry, i do not understand.
+user: is it freezing today? ai: it is freezing today. stay warm and drink something hot.
+user: my hobby is learning languages. ai: that is amazing. practice makes it easier!
+user: last night i watched a movie ai: that sounds fun! was it good?
+user: on tuesday i play football ai: that is great. have fun on tuesday!
+user: is the hospital far from here ai: no, it is close. go straight and turn right.
+user: i enjoy drawing pictures. ai: drawing is very creative!
+user: i am a doctor now. ai: oh, you are a doctor. do you like your job?
+user: is it the. ai: sorry, i do not understand.
+user: do you have a hat ai: yes, we have a nice hat for ten dollars.
+user: on thursday i go cycling. ai: that is great. have fun on thursday!
+user: i go to work by bus. ai: the bus is a good way to travel.
+user: i am a cook now. ai: oh, you are a cook. do you like your job?
+user: today is friday. what is tomorrow? ai: tomorrow is saturday.
+user: my name is sam. ai: nice to meet you, sam.
+user: i like the color yellow. ai: yellow is a nice color.
+user: i feel cold ai: put on a warm coat.
+user: i'm cold today ai: put on a warm coat.
+user: i am a doctor. ai: oh, you are a doctor. do you like your job?
+user: every tuesday i go swimming ai: that is great. have fun on tuesday!
+user: can i have some coffee, please? ai: sure. here is your coffee.
+user: i really do not like salad. ai: okay. what food do you like?
+user: a be the can does. ai: sorry, i do not understand.
+user: i am tired ai: you should rest.
+user: i play basketball on thursday. ai: that is great. have fun on thursday!
+user: i watched a movie on the weekend ai: that sounds fun! was it good?
+user: what day is after monday ai: tomorrow is tuesday.
+user: how was your weekend? ai: it was great, thank you. how was yours?
+user: do you have a umbrella? ai: yes, we have a nice umbrella for eight dollars.
+user: good night. ai: good night. sleep well.
+user: i go to school by train. ai: trains are fast and comfortable.
+user: what is your name? ai: my name is core ai.
+user: i don't like salad ai: okay. what food do you like?
+user: black is not my color. ai: okay. what color do you like?
+user: how much is this shirt ai: the shirt is twenty dollars.
+user: the museum, where is it ai: take the bus and get off at the center.
+user: i live in tokyo ai: tokyo is a nice city. do you like it?
+user: on thursday i go swimming ai: that is great. have fun on thursday!
+user: the meeting starts at five in the afternoon ai: okay, i will remember the meeting at five.
+user: can i have tea ai: sure. here is your tea.
+user: i'm very tired. ai: you should rest.
+user: do you have a cup ai: yes, we have a nice cup for six dollars.
+user: i want some tea ai: sure. here is your tea.
+user: my favorite color is blue. ai: blue is a nice color.
+user: i play basketball on friday ai: that is great. have fun on friday!
+user: what time is it? it is nine in the evening ai: thanks. it is nine in the evening.
+user: i am very tired. ai: you should rest.
+user: pasta, i don't like ai: okay. what food do you like?
+user: no, i am not a nurse. ai: okay. what is your job?
+user: i want to buy a shirt. ai: sure! the shirt costs twenty dollars.
+user: be is. ai: sorry, i do not understand.
+user: i feel hungry. ai: you should eat something.
+user: i don't live in berlin ai: okay. where do you live?
+user: the is. ai: sorry, i do not understand.
+user: how much is this jacket ai: the jacket is fifty dollars.
+user: you i be. ai: sorry, i do not understand.
+user: last night i cooked dinner. ai: great! what did you cook?
+user: i wake up at eight in the morning ai: that is a good time to wake up in the morning.
+user: i like the color brown. ai: brown is a nice color.
+user: i'm from rome. ai: rome is a nice city. do you like it?
+user: how much is this watch? ai: the watch is forty dollars.
+user: on friday i play basketball. ai: that is great. have fun on friday!
+user: i am not thirsty. ai: okay. how do you feel?
+user: thirsty, i am. ai: drink some water.
+user: it is snowy today ai: wear a heavy coat and boots.
+user: on friday i go cycling ai: that is great. have fun on friday!
+user: i'm tired today ai: you should rest.
+user: every thursday i play football. ai: that is great. have fun on thursday!
+user: i drink tea in the evening. ai: tea is very relaxing in the evening.
+user: it is warm today ai: a light shirt is enough today.
+user: i finish work at twelve in the afternoon. ai: that sounds nice. enjoy your afternoon!
+user: my name is leo. ai: nice to meet you, leo.
+user: last night i listened to music. ai: music is a great way to relax.
+user: the meeting starts at three in the afternoon. ai: okay, i will remember the meeting at three.
+user: my name is ben ai: nice to meet you, ben.
+user: i love rice ai: rice is good. do you eat it often?
+user: i am please. ai: sorry, i do not understand.
+user: farmer is not my job. ai: okay. what is your job?
+user: can i have some fish? ai: sure. here is your fish.
+user: i feel thirsty now. ai: drink some water.
+user: on monday i play basketball ai: that is great. have fun on monday!
+user: i'm a driver ai: oh, you are a driver. do you like your job?
+user: every wednesday i play tennis. ai: that is great. have fun on wednesday!
+user: every friday i play basketball. ai: that is great. have fun on friday!
+user: my name is lucy. ai: nice to meet you, lucy.
+user: on friday i go running ai: that is great. have fun on friday!
+user: hi, i'm sam ai: nice to meet you, sam.
+user: i'm from madrid ai: madrid is a nice city. do you like it?
+user: i am a teacher now ai: oh, you are a teacher. do you like your job?
+user: hello, my name is tom. ai: nice to meet you, tom.
+user: i live in berlin. ai: berlin is a nice city. do you like it?
+user: excuse me, how do i get to the bank ai: it is next to the post office.
+user: is the bank far from here? ai: no, it is close. it is next to the post office.
+user: today i feel cold ai: put on a warm coat.
+user: can i have some fish ai: sure. here is your fish.
+user: what time do you close? ai: we close at eight in the evening.
+user: last night i visited my friend. ai: that is nice. did you have a good time?
+user: what day is after monday? ai: tomorrow is tuesday.
+user: today i feel hungry. ai: you should eat something.
+user: what time do you open ai: we open at nine in the morning.
+user: can i see that hat, please ai: of course. here is the hat.
+user: it is cool today. ai: a light jacket is a good idea.
+user: how much is this cup? ai: the cup is six dollars.
+user: in my free time i like cooking new food. ai: cooking is great. what is your favorite dish?
+user: excuse me, how do i get to the supermarket ai: it is across from the park.
+user: i go running every tuesday ai: that is great. have fun on tuesday!
+user: in berlin, i live ai: berlin is a nice city. do you like it?
+user: anna, that is my name. ai: nice to meet you, anna.
+user: does the can. ai: sorry, i do not understand.
+user: is the airport far from here ai: no, it is close. you can take a taxi or the train.
+user: i'm cold today. ai: put on a warm coat.
+user: can you tell me the way to the airport? ai: you can take a taxi or the train.
+user: how long does it take? ai: it takes about twenty minutes.
+user: the meeting starts at twelve in the afternoon. ai: okay, i will remember the meeting at twelve.
+user: i'm thirsty today ai: drink some water.
+user: i go cycling every thursday ai: that is great. have fun on thursday!
+user: thank you. ai: you are welcome.
+user: tired, i am not. ai: okay. how do you feel?
+user: today is thursday. what is tomorrow? ai: tomorrow is friday.
+user: excuse me, how do i get to the hotel? ai: it is right behind the main square.
+user: today is thursday. what is tomorrow ai: tomorrow is friday.
+user: can you help me? ai: yes. what do you need?
+user: i love bread ai: bread is good. do you eat it often?
+user: it looks rainy outside ai: take an umbrella with you.
+user: white, i don't like ai: okay. what color do you like?
+user: every thursday i go running ai: that is great. have fun on thursday!
+user: rome, that is my city. ai: rome is a nice city. do you like it?
+user: i'm a nurse. ai: oh, you are a nurse. do you like your job?
+user: what should i do if it is stormy? ai: stay inside and be safe.
+user: pink is my favorite color ai: pink is a nice color.
+user: i love chicken. ai: chicken is good. do you eat it often?
+user: tired, i am. ai: you should rest.
+user: thirsty, i am today. ai: drink some water.
+user: can i see that scarf, please ai: of course. here is the scarf.
+user: i am very thirsty. ai: drink some water.
+user: thank you. ai: you are welcome.
+user: i play tennis on wednesday ai: that is great. have fun on wednesday!
+user: my job is teacher. ai: oh, you are a teacher. do you like your job?
+user: what is tomorrow? today is thursday ai: tomorrow is friday.
+user: it looks cloudy outside. ai: maybe it will rain later.
+user: last night i cooked dinner ai: great! what did you cook?
+user: my home is in madrid ai: madrid is a nice city. do you like it?
+user: a nurse, i am ai: oh, you are a nurse. do you like your job?
+user: the meeting starts at twelve in the afternoon ai: okay, i will remember the meeting at twelve.
+user: in tokyo, i live ai: tokyo is a nice city. do you like it?
+user: pink, i like it. ai: pink is a nice color.
+user: what time is it? it is six in the evening. ai: thanks. it is six in the evening.
+user: last night i cleaned the house. ai: good job. now you can relax.
+user: my name is emma. ai: nice to meet you, emma.
+user: what should i do if it is rainy? ai: take an umbrella with you.
+user: today is monday. what day is tomorrow ai: tomorrow is tuesday.
+user: it is snowy today. ai: wear a heavy coat and boots.
+user: every friday i play basketball ai: that is great. have fun on friday!
+user: can i see that shirt, please? ai: of course. here is the shirt.
+user: tennis on wednesday i play. ai: that is great. have fun on wednesday!
+user: can i see that notebook, please? ai: of course. here is the notebook.
+user: every tuesday i go cycling ai: that is great. have fun on tuesday!
+user: every saturday i play tennis ai: that is great. have fun on saturday!
+user: excuse me, how do i get to the library? ai: walk two blocks and turn left.
+user: every sunday i go running ai: that is great. have fun on sunday!
+user: i am a nurse. ai: oh, you are a nurse. do you like your job?
+user: i am not a teacher ai: okay. what is your job?
+user: you am the do. ai: sorry, i do not understand.
+user: green, i love that color. ai: green is a nice color.
+user: i do not like rice ai: okay. what food do you like?
+user: i want to buy a cup ai: sure! the cup costs six dollars.
+user: i finish work at six in the evening. ai: that sounds nice. enjoy your evening!
+user: i want some soup, please. ai: sure. here is your soup.
+user: i go running every friday ai: that is great. have fun on friday!
+user: excuse me, how do i get to the library ai: walk two blocks and turn left.
+user: i wake up at seven in the morning. ai: that is a good time to wake up in the morning.
+user: brown is my favorite color ai: brown is a nice color.
+user: last night i went shopping ai: cool! what did you buy?
+user: some water, i want. ai: sure. here is your water.
+user: the you am. ai: sorry, i do not understand.
+user: hello, i'm john ai: nice to meet you, john.
+user: a driver, i am. ai: oh, you are a driver. do you like your job?
+user: i have a dog. ai: a dog! what is its name?
+user: the meeting starts at two in the afternoon ai: okay, i will remember the meeting at two.
+user: today is sunday. what is tomorrow ai: tomorrow is monday.
+user: sam, that is my name. ai: nice to meet you, sam.
+user: i'm a farmer ai: oh, you are a farmer. do you like your job?
+user: i finish work at five in the afternoon ai: that sounds nice. enjoy your afternoon!
+user: black, i love that color. ai: black is a nice color.
+user: a rabbit, i have. ai: a rabbit! what is its name?
+user: on saturday i go running. ai: that is great. have fun on saturday!
+user: i don't live in istanbul. ai: okay. where do you live?
+user: it is cloudy today ai: maybe it will rain later.
+user: i'm lucy. ai: nice to meet you, lucy.
+user: i play football every sunday ai: that is great. have fun on sunday!
+user: can i have some rice? ai: sure. here is your rice.
+user: i don't feel tired. ai: okay. how do you feel?
+user: i love the color black. ai: black is a nice color.
+user: the meeting starts at nine in the morning. ai: okay, i will remember the meeting at nine.
+user: can i have some soup? ai: sure. here is your soup.
+user: did you have a good day ai: yes, it was a very good day!
+user: i work as a doctor. ai: oh, you are a doctor. do you like your job?
+user: can i see that watch, please ai: of course. here is the watch.
+user: i go swimming on friday. ai: that is great. have fun on friday!
+user: can i have some milk, please? ai: sure. here is your milk.
+user: i want to buy a book. ai: sure! the book costs twelve dollars.
+user: today i feel hot. ai: drink water and sit in the shade.
+user: please i. ai: sorry, i do not understand.
+user: do you have a jacket? ai: yes, we have a nice jacket for fifty dollars.
+user: can i have some orange juice? ai: sure. here is your orange juice.
+user: i come from tokyo ai: tokyo is a nice city. do you like it?
+user: i am fine ai: that is good to hear!
+user: can i see that book, please? ai: of course. here is the book.
+user: i come from rome ai: rome is a nice city. do you like it?
+user: i really do not like chicken. ai: okay. what food do you like?
+user: i play tennis on tuesday. ai: that is great. have fun on tuesday!
+user: i have a cat at home ai: a cat! what is its name?
+user: how much is this watch ai: the watch is forty dollars.
+user: be the ai: sorry, i do not understand.
+user: what is your name? ai: my name is core ai.
+user: let us meet at ten o'clock. ai: sure, see you at ten o'clock!
+user: on thursday i go running ai: that is great. have fun on thursday!
+user: on sunday, cycling i go. ai: that is great. have fun on sunday!
+user: on thursday i go running. ai: that is great. have fun on thursday!
+user: hi, i am ben ai: nice to meet you, ben.
+user: can i see that bag, please? ai: of course. here is the bag.
+user: i feel very cold today ai: put on a warm coat.
+user: my job is nurse ai: oh, you are a nurse. do you like your job?
+user: every friday i play football ai: that is great. have fun on friday!
+user: in my free time i like watching movies ai: movies are fun! what kind do you like?
+user: yesterday i listened to music. ai: music is a great way to relax.
+user: basketball on wednesday i play. ai: that is great. have fun on wednesday!
+user: i am from madrid ai: madrid is a nice city. do you like it?
+user: i'm from cairo. ai: cairo is a nice city. do you like it?
+user: i am hungry ai: you should eat something.
+user: can of it does please. ai: sorry, i do not understand.
+user: i'm very sick ai: please see a doctor.
+user: it is warm today. ai: a light shirt is enough today.
+user: what time is it? it is seven in the morning. ai: thanks. it is seven in the morning.
+user: the weather is cloudy. ai: maybe it will rain later.
+user: i really like pink. ai: pink is a nice color.
+user: on tuesday i play tennis. ai: that is great. have fun on tuesday!
+user: hello, i am sam. ai: nice to meet you, sam.
+user: yesterday i went shopping. ai: cool! what did you buy?
+user: i like pasta. ai: pasta is good. do you eat it often?
+user: i live in madrid. ai: madrid is a nice city. do you like it?
+user: goodbye. ai: goodbye. have a nice day!
+user: pizza, i don't like. ai: okay. what food do you like?
+user: doctor, that is my job. ai: oh, you are a doctor. do you like your job?
+user: i don't like pizza. ai: okay. what food do you like?
+user: i go running on monday. ai: that is great. have fun on monday!
+user: i'm fine ai: that is good to hear!
+user: sad, i am not. ai: okay. how do you feel?
+user: it looks warm outside ai: a light shirt is enough today.
+user: thank you. ai: you are welcome.
+user: the meeting starts at five in the afternoon. ai: okay, i will remember the meeting at five.
+user: today i feel thirsty. ai: drink some water.
+user: istanbul is not my home. ai: okay. where do you live?
+user: i don't feel hungry. ai: okay. how do you feel?
+user: on friday i play basketball ai: that is great. have fun on friday!
+user: how much is this cup ai: the cup is six dollars.
+user: i'm leo ai: nice to meet you, leo.
+user: is the supermarket far from here? ai: no, it is close. it is across from the park.
+user: how are you? ai: i am fine, thank you. and you?
+user: a cat, i have. ai: a cat! what is its name?
+user: no, i do not like fish. ai: okay. what food do you like?
+user: no, i do not live in berlin ai: okay. where do you live?
+user: can i pay by card? ai: yes, you can pay by card or cash.
+user: yesterday i watched a movie ai: that sounds fun! was it good?
+user: every tuesday i play tennis ai: that is great. have fun on tuesday!
+user: be you the am i. ai: sorry, i do not understand.
+user: i do not like rice. ai: okay. what food do you like?
+user: i go cycling every monday. ai: that is great. have fun on monday!
+user: can i have some milk? ai: sure. here is your milk.
+user: is it warm today ai: it is warm today. a light shirt is enough today.
+user: every friday i go running ai: that is great. have fun on friday!
+user: no, i am not hot today. ai: okay. how do you feel?

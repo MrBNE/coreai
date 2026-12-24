@@ -1,0 +1,56 @@
+# CoreAI altin_test_v2.txt - Bagimsiz (50 satir)
+# Parafraz ve devrik cumle (13)
+user: a driver is what i am. ai: oh, you are a driver. do you like your job?
+user: where can i see the bank? ai: it is next to the post office.
+user: the hospital, where is it? ai: go straight and turn right.
+user: green is the color i love best. ai: green is a nice color.
+user: in tokyo i live now. ai: tokyo is a nice city. do you like it?
+user: a warm soup i want, please. ai: sure. here is your soup.
+user: a rabbit i have at home. ai: a rabbit! what is its name?
+user: on saturday i will play football. ai: that is great. have fun on saturday!
+user: tomorrow will be monday, right? ai: tomorrow is monday.
+user: very tired i feel today. ai: you should rest.
+user: thirsty i am after swimming. ai: drink some water.
+user: your name, please tell me. ai: my name is core ai.
+user: a doctor is my job. ai: oh, you are a doctor. do you like your job?
+# Noktalamasiz / buyuk-kucuk harf / UTF-8 (12)
+user: I’M HUNGRY NOW ai: you should eat something.
+user: İ LIVE IN ISTANBUL ai: istanbul is a nice city. do you like it?
+user: coffee please no milk ai: sure. here is your coffee.
+user: MY FAVORİTE COLOR IS PINK ai: pink is a nice color.
+user: I’M REALLY SAD TODAY ai: i am sorry. talk to a friend.
+user: VERY HAPPY İ AM TODAY ai: that is good to hear!
+user: IT İS COLD OUTSIDE ai: put on a warm coat.
+user: very hot today ai: drink water and sit in the shade.
+user: I’m sick today ai: please see a doctor.
+user: TOMORROW IS FRIDAY ai: tomorrow is friday.
+user: i have a dog at home ai: a dog! what is its name?
+user: I’m a teacher at school ai: oh, you are a teacher. do you like your job?
+# Olumsuzluk (10)
+user: i am not happy today. ai: okay. how do you feel?
+user: i do not feel hungry now. ai: okay. how do you feel?
+user: i don't like pizza very much. ai: okay. what food do you like?
+user: i do not want pasta today. ai: okay. what food do you like?
+user: black is not my favorite color. ai: okay. what color do you like?
+user: i don't like red. ai: okay. what color do you like?
+user: i am not a nurse. ai: okay. what is your job?
+user: i do not live in paris. ai: okay. where do you live?
+user: i don't live in london now. ai: okay. where do you live?
+user: i do not like animals. ai: okay. do you like animals?
+# OOV, isim kopyalama ve belirsiz girdi (9)
+user: my name is zeynep. ai: nice to meet you, zeynep.
+user: my name is ahmet. ai: nice to meet you, ahmet.
+user: i bought a xylophone yesterday. ai: sorry, i do not know that word.
+user: do you like broccoli? ai: sorry, i do not know that word.
+user: the volcano is very big. ai: sorry, i do not know that word.
+user: blue seven train soup yesterday. ai: sorry, i do not understand.
+user: coffee coat happy near monday. ai: sorry, i do not understand.
+user: yellow book sleep far milk. ai: sorry, i do not understand.
+user: salad walk rain five jacket. ai: sorry, i do not understand.
+# Selamlama ve kapanis (6)
+user: hello there! ai: hi! how are you?
+user: how are you today? ai: i am fine, thank you. and you?
+user: good morning, friend! ai: good morning! did you sleep well?
+user: good night, core! ai: good night. sleep well.
+user: goodbye, see you later! ai: goodbye. have a nice day!
+user: thank you very much! ai: you are welcome.

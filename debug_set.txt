@@ -1,0 +1,58 @@
+# Parafraz ve Devrik Cumle (13)
+user: hi, my friend! how are you? ai: i am fine, thank you. and you?
+user: what is your name, my friend? ai: my name is core ai.
+user: in paris, my home is. ai: paris is a nice city. do you like it?
+user: today, very hungry i am. ai: you should eat something.
+user: swimming i go every friday. ai: that is great. have fun on friday!
+user: the color red, i like it. ai: red is a nice color.
+user: in my house, a cat is. ai: a cat! what is its name?
+user: milk, can i have some? ai: sure. here is your milk.
+user: running i go every saturday. ai: that is great. have fun on saturday!
+user: the color brown, i love it. ai: brown is a nice color.
+user: from tokyo, i come. ai: tokyo is a nice city. do you like it?
+user: cycling i go every sunday. ai: that is great. have fun on sunday!
+user: very sick, i feel today. ai: please see a doctor.
+
+# Noktalamasiz ve Buyuk/Kucuk Harf / UTF-8 (12)
+user: İ’m cold today now ai: put on a warm coat.
+user: my friend how are you ai: i am fine, thank you. and you?
+user: excuse me where is the hospital ai: go straight and turn right.
+user: please tell me your name ai: my name is core ai.
+user: today i’m sick now ai: please see a doctor.
+user: goodbye to you my friend ai: goodbye. have a nice day!
+user: good night to you friend ai: good night. sleep well.
+user: İ really like the color pink ai: pink is a nice color.
+user: now i’m a teacher today ai: oh, you are a teacher. do you like your job?
+user: can i have some water now ai: sure. here is your water.
+user: in my house i have a bird ai: a bird! what is its name?
+user: today is thursday what day is tomorrow ai: tomorrow is friday.
+
+# Olumsuzluk ve Celdirici (10)
+user: today, i am not happy. ai: okay. how do you feel?
+user: fish, i do not like it. ai: okay. what food do you like?
+user: from rome, i am not. ai: okay. where do you live?
+user: a rabbit, i do not have. ai: okay. do you like animals?
+user: a nurse, i am not. ai: okay. what is your job?
+user: green, i do not like it. ai: okay. what color do you like?
+user: rice, i do not like it. ai: okay. what food do you like?
+user: a farmer, i am not. ai: okay. what is your job?
+user: in berlin, i do not live. ai: okay. where do you live?
+user: today, i do not feel tired. ai: okay. how do you feel?
+
+# OOV, Isim Kopyalama ve Belirsiz Girdi (9)
+user: my name is burak! ai: nice to meet you, burak.
+user: hi, my name is elif. ai: nice to meet you, elif.
+user: where is the spaceship? ai: sorry, i do not know that word.
+user: i want a pizza and a phone. ai: sorry, i do not know that word.
+user: you a is. ai: sorry, i do not understand.
+user: please do the. ai: sorry, i do not understand.
+user: my name is mert. ai: nice to meet you, mert.
+user: i saw a dragon today. ai: sorry, i do not know that word.
+user: a the please is. ai: sorry, i do not understand.
+
+# Selamlama ve Kapanis Regresyon Kontrolu (6)
+user: hi there, hello! ai: hi! how are you?
+user: thank you, friend! ai: you are welcome.
+user: good night, friend! ai: good night. sleep well.
+user: goodbye, friend! ai: goodbye. have a nice day!
+user: hello, today! ai: hi! how are you?

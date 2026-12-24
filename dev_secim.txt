@@ -1,0 +1,57 @@
+# Parafraz ve Devrik Cumle (15)
+user: hello, friend! how are you today? ai: i am fine, thank you. and you?
+user: tell me, what is your name? ai: my name is core ai.
+user: the bank, where is it? ai: it is next to the post office.
+user: today, very tired i am. ai: you should rest.
+user: the color blue, i like it. ai: blue is a nice color.
+user: every monday, football i play. ai: that is great. have fun on monday!
+user: i am thirsty, water please. ai: drink some water.
+user: tennis i play every tuesday. ai: that is great. have fun on tuesday!
+user: tea, in the evening i drink. ai: tea is very relaxing in the evening.
+user: my favorite color, it is yellow. ai: yellow is a nice color.
+user: very hungry, i feel today. ai: you should eat something.
+user: in istanbul, my home is. ai: istanbul is a nice city. do you like it?
+user: basketball, every wednesday i play. ai: that is great. have fun on wednesday!
+user: coffee, i drink it in the morning. ai: coffee helps wake you up!
+user: to work, by bus i go. ai: the bus is a good way to travel.
+
+# Noktalamasiz ve Buyuk/Kucuk Harf / UTF-8 (14)
+user: İ am fine today thank you ai: that is good to hear!
+user: excuse me where is the bank ai: it is next to the post office.
+user: monday is today and what is tomorrow ai: tomorrow is tuesday.
+user: i’m very happy today ai: that is good to hear!
+user: good morning to you ai: good morning! did you sleep well?
+user: can i have some tea please now ai: sure. here is your tea.
+user: thank you, good friend ai: you are welcome.
+user: today i’m cold ai: put on a warm coat.
+user: İ feel very hot now ai: drink water and sit in the shade.
+user: can i have some coffee now ai: sure. here is your coffee.
+user: at home i have a dog ai: a dog! what is its name?
+user: tuesday is today and what is tomorrow ai: tomorrow is wednesday.
+user: i’m happy now today ai: that is good to hear!
+user: İ feel tired now today ai: you should rest.
+
+# Olumsuzluk ve Celdirici (11)
+user: now i am not hungry. ai: okay. how do you feel?
+user: soup, i do not like it. ai: okay. what food do you like?
+user: a doctor, i am not. ai: okay. what is your job?
+user: in london, i do not live. ai: okay. where do you live?
+user: today, i do not feel sad. ai: okay. how do you feel?
+user: pizza, i do not like it. ai: okay. what food do you like?
+user: a student, i am not. ai: okay. what is your job?
+user: a cat, i do not have. ai: okay. do you like animals?
+user: black, i do not like it. ai: okay. what color do you like?
+user: today, i am not sick. ai: okay. how do you feel?
+user: bread, i do not like it. ai: okay. what food do you like?
+
+# Belirsiz Girdi ve Selamlama Regresyonu (10)
+user: please i am now. ai: sorry, i do not understand.
+user: the is a the. ai: sorry, i do not understand.
+user: is the do a. ai: sorry, i do not understand.
+user: please, the is. ai: sorry, i do not understand.
+user: good night, my friend. ai: good night. sleep well.
+user: goodbye, my friend! ai: goodbye. have a nice day!
+user: thanks, my friend! ai: you are welcome.
+user: hello, my friend! ai: hi! how are you?
+user: good morning, my friend! ai: good morning! did you sleep well?
+user: how are you, my friend? ai: i am fine, thank you. and you?
