@@ -1,4 +1,4 @@
-name: CoreAI v7.4 egitim
+name: CoreAI v8.0 taban
 on: workflow_dispatch
 
 jobs:
@@ -11,6 +11,26 @@ jobs:
         seed: [42, 43, 44]
     steps:
       - uses: actions/checkout@v4
+      - name: Test kontrolu
+        run: |
+          python3 - <<'PY'
+          import re
+          def k(s):
+              s = s.split(' ai:')[0].replace('\u0130', 'i').replace('\u2019', "'").lower()
+              return ' '.join(re.findall(r"[a-z0-9'\u0080-\uffff]+", s))
+          def rd(f):
+              return [l for l in open(f, encoding='utf-8-sig').read().splitlines() if l.startswith('user:') and ' ai:' in l]
+          t = rd('altin_test_v3.txt')
+          E = rd('egitim.txt')
+          V = {w for l in E for w in k(l.replace(' ai:', ' ')).split()}
+          V |= {w for l in E for w in k(l.split(' ai:')[1]).split()}
+          seen = {k(l) for l in E}
+          old = {k(l) for f in ('altin_test_v2.txt', 'dev_secim_v3.txt') for l in rd(f)}
+          print('satir', len(t))
+          print('egitimle ayni', sum(k(l) in seen for l in t))
+          print('eski testle ayni', sum(k(l) in old for l in t))
+          print('sozluk disi kelimeli', sum(any(w not in V for w in k(l).split()) for l in t))
+          PY
       - name: Derle
         run: |
           g++ -O3 -std=c++17 -fopenmp main_gpt.cpp -o mini_gpt
@@ -23,6 +43,7 @@ jobs:
         run: |
           S=${{ matrix.seed }}
           ./degerlendir altin_test_v2.txt -v --chat --model=best_v7_4_seed$S.bin > v7_4_v2_seed$S.txt
+          ./degerlendir altin_test_v3.txt --chat --model=best_v7_4_seed$S.bin > v7_4_v3_seed$S.txt
           ./degerlendir dev_secim_v3.txt -v --chat --model=best_v7_4_seed$S.bin > v7_4_dev3_seed$S.txt
       - uses: actions/upload-artifact@v4
         if: always()
