@@ -3,6 +3,7 @@
 
 [ayar]
 tohum 81
+carpan 1.0
 acilis tum = -/well/oh/so/hey/you know/actually/okay
 acilis neg = -/well/so
 acilis ilk4 = -/well/oh/so
@@ -28,6 +29,10 @@ kota mevsim 250 2
 kota alisveris 300 4
 kota cesit 1500 8
 kota fallback 1000 10
+kota gecmis 600 6
+kota neden 250 6
+kota hafiza 150 4
+kota bilinmeyen 900 8
 
 [selam]
 noktalama selam
@@ -550,3 +555,78 @@ degisken h = dance; sing; paint; garden; travel; draw; read; cook; camp; hike
 ~ give me a free day and i will {h}
 > that sounds like fun. how often do you {h}?
 
+# --- v8.1.2: gecmis zaman, "neden", hafiza ve konu disi sorular ---
+
+[gecmis]
+degisken p = park; station; hospital; library; restaurant; museum; hotel; supermarket; pharmacy; airport; bank; bakery
+- i went to the {p} yesterday
+- yesterday i was at the {p}
+- i was at the {p} last week
+- i visited the {p} yesterday
+- last week i went to the {p}
+- this morning i walked to the {p}
+~ all day yesterday i was at the {p}
+> that sounds nice. how was it?
+
+[gecmis]
+degisken x = pizza; rice; soup; bread; fish; salad; pasta; chicken
+- i ate {x} yesterday
+- i had {x} for dinner yesterday
+- yesterday i ate some {x}
+- last night we had {x}
+- i made {x} this morning
+~ my dinner last night was {x}
+> was it good?
+
+[gecmis]
+degisken v = played tennis; played football; played basketball; went running; went swimming; went cycling
+- i {v} yesterday
+- yesterday i {v}
+- i {v} last week
+- last week i {v} with my friend
+- i {v} this morning
+~ my friend and i {v} yesterday
+> that sounds fun. did you enjoy it?
+
+[neden]
+degisken e = sad; happy; hungry; thirsty; sick; cold; hot; tired
+- why are you {e}
+- why do you feel {e}
+- are you {e}? why
+- tell me why you are {e}
+- what made you {e}
+~ how did you get so {e}
+> i am a computer, so i do not feel that way.
+
+[neden]
+degisken c = red; blue; green; yellow; black; white; pink; brown
+- why do you like {c}
+- why is {c} your favorite color
+- why did you say {c}
+- tell me why {c} is nice
+~ what makes {c} so nice
+> i am not sure. what do you think?
+
+[hafiza]
+degisken o = -; please; core; my friend; again; now
+- what did i just say {o}
+- do you remember my name {o}
+- can you repeat what i said {o}
+- what did i tell you before {o}
+- do you remember what i like {o}
+- what was my last message {o}
+~ can you tell me what i said before {o}
+> sorry, i can not remember what you said.
+
+[bilinmeyen]
+degisken t = music; politics; movies; computers; space; history; money; cars; science; art; phones; games; books; news; math; planes; weddings; religion
+- do you like {t}
+- what do you think about {t}
+- can you tell me about {t}
+- do you know anything about {t}
+- i want to talk about {t}
+- explain {t} to me
+- what is your opinion on {t}
+- let us discuss {t}
+~ i really want to know about {t}
+> sorry, i do not understand.

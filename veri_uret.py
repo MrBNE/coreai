@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """kaliplar.txt + egitim_temel.txt -> egitim.txt ve dev_secim_v4.txt"""
-import collections, itertools, random, re, sys
+import collections, itertools, os, random, re, sys
 
 TEMEL = 'egitim_temel.txt'
 YASAK = ('altin_test_v2.txt', 'dev_secim_v3.txt', 'dev_secim.txt', 'debug_set.txt')
@@ -57,6 +57,7 @@ def main():
     fam = collections.defaultdict(list)
     zor = collections.defaultdict(list)   # '~' kaliplari: yalniz dev
     acilis, kota, fallback = {}, {}, None
+    carpan = 1.0   # tum egitim kotalarini birlikte buyutur
 
     for grup, satirlar in bloklar('kaliplar.txt'):
         if grup == 'ayar':
@@ -64,6 +65,8 @@ def main():
                 p = l.split()
                 if p[0] == 'tohum':
                     random.seed(int(p[1]))
+                elif p[0] == 'carpan':
+                    carpan = float(p[1])
                 elif p[0] == 'kota':
                     kota[p[1]] = (int(p[2]), int(p[3]))
                 elif p[0] == 'acilis':
@@ -152,6 +155,7 @@ def main():
         if f not in kota:
             sys.exit(f'[ayar] altinda "kota {f} ..." satiri yok')
         n, nd = kota[f]
+        n = round(n * carpan)
         random.shuffle(adaylar)
         got = []
         for q, a in adaylar:
@@ -166,6 +170,17 @@ def main():
             print(f'UYARI: {f} icin {n + nd} satir istendi, {len(got)} uretilebildi')
         dev.append((f, ayrilan.get(f, []) + got[:nd]))
         train += got[nd:]
+    # istege bagli: elle yazilan cumleler (her satir 'user: ... ai: ...')
+    if os.path.exists('ek_cumleler.txt'):
+        ayrik = {key(qa(l)[0]) for _, ls in dev for l in ls}
+        alinan = 0
+        for l in rd('ek_cumleler.txt'):
+            k = key(qa(l)[0])
+            if k not in seen and k not in ayrik:
+                seen.add(k)
+                train.append(l)
+                alinan += 1
+        print(f'ek_cumleler.txt: {alinan} satir eklendi')
     random.shuffle(train)
 
     with open(TEMEL, encoding='utf-8') as f:
@@ -192,4 +207,9 @@ def main():
         sys.exit('KONTROL BASARISIZ')
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except KeyError as e:
+        sys.exit(f'HATA: kaliplar.txt icinde {e} adli degisken ya da ayar tanimli degil')
+    except (ValueError, IndexError) as e:
+        sys.exit(f'HATA: kaliplar.txt bicim hatasi: {e}')
