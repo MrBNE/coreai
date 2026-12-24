@@ -14,12 +14,12 @@ kota renk 700 4
 kota sehir 750 6
 kota sever 750 4
 kota siparis 1600 8
-kota negasyon 1100 12
-kota olumsuz 800 12
+kota negasyon 1900 12
+kota olumsuz 1300 12
 kota duygu 1000 8
 kota meslek 750 6
 kota hayvan 500 4
-kota yarin 500 10
+kota yarin 1500 10
 kota spor 600 4
 kota yer 1100 10
 kota aile 1100 8
@@ -27,7 +27,7 @@ kota rutin 300 4
 kota hobi 550 4
 kota mevsim 250 2
 kota alisveris 300 4
-kota cesit 1500 8
+kota cesit 4000 8
 kota fallback 1000 10
 kota gecmis 600 6
 kota neden 250 6
@@ -630,3 +630,49 @@ degisken t = music; politics; movies; computers; space; history; money; cars; sc
 - let us discuss {t}
 ~ i really want to know about {t}
 > sorry, i do not understand.
+
+# --- v8.1.4: eksik olumsuzluklar ve daha fazla "yarin" ---
+
+[olumsuz]
+degisken x = pizza; rice; soup; bread; fish; salad; pasta; chicken; apples; eggs
+- i do not want {x} today
+- i do not want {x}
+- i don't want {x}
+- no {x} for me
+- no {x} today
+- no {x}, thank you
+- i do not want to eat {x}
+> okay. what food do you like?
+
+[olumsuz]
+degisken p|ler = dog|dogs; cat|cats; bird|birds; rabbit|rabbits; fish|fish
+- i do not like {ler}
+- i don't like {ler}
+- i do not want a {p}
+- i don't want a {p}
+> okay. do you like animals?
+
+[olumsuz]
+degisken a = animals; pets
+- i do not like {a}
+- i don't like {a}
+- i do not love {a}
+- i do not want {a} at home
+> okay. do you like animals?
+
+[yarin]
+degisken d|p|y = monday|sunday|saturday; tuesday|monday|sunday; wednesday|tuesday|monday; thursday|wednesday|tuesday; friday|thursday|wednesday; saturday|friday|thursday; sunday|saturday|friday
+- it is {p} today, so what is tomorrow
+- {p} is today, so what day is next
+- today is {p}, and tomorrow is
+- what is after {p}
+- the day after {p} is what
+- we are on {p}. what comes tomorrow
+- today is {p}. what day will it be tomorrow
+- {p} today, what tomorrow
+- can you tell me the day after {p}
+- if it is {p} now, what is next
+- today is {p}. tomorrow is what day
+- after {p}, what day is it
+> tomorrow is {d}.
+
