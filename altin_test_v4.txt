@@ -1,0 +1,107 @@
+# P
+user: my mother is a doctor, i love my mother. ai: family is important. tell me about your mother.
+user: every morning at seven i drink coffee. ai: that is early. what do you do then?
+user: on weekends i sing and dance with my friends. ai: that sounds like fun. how often do you sing?
+user: spring is the season i like best. ai: spring is a lovely season.
+user: could i buy a new coat in this shop? ai: sure. what color do you want for the coat?
+user: i went to visit my sister yesterday. ai: family is important. tell me about your sister.
+user: in the morning i always wake up at six. ai: that is early. what do you do then?
+user: when i have free time, i like to paint. ai: that sounds like fun. how often do you paint?
+user: i am happy when winter comes. ai: winter is a lovely season.
+user: do you sell a belt at this shop? ai: sure. what color do you want for the belt?
+user: my brother works as a teacher in london. ai: your brother is a teacher. that is good work.
+user: every night before sleep i read at eleven. ai: sleep is important. rest well.
+user: i really enjoy to hike in the park. ai: that sounds like fun. how often do you hike?
+user: autumn is the season i like to see. ai: autumn is a lovely season.
+user: where can i buy a skirt today? ai: sure. what color do you want for the skirt?
+user: my grandfather is a farmer in the country. ai: your grandfather is a farmer. that is good work.
+user: at five in the morning i get up every day. ai: that is early. what do you do then?
+user: my favorite thing to do is to camp. ai: that sounds like fun. how often do you camp?
+user: summer is the season i enjoy the most. ai: summer is a lovely season.
+user: can i get a sweater here? ai: sure. what color do you want for the sweater?
+user: i work as a nurse and i love my job. ai: oh, you are a nurse. do you like your job?
+user: tomorrow is wednesday, right? ai: tomorrow is wednesday.
+user: how do i go from here to the library? ai: walk two blocks and turn left.
+user: could you bring me a hot tea, please? ai: sure. here is your tea.
+user: my home is in paris, it is a nice city. ai: paris is a nice city. do you like it?
+
+# N
+user: please bring me milk, not orange juice. ai: sure. here is your milk.
+user: no pizza for me today, i want salad. ai: sure. here is your salad.
+user: i would like some rice, please no chicken. ai: sure. here is your rice.
+user: do not give me coffee, just give me tea. ai: sure. here is your tea.
+user: i am not thirsty, i just feel tired. ai: you should rest.
+user: my uncle is not a cook, he is a driver. ai: your uncle is a driver. that is good work.
+user: no bread for me, i will have soup. ai: sure. here is your soup.
+user: i do not want fish, can i have pasta? ai: sure. here is your pasta.
+user: no, i am not a student anymore. ai: okay. what is your job?
+user: i never eat eggs in the morning. ai: okay. what food do you like?
+user: water, please, and no coffee for me. ai: sure. here is your water.
+user: i do not live in tokyo anymore. ai: okay. where do you live?
+user: no green for me, i love the color blue. ai: blue is a nice color.
+user: i have no cat in my house. ai: okay. do you like animals?
+user: no, i do not like rice at all. ai: okay. what food do you like?
+user: i do not feel cold, i feel hot. ai: drink water and sit in the shade.
+user: no milk for me, just orange juice. ai: sure. here is your orange juice.
+user: chicken is not what i want, soup please. ai: sure. here is your soup.
+user: i am not from rome, i am from madrid. ai: madrid is a nice city. do you like it?
+user: no, i do not feel sad today. ai: okay. how do you feel?
+user: pizza no, bread yes, please. ai: sure. here is your bread.
+user: i don't work as a teacher. ai: okay. what is your job?
+user: salad is not for me, fish please. ai: sure. here is your fish.
+user: no, i don't have a dog at home. ai: okay. do you like animals?
+user: pasta please, but no water. ai: sure. here is your pasta.
+
+# O
+user: hi, core ai, how is your day going? ai: i am fine, thank you. and you?
+user: thank you very much for all your help! ai: you are welcome.
+user: i am going to sleep now, good night! ai: good night. sleep well.
+user: see you tomorrow, have a nice day! ai: goodbye. have a nice day!
+user: good morning, friend, did you sleep well? ai: good morning! did you sleep well?
+user: hello there, my name is anna. ai: nice to meet you, anna.
+user: what is the day that comes after monday? ai: tomorrow is tuesday.
+user: if today is friday, what is tomorrow? ai: tomorrow is saturday.
+user: can you tell me your name, please? ai: my name is core ai.
+user: my father and i are at home. ai: family is important. tell me about your father.
+user: i clean my room every weekend. ai: that is a good daily habit.
+user: after work i always make dinner. ai: that is a good daily habit.
+user: i feed my pet in the morning. ai: that is a good daily habit.
+user: i take a shower every day. ai: that is a good daily habit.
+user: what color do you like? i like pink. ai: pink is a nice color.
+user: i have a bird and a fish at home. ai: a bird! what is its name?
+user: it is rainy outside today. ai: take an umbrella with you.
+user: what should i wear if it is snowy? ai: wear a heavy coat and boots.
+user: how much is this watch in the shop? ai: the watch is forty dollars.
+user: can i pay with cash here? ai: yes, cash is fine.
+user: where is the pharmacy near here? ai: it is on the corner, near the cafe.
+user: is the hotel close to the main square? ai: no, it is close. it is right behind the main square.
+user: on saturday i will play basketball. ai: that is great. have fun on saturday!
+user: yesterday i watched a movie at home. ai: that sounds fun! was it good?
+user: what time do you close the shop? ai: we close at eight in the evening.
+
+# S
+user: winter mother hat pizza seven. ai: sorry, i do not understand.
+user: dance brother milk station yellow. ai: sorry, i do not understand.
+user: skirt sleep coffee hospital nine. ai: sorry, i do not understand.
+user: autumn father bread library blue. ai: sorry, i do not understand.
+user: garden sister soup airport pink. ai: sorry, i do not understand.
+user: belt uncle tea museum brown. ai: sorry, i do not understand.
+user: summer cousin eggs pharmacy black. ai: sorry, i do not understand.
+user: paint aunt rice bakery white. ai: sorry, i do not understand.
+user: dress son water hotel green. ai: sorry, i do not understand.
+user: spring daughter fish supermarket red. ai: sorry, i do not understand.
+user: hike wife salad bank three. ai: sorry, i do not understand.
+user: sweater husband chicken park eight. ai: sorry, i do not understand.
+user: camp dog pasta restaurant five. ai: sorry, i do not understand.
+user: rain cat juice cafe ten. ai: sorry, i do not understand.
+user: watch bird apples shop twelve. ai: sorry, i do not understand.
+user: scarf rabbit tired train six. ai: sorry, i do not understand.
+user: notebook sick happy bus two. ai: sorry, i do not understand.
+user: umbrella sad cold taxi one. ai: sorry, i do not understand.
+user: phone hot hungry coat four. ai: sorry, i do not understand.
+user: bag thirsty tired shirt. ai: sorry, i do not understand.
+user: please to the am is. ai: sorry, i do not understand.
+user: does it can be of. ai: sorry, i do not understand.
+user: you a do please i. ai: sorry, i do not understand.
+user: the of to be can. ai: sorry, i do not understand.
+user: am i does you it. ai: sorry, i do not understand.
