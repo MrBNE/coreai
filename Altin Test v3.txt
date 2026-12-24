@@ -1,0 +1,104 @@
+# P
+user: a cook is my job today. ai: oh, you are a cook. do you like your job?
+user: where can i find the hospital? ai: go straight and turn right.
+user: the pharmacy, tell me where it is. ai: it is on the corner, near the cafe.
+user: yellow is the color i love best. ai: yellow is a nice color.
+user: my home now is in berlin. ai: berlin is a nice city. do you like it?
+user: some hot tea i want right now. ai: sure. here is your tea.
+user: a bird i keep at my home. ai: a bird! what is its name?
+user: on sunday i will play basketball. ai: that is great. have fun on sunday!
+user: tomorrow will be wednesday, is that right? ai: tomorrow is wednesday.
+user: very cold i feel this morning. ai: put on a warm coat.
+user: hungry i am after cycling today. ai: you should eat something.
+user: your name, please tell me now. ai: my name is core ai.
+user: a nurse is my job today. ai: oh, you are a nurse. do you like your job?
+user: the bakery, can you tell me the way? ai: it is between the bank and the shop.
+user: in paris, my home is now. ai: paris is a nice city. do you like it?
+user: brown is the color i like most. ai: brown is a nice color.
+user: on friday i will go swimming. ai: that is great. have fun on friday!
+user: tomorrow will be thursday, is that right? ai: tomorrow is thursday.
+user: very sick i feel right now. ai: please see a doctor.
+user: tired i am after running today. ai: you should rest.
+user: I’M THIRSTY RIGHT NOW ai: drink some water.
+user: İ LIVE IN MADRID ai: madrid is a nice city. do you like it?
+user: MY FAVORİTE COLOR İS WHITE ai: white is a nice color.
+user: I’M VERY HAPPY TODAY ai: that is good to hear!
+user: IT İS RAINY OUTSIDE ai: take an umbrella with you.
+user: TOMORROW IS TUESDAY ai: tomorrow is tuesday.
+user: i have a fish at my home ai: a fish! what is its name?
+user: I’m a farmer now ai: oh, you are a farmer. do you like your job?
+user: VERY SAD İ AM TODAY ai: i am sorry. talk to a friend.
+user: TOMORROW IS SUNDAY ai: tomorrow is sunday.
+# N
+user: i am not cold this morning. ai: okay. how do you feel?
+user: i do not feel tired right now. ai: okay. how do you feel?
+user: i don't like soup very much. ai: okay. what food do you like?
+user: i do not want rice today. ai: okay. what food do you like?
+user: green is not my favorite color. ai: okay. what color do you like?
+user: i don't like yellow today. ai: okay. what color do you like?
+user: i am not a teacher right now. ai: okay. what is your job?
+user: i do not live in rome now. ai: okay. where do you live?
+user: i don't live in berlin right now. ai: okay. where do you live?
+user: i do not have a bird at home. ai: okay. do you like animals?
+user: tea, no milk please. ai: sure. here is your tea.
+user: soup, no pasta please. ai: sure. here is your soup.
+user: water, no coffee please. ai: sure. here is your water.
+user: bread, no fish please. ai: sure. here is your bread.
+user: chicken, no rice please. ai: sure. here is your chicken.
+user: salad, no eggs please. ai: sure. here is your salad.
+user: pizza, no chicken please. ai: sure. here is your pizza.
+user: milk, no tea please. ai: sure. here is your milk.
+user: pasta, no bread please. ai: sure. here is your pasta.
+user: fish, no salad please. ai: sure. here is your fish.
+user: today, i am not very hungry. ai: okay. how do you feel?
+user: a driver, i am not today. ai: okay. what is your job?
+user: in tokyo, i do not live. ai: okay. where do you live?
+user: pink, i do not like it. ai: okay. what color do you like?
+user: a rabbit, i do not have. ai: okay. do you like animals?
+# O
+user: my name is mehmet. ai: nice to meet you, mehmet.
+user: my name is elif. ai: nice to meet you, elif.
+user: my name is can. ai: nice to meet you, can.
+user: i saw a giraffe today. ai: sorry, i do not know that word.
+user: do you like bananas? ai: sorry, i do not know that word.
+user: the volcano is very hot. ai: sorry, i do not know that word.
+user: i bought a guitar yesterday. ai: sorry, i do not know that word.
+user: green eight bus bread friday. ai: sorry, i do not understand.
+user: red five park pizza night. ai: sorry, i do not understand.
+user: black nine train rice morning. ai: sorry, i do not understand.
+user: white three shop pasta evening. ai: sorry, i do not understand.
+user: pink six road chicken monday. ai: sorry, i do not understand.
+user: brown two bank water tuesday. ai: sorry, i do not understand.
+user: tea coat sad near wednesday. ai: sorry, i do not understand.
+user: water hat cold far thursday. ai: sorry, i do not understand.
+user: bread bag sick two hotel. ai: sorry, i do not understand.
+user: soup book warm four station. ai: sorry, i do not understand.
+user: rice watch sunny seven airport. ai: sorry, i do not understand.
+user: fish cup rainy one library. ai: sorry, i do not understand.
+user: eggs shirt snowy ten hospital. ai: sorry, i do not understand.
+user: apples scarf windy twelve bakery. ai: sorry, i do not understand.
+user: milk shoes cloudy three museum. ai: sorry, i do not understand.
+user: dog table london work saturday. ai: sorry, i do not understand.
+user: cat door paris live sunday. ai: sorry, i do not understand.
+user: bird wall rome go tomorrow. ai: sorry, i do not understand.
+# S
+user: hello, my good friend! ai: hi! how are you?
+user: hi there, core friend! ai: hi! how are you?
+user: how are you right now? ai: i am fine, thank you. and you?
+user: how are you this morning? ai: i am fine, thank you. and you?
+user: good morning, my good friend! ai: good morning! did you sleep well?
+user: good morning, lucy! ai: good morning! did you sleep well?
+user: good night, my good friend. ai: good night. sleep well.
+user: good night, sleep well too. ai: good night. sleep well.
+user: goodbye, my good friend! ai: goodbye. have a nice day!
+user: goodbye, have a nice day too! ai: goodbye. have a nice day!
+user: thank you so very much! ai: you are welcome.
+user: thanks a lot, my friend! ai: you are welcome.
+user: thank you, lucy! ai: you are welcome.
+user: hello again, friend! ai: hi! how are you?
+user: hi, how are you right now? ai: i am fine, thank you. and you?
+user: good morning, emma! ai: good morning! did you sleep well?
+user: good night, lucy! ai: good night. sleep well.
+user: goodbye, emma! ai: goodbye. have a nice day!
+user: thank you, emma. ai: you are welcome.
+user: hi, good morning to you! ai: good morning! did you sleep well?
