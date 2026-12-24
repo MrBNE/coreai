@@ -1,4 +1,4 @@
-name: CoreAI v7.3 egitim
+name: CoreAI v7.4 egitim
 on: workflow_dispatch
 
 jobs:
@@ -22,13 +22,13 @@ jobs:
       - name: Degerlendir
         run: |
           S=${{ matrix.seed }}
-          ./degerlendir altin_test_v2.txt -v --chat --model=best_v7_3_seed$S.bin > v7_3_v2_seed$S.txt
-          ./degerlendir dev_secim_v3.txt -v --chat --model=best_v7_3_seed$S.bin > v7_3_dev3_seed$S.txt
+          ./degerlendir altin_test_v2.txt -v --chat --model=best_v7_4_seed$S.bin > v7_4_v2_seed$S.txt
+          ./degerlendir dev_secim_v3.txt -v --chat --model=best_v7_4_seed$S.bin > v7_4_dev3_seed$S.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: seed${{ matrix.seed }}
           path: |
             log_seed*.txt
-            v7_3_*.txt
-            best_v7_3_*
+            v7_4_*.txt
+            best_v7_4_*
