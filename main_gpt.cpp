@@ -212,8 +212,8 @@ int run(int argc, char** argv) {
 
     if (mode == "chat" && argc > 2) CKPT = argv[2];
     const std::string tag = "seed" + std::to_string(argc > 4 && std::stoul(argv[4]) ? std::stoul(argv[4]) : 42);
-    const std::string BEST = "best_v7_3_" + tag + ".bin", STATE = "best_v7_3_" + tag + ".txt";
-    if (mode == "train") CKPT = "mini_gpt_v7_3_" + tag + ".bin";   // seedler birbirinden devam etmez
+    const std::string BEST = "best_v7_4_" + tag + ".bin", STATE = "best_v7_4_" + tag + ".txt";
+    if (mode == "train") CKPT = "mini_gpt_v7_4_" + tag + ".bin";   // seedler birbirinden devam etmez
     std::vector<std::string> lines;
     std::ifstream data(DATA);
     for (std::string l; std::getline(data, l);) if (!l.empty() && l[0] != '#') lines.push_back(l);

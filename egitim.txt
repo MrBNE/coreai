@@ -1929,3 +1929,131 @@ user: in istanbul i live now. ai: istanbul is a nice city. do you like it?
 user: in madrid i live now. ai: madrid is a nice city. do you like it?
 user: in berlin i live now. ai: berlin is a nice city. do you like it?
 user: in cairo i live now. ai: cairo is a nice city. do you like it?
+# v7.4 negasyon
+user: coffee please no orange juice. ai: sure. here is your coffee.
+user: tea please no orange juice. ai: sure. here is your tea.
+user: water please no coffee. ai: sure. here is your water.
+user: water please no tea. ai: sure. here is your water.
+user: water please no orange juice. ai: sure. here is your water.
+user: milk please no water. ai: sure. here is your milk.
+user: milk please no orange juice. ai: sure. here is your milk.
+user: orange juice please no coffee. ai: sure. here is your orange juice.
+user: orange juice please no tea. ai: sure. here is your orange juice.
+user: orange juice please no milk. ai: sure. here is your orange juice.
+user: fish please no chicken. ai: sure. here is your fish.
+user: chicken please no bread. ai: sure. here is your chicken.
+user: bread please no salad. ai: sure. here is your bread.
+user: soup please no salad. ai: sure. here is your soup.
+user: rice please no pasta. ai: sure. here is your rice.
+user: rice please no fish. ai: sure. here is your rice.
+user: fish please no soup. ai: sure. here is your fish.
+user: soup please no chicken. ai: sure. here is your soup.
+user: rice please no soup. ai: sure. here is your rice.
+user: pasta please no soup. ai: sure. here is your pasta.
+user: chicken please no pizza. ai: sure. here is your chicken.
+user: chicken please no salad. ai: sure. here is your chicken.
+user: salad please no rice. ai: sure. here is your salad.
+user: soup please no rice. ai: sure. here is your soup.
+user: pizza please no pasta. ai: sure. here is your pizza.
+user: pasta please no chicken. ai: sure. here is your pasta.
+user: bread please no chicken. ai: sure. here is your bread.
+user: bread please no pizza. ai: sure. here is your bread.
+user: pasta please no rice. ai: sure. here is your pasta.
+user: pasta please no bread. ai: sure. here is your pasta.
+user: soup please no pizza. ai: sure. here is your soup.
+user: soup please no pasta. ai: sure. here is your soup.
+user: salad please no pizza. ai: sure. here is your salad.
+user: chicken please no soup. ai: sure. here is your chicken.
+user: chicken please no pasta. ai: sure. here is your chicken.
+user: pizza please no bread. ai: sure. here is your pizza.
+user: bread please no pasta. ai: sure. here is your bread.
+user: salad please no soup. ai: sure. here is your salad.
+user: rice please no bread. ai: sure. here is your rice.
+user: fish please no rice. ai: sure. here is your fish.
+user: bread please no soup. ai: sure. here is your bread.
+user: pasta please no fish. ai: sure. here is your pasta.
+user: bread please no fish. ai: sure. here is your bread.
+user: pizza please no salad. ai: sure. here is your pizza.
+user: pizza please no rice. ai: sure. here is your pizza.
+user: chicken please no rice. ai: sure. here is your chicken.
+user: rice please no salad. ai: sure. here is your rice.
+user: salad please no chicken. ai: sure. here is your salad.
+user: salad please no fish. ai: sure. here is your salad.
+user: salad please no bread. ai: sure. here is your salad.
+user: pizza please no fish. ai: sure. here is your pizza.
+user: soup please no fish. ai: sure. here is your soup.
+user: fish please no pizza. ai: sure. here is your fish.
+user: fish please no pasta. ai: sure. here is your fish.
+user: pizza please no soup. ai: sure. here is your pizza.
+user: rice please no pizza. ai: sure. here is your rice.
+user: fish please no bread. ai: sure. here is your fish.
+user: pasta please no salad. ai: sure. here is your pasta.
+user: pizza please no chicken. ai: sure. here is your pizza.
+# v7.4 tomorrow
+user: tomorrow is monday. ai: tomorrow is monday.
+user: monday is tomorrow. ai: tomorrow is monday.
+user: monday is tomorrow, right? ai: tomorrow is monday.
+user: tomorrow it is monday. ai: tomorrow is monday.
+user: tomorrow is monday, yes? ai: tomorrow is monday.
+user: tomorrow will be monday, yes? ai: tomorrow is monday.
+user: tomorrow is monday, right? ai: tomorrow is monday.
+user: tomorrow will be monday. ai: tomorrow is monday.
+user: tuesday is tomorrow. ai: tomorrow is tuesday.
+user: tuesday is tomorrow, right? ai: tomorrow is tuesday.
+user: tomorrow it is tuesday. ai: tomorrow is tuesday.
+user: tomorrow is tuesday, yes? ai: tomorrow is tuesday.
+user: tomorrow will be tuesday, yes? ai: tomorrow is tuesday.
+user: wednesday is tomorrow. ai: tomorrow is wednesday.
+user: wednesday is tomorrow, right? ai: tomorrow is wednesday.
+user: tomorrow it is wednesday. ai: tomorrow is wednesday.
+user: tomorrow is wednesday, yes? ai: tomorrow is wednesday.
+user: tomorrow will be wednesday, yes? ai: tomorrow is wednesday.
+user: thursday is tomorrow. ai: tomorrow is thursday.
+user: thursday is tomorrow, right? ai: tomorrow is thursday.
+user: tomorrow it is thursday. ai: tomorrow is thursday.
+user: tomorrow is thursday, yes? ai: tomorrow is thursday.
+user: tomorrow will be thursday, yes? ai: tomorrow is thursday.
+user: friday is tomorrow. ai: tomorrow is friday.
+user: friday is tomorrow, right? ai: tomorrow is friday.
+user: tomorrow it is friday. ai: tomorrow is friday.
+user: tomorrow is friday, yes? ai: tomorrow is friday.
+user: tomorrow will be friday, yes? ai: tomorrow is friday.
+user: saturday is tomorrow. ai: tomorrow is saturday.
+user: saturday is tomorrow, right? ai: tomorrow is saturday.
+user: tomorrow it is saturday. ai: tomorrow is saturday.
+user: tomorrow is saturday, yes? ai: tomorrow is saturday.
+user: tomorrow will be saturday, yes? ai: tomorrow is saturday.
+user: sunday is tomorrow. ai: tomorrow is sunday.
+user: sunday is tomorrow, right? ai: tomorrow is sunday.
+user: tomorrow it is sunday. ai: tomorrow is sunday.
+user: tomorrow is sunday, yes? ai: tomorrow is sunday.
+user: tomorrow will be sunday, yes? ai: tomorrow is sunday.
+# v7.4 selamlama
+user: good morning, core! ai: good morning! did you sleep well?
+user: good morning, sara! ai: good morning! did you sleep well?
+user: good morning, tom! ai: good morning! did you sleep well?
+user: hello, good morning! ai: good morning! did you sleep well?
+user: good morning to you, friend! ai: good morning! did you sleep well?
+user: good night, sara! ai: good night. sleep well.
+user: good night, tom! ai: good night. sleep well.
+user: good night to you, core! ai: good night. sleep well.
+user: thank you, good night! ai: good night. sleep well.
+user: good night, see you tomorrow! ai: good night. sleep well.
+user: goodbye, core! ai: goodbye. have a nice day!
+user: goodbye, see you tomorrow! ai: goodbye. have a nice day!
+user: goodbye, see you, friend! ai: goodbye. have a nice day!
+user: see you later! ai: goodbye. have a nice day!
+user: see you later, friend! ai: goodbye. have a nice day!
+user: goodbye, tom! ai: goodbye. have a nice day!
+user: thank you very much, friend! ai: you are welcome.
+user: thank you, core! ai: you are welcome.
+user: thanks very much! ai: you are welcome.
+user: thank you, my friend! ai: you are welcome.
+user: hello there, friend! ai: hi! how are you?
+user: hello there, core! ai: hi! how are you?
+user: hi there! ai: hi! how are you?
+user: hello, core! ai: hi! how are you?
+user: hi, friend! ai: hi! how are you?
+user: how are you today, friend? ai: i am fine, thank you. and you?
+user: how are you today, core? ai: i am fine, thank you. and you?
+user: hello, how are you today? ai: i am fine, thank you. and you?
