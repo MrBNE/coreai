@@ -181,6 +181,25 @@ def main():
                 train.append(l)
                 alinan += 1
         print(f'ek_cumleler.txt: {alinan} satir eklendi')
+    # sohbet programi noktalamasiz cumlenin sonuna '.' ya da '?' ekler;
+    # egitimdeki her soru icin o bicim de uretilir (main_gpt closeSentence ile ayni kural)
+    def sohbet_bicimi(q):
+        w = split(q.rstrip('.?!'))
+        i = len(w) - 1
+        while i > 0 and w[i - 1] not in ('.', '?', '!'):
+            i -= 1
+        sorular = ('what', 'where', 'when', 'how', 'who', 'why', 'can', 'do', 'does', 'did', 'is', 'am', 'are')
+        return q.rstrip('.?!') + ('?' if w and w[i] in sorular else '.')
+    mevcut = {qa(l)[0] for l in temel + train}
+    ek = []
+    for l in temel + train:
+        q, a = qa(l)
+        v_ = sohbet_bicimi(q)
+        if v_ not in mevcut:
+            mevcut.add(v_)
+            ek.append(f'user: {v_} ai: {a}')
+    print(f'sohbet noktalamasi icin eklenen: {len(ek)}')
+    train += ek
     random.shuffle(train)
 
     with open(TEMEL, encoding='utf-8') as f:
