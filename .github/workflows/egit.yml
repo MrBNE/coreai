@@ -1,4 +1,4 @@
-name: CoreAI egitim (veri modulu)
+name: CoreAI iki deney
 on: workflow_dispatch
 
 jobs:
@@ -9,6 +9,7 @@ jobs:
       fail-fast: false
       matrix:
         seed: [42, 43, 44]
+        tur: [duz, satir]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,35 +45,33 @@ jobs:
               open('altin_%s_temiz.txt' % n, 'w', encoding='utf-8').write('\n'.join(kept) + '\n')
               print(n, 'satir', total, '| ayiklanan', cut, '| kalan', total - cut, '| sozluk disi', oov)
           PY
-      - name: v7.4 taban
-        run: |
-          S=${{ matrix.seed }}
-          cd v74
-          g++ -O3 -std=c++17 -fopenmp main_gpt.cpp -o mini_gpt
-          g++ -O3 -std=c++17 -fopenmp degerlendir.cpp -o degerlendir
-          ./mini_gpt train 3500 1 $S > ../log_v74_seed$S.txt
-          ./degerlendir ../altin_v3_temiz.txt --chat --model=best_v7_4_seed$S.bin > ../v74_v3_seed$S.txt 2>/dev/null
-          ./degerlendir ../altin_v4_temiz.txt --chat --model=best_v7_4_seed$S.bin > ../v74_v4_seed$S.txt 2>/dev/null
-      - name: v8.1 egit
+      - name: Egit
         run: |
           set -o pipefail
+          if [ "${{ matrix.tur }}" = "satir" ]; then cp main_gpt_satir.cpp main_gpt.cpp; fi
           g++ -O3 -std=c++17 -fopenmp main_gpt.cpp -o mini_gpt
           g++ -O3 -std=c++17 -fopenmp degerlendir.cpp -o degerlendir
-          ./mini_gpt train 12000 1 ${{ matrix.seed }} 20 | tee log_v81_seed${{ matrix.seed }}.txt
+          ./mini_gpt train 12000 1 ${{ matrix.seed }} 20 | tee log_${{ matrix.tur }}_seed${{ matrix.seed }}.txt
       - name: Degerlendir
         run: |
           S=${{ matrix.seed }}
-          M=--model=best_v8_1_seed$S.bin
-          ./degerlendir altin_v3_temiz.txt --chat $M > v81_v3_seed$S.txt 2>/dev/null
-          ./degerlendir altin_v4_temiz.txt --chat $M > v81_v4_seed$S.txt 2>/dev/null
-          ./degerlendir altin_test_v2.txt -v --chat $M > v81_v2_seed$S.txt
-          ./degerlendir dev_secim_v4.txt -v --chat $M > v81_dev4_seed$S.txt
+          T=${{ matrix.tur }}
+          if [ "$T" = "satir" ]; then B=best_v8s_seed$S.bin; else B=best_v8_1_seed$S.bin; fi
+          M=--model=$B
+          ./degerlendir altin_v3_temiz.txt --chat $M > ${T}_v3_seed$S.txt 2>/dev/null
+          ./degerlendir altin_v4_temiz.txt --chat $M > ${T}_v4_seed$S.txt 2>/dev/null
+          ./degerlendir altin_test_v2.txt -v --chat $M > ${T}_v2_seed$S.txt
+          ./degerlendir dev_secim_v4.txt -v --chat $M > ${T}_dev4_seed$S.txt
+          for q in "hello" "hi" "hi there" "bye" "thank you" "good morning" "how are you" "my name is ali" "coffee please no milk" "today is friday. what is tomorrow"; do
+            echo "> $q"; printf '%s\nquit\n' "$q" | ./mini_gpt chat $B | grep -o 'AI : .*'
+          done > ${T}_sohbet_seed$S.txt
+          cat ${T}_sohbet_seed$S.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: seed${{ matrix.seed }}
+          name: ${{ matrix.tur }}${{ matrix.seed }}
           path: |
             log_*.txt
-            v74_*.txt
-            v81_*.txt
-            best_v8_1_*
+            duz_*.txt
+            satir_*.txt
+            best_*
